@@ -4,1865 +4,2120 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Muối — Quê gửi vị - phố nhận ngon</title>
-  <meta name="description" content="Tiệm Muối — Rượu ngâm thủ công, đồ đông nhà làm, mắm tép chưng thịt, đồ gốm Bát Tràng và cẩm nang nấu ăn mỗi ngày." />
+  <meta name="description" content="Tiệm Muối: rượu ngâm, đồ đông quê nhà, mắm tép chưng thịt, gốm Bát Tràng và cẩm nang nấu ăn hằng ngày." />
 
-  <!-- Meta Open Graph & Twitter Card xem trước khi gửi link qua Zalo / Facebook / Threads -->
+  <!-- Xem trước khi chia sẻ link lên Zalo, Facebook, Threads -->
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tiemmuoi.github.io/" />
   <meta property="og:title" content="Muối — Quê gửi vị - phố nhận ngon" />
-  <meta property="og:description" content="Rượu mơ, táo mèo, nếp cái hoa vàng, nem tôm phô mai, chả ram tôm đất, mắm tép chưng thịt & cẩm nang bếp nhà." />
-  <meta property="og:image" content="images/og-cover.jpg" />
+  <meta property="og:description" content="Rượu ngâm, đồ đông, gia vị quê nhà và cẩm nang bếp hằng ngày từ tiệm Muối." />
+  <meta property="og:image" content="https://tiemmuoi.github.io/images/og-cover.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Muối — Quê gửi vị - phố nhận ngon" />
-  <meta name="twitter:description" content="Quê gửi vị - phố nhận ngon. Phí ship tính theo giá thị trường, báo rõ trước khi gửi." />
-  <meta name="twitter:image" content="images/og-cover.jpg" />
+  <meta name="twitter:description" content="Quê gửi vị - phố nhận ngon. Xem nhanh món đang bán và cẩm nang bếp." />
+  <meta name="twitter:image" content="https://tiemmuoi.github.io/images/og-cover.jpg" />
 
-  <!-- Favicon SVG nhúng trực tiếp (chữ M tối giản trên nền đỏ gạch #A33B2A) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23A33B2A'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='36' font-weight='bold' fill='%23FDFBF7'%3EM%3C/text%3E%3C/svg%3E" />
-
-  <!-- Hỗ trợ PWA lưu icon ra màn hình chính điện thoại -->
-  <link rel="manifest" href="manifest.json" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="Muối" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <!-- Icon & lưu ra màn hình chính điện thoại -->
   <meta name="theme-color" content="#A33B2A" />
-  <link rel="apple-touch-icon" href="images/icon-180.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Muối" />
+  <link rel="apple-touch-icon" href="images/logo.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23A33B2A'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23F6F0E6' font-family='Georgia,serif' font-size='34' font-weight='bold'%3EM%3C/text%3E%3C/svg%3E" />
 
-  <!-- Google Fonts hỗ trợ tiếng Việt mượt: Lora (tiêu đề) & Be Vietnam Pro (nội dung) -->
+  <!-- Font tiếng Việt mượt -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            beige: {
-              outer: '#EBE2D5',
-              bg: '#F6F0E6',
-              soft: '#EFE6D8',
-              card: '#FDFBF7',
-            },
-            brick: {
-              DEFAULT: '#A33B2A',
-              light: '#BD4B38',
-              dark: '#7F2B1E',
-              soft: '#F4E3DE',
-            },
-            ink: {
-              DEFAULT: '#2E2620',
-              muted: '#6B5A4E',
-              light: '#968579',
-            },
-            sage: {
-              DEFAULT: '#D8E0D6',
-              light: '#EBF0E9',
-            },
-            clay: {
-              DEFAULT: '#E7DDD0',
-            }
-          },
-          fontFamily: {
-            display: ['"Lora"', 'Georgia', 'serif'],
-            sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
-          },
-          boxShadow: {
-            soft: '0 6px 20px -6px rgba(46, 38, 32, 0.12)',
-            card: '0 2px 10px -3px rgba(46, 38, 32, 0.08)',
-            float: '0 10px 26px -6px rgba(46, 38, 32, 0.24)',
-          }
-        }
-      }
-    };
-  </script>
+  <!-- Thống kê lượt xem miễn phí Cloudflare Web Analytics (bỏ dấu chú thích & dán token khi dùng) -->
+  <!-- <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"DAN_TOKEN_CUA_BAN"}'></script> -->
 
   <style>
-    html {
-      scroll-behavior: smooth;
-      -webkit-tap-highlight-color: transparent;
+    :root {
+      --bg: #F6F0E6;
+      --bg-soft: #EFE6D8;
+      --card: #FFFBF5;
+      --accent: #A33B2A;
+      --accent-dark: #812C1E;
+      --accent-soft: #F6E4DE;
+      --bamboo: #B89364;
+      --leaf: #5F775A;
+      --leaf-soft: #E5ECE2;
+      --tile: #E2ECE9;
+      --text: #2E241E;
+      --muted: #705F53;
+      --line: rgba(112, 95, 83, 0.16);
+      --shadow: 0 8px 24px rgba(68, 42, 28, 0.08);
+      --radius: 18px;
+      --radius-sm: 12px;
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
     }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { scroll-behavior: smooth; }
     body {
-      background-color: #EBE2D5;
-      color: #2E2620;
-      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      margin: 0;
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text);
+      background: #E9E0D2;
+      line-height: 1.5;
+      font-size: 14px;
     }
-    /* Ngăn Safari iOS tự phóng to khi chạm vào ô nhập liệu */
-    input, textarea, select {
-      font-size: 16px !important;
+
+    .app-shell {
+      max-width: 480px;
+      min-height: 100vh;
+      margin: 0 auto;
+      background:
+        radial-gradient(circle at 12% 4%, rgba(226, 236, 233, 0.55) 0%, transparent 28%),
+        radial-gradient(circle at 92% 14%, rgba(246, 228, 222, 0.5) 0%, transparent 26%),
+        var(--bg);
+      padding-bottom: calc(94px + var(--safe-bottom));
+      position: relative;
+      box-shadow: 0 0 40px rgba(46, 36, 30, 0.08);
+      overflow-x: clip;
     }
-    /* Họa tiết đan mây tre tinh tế */
+
+    /* Họa tiết đan mây tre tinh tế ở mép trên */
     .rattan-strip {
       height: 6px;
+      background: repeating-linear-gradient(
+        135deg,
+        var(--accent) 0 10px,
+        #C78D6D 10px 16px,
+        var(--bamboo) 16px 22px,
+        var(--bg-soft) 22px 28px
+      );
+      opacity: 0.9;
+    }
+
+    /* Header */
+    .header {
+      padding: 18px 16px 14px;
+      position: relative;
+      overflow: hidden;
+    }
+    .header-deco {
+      position: absolute;
+      top: -4px;
+      right: -12px;
+      width: 112px;
+      height: 112px;
+      opacity: 0.22;
+      pointer-events: none;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      position: relative;
+      z-index: 1;
+    }
+    .logo-wrap {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      border: 2px solid rgba(163, 59, 42, 0.22);
+      background: var(--card);
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(163, 59, 42, 0.14);
+    }
+    .logo-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .brand-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.05;
+      margin: 0;
+      letter-spacing: 0.2px;
+    }
+    .brand-slogan {
+      margin: 3px 0 0;
+      font-size: 12.5px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .area-bar {
+      margin-top: 12px;
+      background: rgba(255, 251, 245, 0.85);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 7px 12px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .area-bar strong { color: var(--text); font-weight: 600; }
+
+    /* Thanh điều hướng tab */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 25;
+      background: rgba(246, 240, 230, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      padding: 8px 16px;
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-pills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--bg-soft);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .nav-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .nav-btn.active {
+      background: var(--accent);
+      color: #FFFBF5;
+      box-shadow: 0 3px 10px rgba(163, 59, 42, 0.25);
+    }
+
+    /* Section chung */
+    .section { padding: 18px 16px 6px; }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 19px;
+      font-weight: 700;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .section-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin: 2px 0 0;
+    }
+    .hint-pill {
+      font-size: 11px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+      font-weight: 600;
+    }
+
+    /* Đường kẻ họa tiết gạch men pastel + lá */
+    .zen-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 16px 24px 2px;
+      opacity: 0.72;
+    }
+    .zen-divider span.line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--bamboo), transparent);
+    }
+    .tile-dot {
+      width: 7px;
+      height: 7px;
+      transform: rotate(45deg);
+      border-radius: 1px;
+      background: var(--tile);
+      border: 1px solid rgba(95, 119, 90, 0.35);
+    }
+    .tile-dot.red { background: var(--accent-soft); border-color: rgba(163, 59, 42, 0.45); }
+
+    /* Món hot kéo lướt ngang */
+    .hot-track {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      padding: 2px 16px 10px;
+      margin: 0 -16px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+    }
+    .hot-track::-webkit-scrollbar { display: none; }
+    .hot-card {
+      flex: 0 0 156px;
+      scroll-snap-align: start;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 4px 14px rgba(68, 42, 28, 0.05);
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+    }
+    .hot-card .img-box { position: relative; aspect-ratio: 1 / 1; background: var(--bg-soft); overflow: hidden; }
+    .hot-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hot-body { padding: 9px 10px 10px; display: flex; flex-direction: column; flex: 1; }
+    .hot-name { font-size: 13px; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+    .hot-price { font-size: 13px; color: var(--accent); font-weight: 700; margin-top: auto; }
+    .badge {
+      position: absolute;
+      top: 7px;
+      left: 7px;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 999px;
+      background: rgba(163, 59, 42, 0.92);
+      color: #FFFBF5;
+      letter-spacing: 0.2px;
+    }
+    .badge-age {
+      position: absolute;
+      top: 7px;
+      right: 7px;
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: rgba(46, 36, 30, 0.84);
+      color: #FFFBF5;
+    }
+
+    /* Hộp trạng thái gom đơn từng danh mục */
+    .batch-box {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin-top: 6px;
+    }
+    .batch-toggle {
       width: 100%;
-      background-color: #EFE6D8;
-      background-image:
-        repeating-linear-gradient(45deg, rgba(163, 59, 42, 0.13) 0px, rgba(163, 59, 42, 0.13) 4px, transparent 4px, transparent 8px),
-        repeating-linear-gradient(-45deg, rgba(107, 90, 78, 0.13) 0px, rgba(107, 90, 78, 0.13) 4px, transparent 4px, transparent 8px);
+      border: 0;
+      background: transparent;
+      padding: 11px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text);
+      cursor: pointer;
     }
-    /* Thanh gốm pastel trang trí nhẹ đầu trang */
-    .ceramic-bar {
-      height: 4px;
+    .batch-list {
+      padding: 0 14px 12px;
+      display: none;
+      gap: 8px;
+    }
+    .batch-box.open .batch-list { display: grid; }
+    .batch-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--line);
+      font-size: 12px;
+    }
+    .batch-cat { font-weight: 700; color: var(--accent); white-space: nowrap; }
+    .batch-note { color: var(--muted); text-align: right; }
+
+    /* Chips lọc danh mục */
+    .chip-row {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 2px 16px 10px;
+      margin: 0 -16px;
+      scrollbar-width: none;
+    }
+    .chip-row::-webkit-scrollbar { display: none; }
+    .chip {
+      flex: 0 0 auto;
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .chip.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFBF5;
+    }
+
+    /* Banner nhỏ của danh mục đang xem */
+    .cat-status-banner {
+      background: var(--leaf-soft);
+      border: 1px solid rgba(95, 119, 90, 0.25);
+      color: #384A34;
+      border-radius: var(--radius-sm);
+      padding: 8px 12px;
+      font-size: 12px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    /* Lưới sản phẩm 1:1 */
+    .product-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .prod-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 10px;
+      display: grid;
+      grid-template-columns: 112px 1fr;
+      gap: 12px;
+      box-shadow: 0 4px 14px rgba(68, 42, 28, 0.04);
+      position: relative;
+    }
+    .prod-card.sold-out { opacity: 0.65; }
+    .prod-thumb {
+      width: 112px;
+      aspect-ratio: 1 / 1;
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--bg-soft);
+      position: relative;
+      cursor: pointer;
+    }
+    .prod-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .prod-info { display: flex; flex-direction: column; min-width: 0; }
+    .prod-meta-top {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 3px;
+    }
+    .status-tag {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+    .status-ok { background: var(--leaf-soft); color: #3A5236; }
+    .status-pre { background: #FBF0D9; color: #8A5D12; }
+    .status-out { background: #ECE6DF; color: #7C6E63; }
+    .prod-name {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 15.5px;
+      font-weight: 700;
+      margin: 0;
+      line-height: 1.25;
+      cursor: pointer;
+    }
+    .prod-unit { font-size: 11.5px; color: var(--muted); margin: 3px 0 6px; }
+    .variant-row {
+      display: flex;
+      gap: 5px;
+      margin-bottom: 7px;
+      flex-wrap: wrap;
+    }
+    .var-btn {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .var-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .prod-bottom {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .prod-price { font-size: 15px; font-weight: 700; color: var(--accent); }
+    .prod-actions { display: flex; gap: 6px; }
+    .btn-mini {
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #FFFBF5;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 10px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn-mini.ghost {
+      background: transparent;
+      color: var(--accent);
+      border-color: rgba(163, 59, 42, 0.35);
+      padding: 6px 8px;
+    }
+    .btn-mini:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    /* Khung trống khi danh mục chưa có món */
+    .empty-state {
+      background: var(--card);
+      border: 1px dashed rgba(163, 59, 42, 0.28);
+      border-radius: var(--radius);
+      padding: 22px 16px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .empty-state strong { display: block; color: var(--text); margin-bottom: 4px; font-family: 'Lora', serif; }
+
+    /* Cẩm nang bếp (ảnh 4:5) */
+    .search-box {
+      position: relative;
+      margin-bottom: 10px;
+    }
+    .search-box input {
       width: 100%;
-      background: linear-gradient(90deg, #D8E0D6 0%, #E7DDD0 33%, #F4E3DE 66%, #D8E0D6 100%);
+      padding: 11px 36px 11px 38px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
     }
-    /* Ẩn thanh cuộn nhưng giữ cuộn mượt */
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-    /* An toàn vùng đáy cho iPhone tai thỏ */
-    .pb-safe {
-      padding-bottom: max(0.85rem, env(safe-area-inset-bottom));
+    .search-box input:focus { border-color: var(--accent); }
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      font-size: 14px;
+      pointer-events: none;
     }
+    .guide-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .guide-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 12px rgba(68, 42, 28, 0.04);
+    }
+    .guide-thumb {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background: var(--bg-soft);
+      overflow: hidden;
+      position: relative;
+    }
+    .guide-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .guide-cat-tag {
+      position: absolute;
+      bottom: 7px;
+      left: 7px;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 3px 7px;
+      border-radius: 999px;
+      background: rgba(255, 251, 245, 0.92);
+      color: var(--accent);
+    }
+    .guide-body { padding: 9px 10px 11px; flex: 1; display: flex; flex-direction: column; }
+    .guide-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 14px;
+      font-weight: 700;
+      margin: 0 0 4px;
+      line-height: 1.3;
+    }
+    .guide-desc { font-size: 11.5px; color: var(--muted); margin: 0; line-height: 1.4; }
+
+    /* Hộp quy định ship & liên hệ */
+    .info-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 14px;
+      margin-top: 12px;
+      font-size: 12.5px;
+    }
+    .info-card h3 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 15.5px;
+      margin: 0 0 8px;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .info-card ul { margin: 0; padding-left: 18px; color: var(--muted); }
+    .info-card li { margin-bottom: 5px; }
+    .info-card strong { color: var(--text); }
+    .maps-btn {
+      margin-top: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--leaf);
+      background: var(--leaf-soft);
+      border: 1px solid rgba(95, 119, 90, 0.3);
+      padding: 7px 11px;
+      border-radius: 10px;
+      text-decoration: none;
+    }
+
+    /* Footer */
+    .footer {
+      padding: 20px 16px 8px;
+      text-align: center;
+    }
+    .social-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0 12px;
+    }
+    .social-link {
+      text-decoration: none;
+      background: var(--card);
+      border: 1px solid var(--line);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 13px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .social-link.zalo { border-color: rgba(0, 104, 255, 0.3); color: #0B5BD3; }
+    .social-link.fb { border-color: rgba(24, 119, 242, 0.3); color: #166FE5; }
+    .social-link.ig { border-color: rgba(193, 53, 132, 0.3); color: #B42C77; }
+    .footer-note { font-size: 11px; color: var(--muted); margin: 4px 0; }
+    .alcohol-note {
+      font-size: 11px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 999px;
+      margin-top: 6px;
+      font-weight: 500;
+    }
+
+    /* Thanh hành động cố định dưới đáy */
+    .bottom-dock {
+      position: fixed;
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: calc(12px + var(--safe-bottom));
+      width: min(448px, calc(100% - 24px));
+      z-index: 40;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 8px;
+    }
+    .dock-bot {
+      border: 1px solid rgba(163, 59, 42, 0.3);
+      background: var(--card);
+      color: var(--accent);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 12px 14px;
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+    .dock-cart {
+      border: 0;
+      background: var(--accent);
+      color: #FFFBF5;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 12px 14px;
+      border-radius: 16px;
+      box-shadow: 0 8px 22px rgba(163, 59, 42, 0.34);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .cart-badge {
+      background: #FFFBF5;
+      color: var(--accent);
+      min-width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 0 6px;
+    }
+
+    /* Modal / Drawer */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(34, 24, 18, 0.48);
+      backdrop-filter: blur(3px);
+      z-index: 60;
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+    }
+    .overlay.show { display: flex; }
+    .sheet {
+      width: 100%;
+      max-width: 480px;
+      max-height: 88vh;
+      background: var(--bg);
+      border-radius: 24px 24px 0 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 -10px 34px rgba(34, 24, 18, 0.2);
+      animation: slideUp 0.22s ease;
+    }
+    @keyframes slideUp { from { transform: translateY(36px); opacity: 0.7; } to { transform: translateY(0); opacity: 1; } }
+    .sheet-head {
+      padding: 14px 16px 10px;
+      background: var(--card);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .sheet-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 17px;
+      font-weight: 700;
+      margin: 0;
+    }
+    .close-btn {
+      border: 0;
+      background: var(--bg-soft);
+      color: var(--text);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .sheet-body {
+      padding: 14px 16px calc(18px + var(--safe-bottom));
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    /* Chi tiết sản phẩm */
+    .detail-hero {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      max-height: 280px;
+      margin: 0 auto 12px;
+      border-radius: 18px;
+      overflow: hidden;
+      background: var(--bg-soft);
+    }
+    .detail-hero.guide-hero { aspect-ratio: 4 / 5; max-height: 330px; max-width: 264px; }
+    .detail-hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .detail-block {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      font-size: 12.5px;
+    }
+    .detail-block strong { display: block; color: var(--accent); margin-bottom: 3px; font-size: 12px; }
+    .btn-primary-full {
+      width: 100%;
+      border: 0;
+      background: var(--accent);
+      color: #FFFBF5;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 12px;
+      border-radius: 14px;
+      cursor: pointer;
+      margin-top: 6px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn-outline-full {
+      width: 100%;
+      border: 1px solid rgba(163, 59, 42, 0.35);
+      background: var(--card);
+      color: var(--accent);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 11px;
+      border-radius: 14px;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+    .btn-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+    .btn-channel {
+      border: 0;
+      padding: 11px 10px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      color: #fff;
+    }
+    .btn-zalo { background: #0068FF; }
+    .btn-fb { background: #1877F2; }
+
+    /* Giỏ hàng */
+    .cart-item {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .qty-ctrl {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--bg-soft);
+      border-radius: 999px;
+      padding: 3px 6px;
+    }
+    .qty-ctrl button {
+      border: 0;
+      background: var(--card);
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      font-weight: 700;
+      color: var(--accent);
+      cursor: pointer;
+    }
+    .summary-box {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+      margin: 10px 0;
+      font-size: 12.5px;
+    }
+    .summary-line { display: flex; justify-content: space-between; margin-bottom: 5px; }
+    .summary-total { font-size: 15.5px; font-weight: 700; color: var(--accent); }
+    .intent-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+    .field-input, .msg-preview {
+      width: 100%;
+      font-family: inherit;
+      font-size: 12.5px;
+      padding: 9px 11px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--text);
+    }
+    .msg-preview { min-height: 92px; resize: vertical; background: #FAF5EC; }
+
+    /* Bot hỏi nhanh */
+    .bot-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .bot-chat {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 10px;
+      max-height: 44vh;
+      overflow-y: auto;
+    }
+    .msg {
+      max-width: 88%;
+      padding: 9px 12px;
+      border-radius: 14px;
+      font-size: 12.5px;
+      line-height: 1.45;
+      white-space: pre-line;
+    }
+    .msg.bot {
+      align-self: flex-start;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-bottom-left-radius: 4px;
+    }
+    .msg.user {
+      align-self: flex-end;
+      background: var(--accent);
+      color: #FFFBF5;
+      border-bottom-right-radius: 4px;
+    }
+    .bot-form { display: flex; gap: 6px; }
+    .bot-form input { flex: 1; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(82px + var(--safe-bottom));
+      transform: translateX(-50%) translateY(16px);
+      background: rgba(46, 36, 30, 0.94);
+      color: #FFFBF5;
+      padding: 9px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 80;
+      white-space: nowrap;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    .hidden { display: none !important; }
   </style>
 </head>
-<body class="antialiased">
+<body>
+  <div class="app-shell">
+    <div class="rattan-strip"></div>
 
-  <!-- Khung mobile-first căn giữa trên máy tính -->
-  <div id="app" class="relative mx-auto min-h-screen max-w-[480px] bg-beige-bg shadow-2xl overflow-x-clip flex flex-col">
-
-    <!-- Thanh gốm pastel mảnh -->
-    <div class="ceramic-bar"></div>
-
-    <!-- ==================== HEADER ==================== -->
-    <header class="relative bg-beige-bg overflow-hidden">
-      <!-- Họa tiết SVG nét mảnh: lá tre & lá chuối / thiên điểu -->
-      <svg class="pointer-events-none absolute -top-4 -right-5 w-36 h-36 text-ink opacity-[0.08]" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.2">
-        <path d="M110 8 C80 26, 56 56, 38 112" />
-        <path d="M88 26 C66 20, 48 24, 34 38 C50 38, 68 35, 88 26 Z" />
-        <path d="M72 46 C50 40, 30 48, 18 64 C38 62, 56 56, 72 46 Z" />
-        <path d="M58 68 C42 64, 26 72, 14 88 C32 84, 46 78, 58 68 Z" />
-      </svg>
-      <svg class="pointer-events-none absolute top-9 -left-5 w-24 h-24 text-brick opacity-[0.1]" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.2">
-        <path d="M22 92 Q32 58 46 34" />
-        <path d="M46 34 C58 26, 76 28, 86 38 C68 42, 54 44, 46 34 Z" />
-        <path d="M46 34 C44 18, 52 8, 62 4 C58 18, 54 28, 46 34 Z" />
+    <!-- Header -->
+    <header class="header">
+      <svg class="header-deco" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+        <path d="M98 10C72 22 50 48 36 88" stroke="#5F775A" stroke-width="1.6"/>
+        <path d="M84 26C95 22 106 25 112 31C100 34 90 34 84 26Z" stroke="#5F775A" stroke-width="1.3"/>
+        <path d="M70 42C57 38 45 41 39 48C51 50 61 50 70 42Z" stroke="#5F775A" stroke-width="1.3"/>
+        <path d="M58 60C71 57 83 61 91 69C77 70 66 68 58 60Z" stroke="#5F775A" stroke-width="1.3"/>
+        <path d="M46 18C61 11 77 12 88 18C73 24 58 24 46 18Z" stroke="#A33B2A" stroke-width="1.1"/>
+        <circle cx="96" cy="96" r="14" stroke="#B89364" stroke-width="1.2" stroke-dasharray="3 3"/>
       </svg>
 
-      <div class="relative px-4 pt-4 pb-3 flex items-center gap-3">
-        <!-- Logo tròn 1:1 -->
-        <div class="shrink-0 w-12 h-12 rounded-full bg-brick text-beige-card overflow-hidden ring-2 ring-beige-card shadow-card flex items-center justify-center">
-          <img
-            src="images/logo.jpg"
-            alt="Logo Muối"
-            class="w-full h-full aspect-square object-cover"
-            onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
-          />
-          <span class="hidden font-display text-xl font-bold leading-none">M</span>
+      <div class="brand-row">
+        <div class="logo-wrap">
+          <img id="shopLogo" src="images/logo.jpg" alt="Logo Muối" />
         </div>
-
-        <div class="min-w-0 flex-1">
-          <h1 class="font-display text-2xl font-bold text-ink leading-none">Muối</h1>
-          <p class="mt-1 text-[11px] font-medium text-brick tracking-wide">Quê gửi vị - phố nhận ngon</p>
-        </div>
-
-        <!-- Cụm nút mạng xã hội nhỏ gọn -->
-        <div id="headerSocials" class="flex items-center gap-1.5 shrink-0"></div>
-      </div>
-
-      <!-- Thanh nhắc ngắn gọn -->
-      <div class="px-4 pb-3">
-        <div class="flex items-center justify-between gap-2 rounded-xl bg-beige-soft/90 border border-clay/90 px-3 py-2 text-[11px] text-ink-muted">
-          <div class="flex items-center gap-2 min-w-0">
-            <svg class="w-4 h-4 text-brick shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3 7h11v10H3zM14 10h4l3 3v4h-7V10z" />
-              <circle cx="7.5" cy="17.5" r="2" />
-              <circle cx="17.5" cy="17.5" r="2" />
-            </svg>
-            <p class="truncate">
-              <strong class="text-ink">Phí ship theo giá thị trường</strong> · Báo rõ trước khi gửi
-            </p>
-          </div>
-          <button
-            type="button"
-            onclick="scrollToShippingPolicy()"
-            class="shrink-0 text-[10px] font-bold text-brick underline underline-offset-2"
-          >
-            Xem
-          </button>
+        <div>
+          <h1 class="brand-title">Muối</h1>
+          <p class="brand-slogan">Quê gửi vị - phố nhận ngon</p>
         </div>
       </div>
 
-      <div class="rattan-strip"></div>
+      <div class="area-bar">
+        <span>🧺</span>
+        <span>Gom &amp; giao hàng: <strong>Chương Mỹ · Hai Bà Trưng · Bát Tràng (gốm)</strong></span>
+      </div>
     </header>
 
-    <!-- ==================== THANH TAB STICKY ==================== -->
-    <div class="sticky top-0 z-30 bg-beige-bg/95 backdrop-blur-sm border-b border-clay/80">
-      <div class="grid grid-cols-2 px-4 py-2 gap-2">
-        <button
-          id="tabBtnShop"
-          type="button"
-          onclick="switchTab('shop')"
-          class="py-2 rounded-full text-xs font-bold transition bg-brick text-beige-card shadow-sm"
-        >
-          Cửa hàng
-        </button>
-        <button
-          id="tabBtnGuide"
-          type="button"
-          onclick="switchTab('guide')"
-          class="py-2 rounded-full text-xs font-semibold transition bg-beige-card text-ink-muted border border-clay"
-        >
-          Cẩm nang bếp
-        </button>
+    <!-- Tab điều hướng -->
+    <nav class="sticky-nav" aria-label="Điều hướng chính">
+      <div class="nav-pills">
+        <button class="nav-btn active" data-tab="shop">🍽️ Cửa hàng</button>
+        <button class="nav-btn" data-tab="guide">📖 Cẩm nang bếp</button>
       </div>
-    </div>
+    </nav>
 
-    <!-- ==================== NỘI DUNG CHÍNH ==================== -->
-    <main class="flex-1 pb-28">
-
-      <!-- ============ TAB 1: CỬA HÀNG ============ -->
-      <section id="tabShop" class="block">
-
-        <!-- Món hot trong quán (cuộn ngang) -->
-        <div class="pt-4 pb-2">
-          <div class="px-4 mb-2.5 flex items-center justify-between">
-            <div class="flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full bg-brick"></span>
-              <h2 class="font-display text-lg font-bold text-ink">Món hot trong quán</h2>
-            </div>
-            <span class="text-[11px] text-ink-light flex items-center gap-0.5">
-              Lướt ngang
-              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-              </svg>
-            </span>
+    <!-- TAB 1: CỬA HÀNG -->
+    <main id="tab-shop">
+      <!-- Món hot kéo lướt ngang -->
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Món hot trong quán</h2>
+            <p class="section-sub">Kéo ngang xem nhanh các món khách hay gọi</p>
           </div>
-          <div id="hotProductsTrack" class="flex gap-3 overflow-x-auto no-scrollbar px-4 pb-2 snap-x snap-mandatory"></div>
+          <span class="hint-pill">Lướt →</span>
         </div>
+        <div id="hotList" class="hot-track"></div>
 
-        <!-- Thanh danh mục kéo ngang -->
-        <div class="px-4 pt-3 pb-2">
-          <div id="categoryTabs" class="flex gap-2 overflow-x-auto no-scrollbar"></div>
-        </div>
-
-        <!-- Hộp trạng thái gom đơn riêng theo từng danh mục -->
-        <div class="px-4 pb-2">
-          <div id="categoryStatusBox" class="rounded-2xl bg-sage-light border border-clay px-3.5 py-2.5 text-[11px] leading-relaxed text-ink"></div>
-        </div>
-
-        <!-- Lưu ý 18+ khi đang xem mục Rượu -->
-        <div id="alcoholNoticeStrip" class="hidden px-4 pb-3">
-          <div class="rounded-xl bg-brick-soft/85 border border-brick/20 px-3 py-2 text-[11px] font-medium text-brick flex items-center gap-2">
-            <span class="inline-flex items-center justify-center px-1.5 py-0.5 rounded bg-brick text-beige-card text-[9px] font-bold">18+</span>
-            <span>Sản phẩm dành cho người từ 18 tuổi trở lên.</span>
-          </div>
-        </div>
-
-        <!-- Lưới sản phẩm 2 cột -->
-        <div id="productGridWrap" class="px-4"></div>
-      </section>
-
-      <!-- ============ TAB 2: CẨM NANG BẾP ============ -->
-      <section id="tabGuide" class="hidden">
-        <div class="relative px-4 pt-4 pb-3 overflow-hidden">
-          <!-- Icon đũa & thìa gỗ nét mảnh -->
-          <svg class="pointer-events-none absolute -right-2 top-2 w-20 h-20 text-ink opacity-[0.11]" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.5">
-            <path d="M18 66 L54 14" stroke-linecap="round" />
-            <path d="M28 68 L64 16" stroke-linecap="round" />
-            <ellipse cx="22" cy="24" rx="7" ry="11" transform="rotate(-26 22 24)" />
-          </svg>
-          <h2 class="font-display text-2xl font-bold text-ink">Cẩm nang bếp</h2>
-          <p class="mt-0.5 text-xs text-ink-muted">Công thức nấu, mẹo bếp &amp; cách chọn bảo quản thực phẩm</p>
-
-          <!-- Ô tìm kiếm tiếng Việt không dấu -->
-          <div class="relative mt-3">
-            <svg class="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-ink-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="11" cy="11" r="7" />
-              <path stroke-linecap="round" d="M20 20l-3.5-3.5" />
-            </svg>
-            <input
-              id="guideSearchInput"
-              type="text"
-              placeholder="Tìm món ăn (vd: bap bo, ruou, nem...)"
-              class="w-full pl-10 pr-9 py-2.5 rounded-2xl bg-beige-card border border-clay text-ink placeholder:text-ink-light focus:outline-none focus:border-brick/60"
-            />
-            <button
-              id="guideSearchClear"
-              type="button"
-              onclick="clearGuideSearch()"
-              class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-beige-soft text-ink-muted flex items-center justify-center text-xs"
-              aria-label="Xóa tìm kiếm"
-            >
-              ✕
-            </button>
-          </div>
-        </div>
-
-        <!-- Chip lọc nhóm cẩm nang -->
-        <div id="guideGroupTabs" class="px-4 pb-3 flex gap-2 overflow-x-auto no-scrollbar"></div>
-
-        <!-- Danh sách bài viết (ảnh khóa khung 4:5) -->
-        <div id="guideListContainer" class="px-4 space-y-3"></div>
-      </section>
-
-      <!-- ============ QUY ĐỊNH GIAO HÀNG & LƯU Ý ============ -->
-      <section id="shippingPolicySection" class="px-4 mt-7">
-        <div class="rounded-2xl bg-beige-card border border-clay shadow-card overflow-hidden">
-          <div class="px-4 py-3 bg-beige-soft/60 border-b border-clay/70 flex items-center gap-2">
-            <svg class="w-4 h-4 text-brick shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3 7h11v10H3zM14 10h4l3 3v4h-7V10z" />
-              <circle cx="7.5" cy="17.5" r="2" />
-              <circle cx="17.5" cy="17.5" r="2" />
-            </svg>
-            <h2 class="text-xs font-bold text-ink">Quy định giao hàng &amp; lưu ý</h2>
-          </div>
-
-          <div class="p-4 space-y-2.5 text-[11px] leading-relaxed text-ink-muted">
-            <p>
-              <strong class="text-ink">Phí ship:</strong> Tính theo giá thị trường (theo biểu phí thực tế của đơn vị vận chuyển / app giao hàng ngoài tùy khoảng cách, kích thước/trọng lượng kiện hàng và thời điểm giao). Shop sẽ báo rõ phí ship để khách xác nhận trước khi gửi đơn.
-            </p>
-            <p>
-              <strong class="text-ink">Khu vực &amp; đóng gói:</strong> Giao hàng khu vực Chương Mỹ, Hai Bà Trưng, gửi gốm từ xưởng Bát Tràng và các khu vực lân cận theo lịch gom đơn. Hàng đồ đông và đồ gốm dễ vỡ được đóng gói cẩn thận phù hợp từng loại.
-            </p>
-
-            <!-- Tiện ích xem khoảng cách trên Google Maps -->
-            <div class="mt-2 pt-3 border-t border-clay/70 space-y-2">
-              <label for="policyMapDestInput" class="block text-[11px] font-semibold text-ink">Ước tính khoảng cách giao hàng (tùy chọn)</label>
-              <div class="flex gap-2">
-                <input
-                  id="policyMapDestInput"
-                  type="text"
-                  placeholder="Nhập địa chỉ/phường của bạn..."
-                  class="flex-1 min-w-0 px-3 py-2 rounded-xl bg-beige-bg border border-clay text-xs text-ink placeholder:text-ink-light focus:outline-none focus:border-brick"
-                />
-                <button
-                  type="button"
-                  onclick="openGoogleMapsDistance('policyMapDestInput')"
-                  class="shrink-0 px-3 py-2 rounded-xl bg-sage border border-clay text-[11px] font-bold text-ink active:scale-95 transition"
-                >
-                  Xem bản đồ
-                </button>
-              </div>
-              <button
-                type="button"
-                onclick="openGoogleMapsDistance('policyMapDestInput')"
-                class="w-full py-2 rounded-xl bg-beige-bg border border-brick/35 text-[11px] font-semibold text-brick active:scale-95 transition"
-              >
-                Ước tính khoảng cách trên Google Maps
-              </button>
-              <p class="text-[10px] text-ink-light leading-snug">
-                Khoảng cách chỉ giúp tham khảo sơ bộ; phí thực tế trên app giao hàng còn tùy thời điểm, thời tiết và loại xe.
-              </p>
-            </div>
-
-            <p class="pt-1 text-brick font-medium">
-              Lưu ý: Các sản phẩm Rượu chỉ dành cho người từ 18 tuổi trở lên.
-            </p>
-          </div>
+        <!-- Trạng thái gom đơn theo từng danh mục -->
+        <div class="batch-box" id="batchBox">
+          <button class="batch-toggle" id="batchToggle" type="button">
+            <span>📅 Tình trạng gom đơn theo từng danh mục</span>
+            <span id="batchArrow">▾</span>
+          </button>
+          <div class="batch-list" id="batchList"></div>
         </div>
       </section>
 
-      <!-- ============ FOOTER TỐI GIẢN (KHÔNG CÓ UI KỸ THUẬT) ============ -->
-      <footer class="mt-8 bg-beige-soft/80">
-        <div class="rattan-strip"></div>
-        <div class="px-4 py-6 text-center">
-          <p class="font-display text-xl font-bold text-brick">Muối</p>
-          <p class="text-[11px] font-medium text-ink-muted mt-0.5">Quê gửi vị - phố nhận ngon</p>
-          <div id="footerSocialLinks" class="mt-4 flex items-center justify-center gap-2"></div>
-          <p class="mt-4 text-[10px] text-ink-light">Thêm vào màn hình chính để mở nhanh như app</p>
+      <div class="zen-divider" aria-hidden="true">
+        <span class="line"></span>
+        <span class="tile-dot"></span>
+        <span class="tile-dot red"></span>
+        <span class="tile-dot"></span>
+        <span class="line"></span>
+      </div>
+
+      <!-- Menu theo danh mục -->
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Thực đơn Muối</h2>
+            <p class="section-sub">Bấm vào từng món để xem cách dùng &amp; bảo quản</p>
+          </div>
         </div>
-      </footer>
+        <div id="catChips" class="chip-row"></div>
+        <div id="catStatusBanner" class="cat-status-banner hidden"></div>
+        <div id="productGrid" class="product-grid"></div>
+      </section>
+
+      <!-- Quy định giao hàng & lưu ý -->
+      <section class="section">
+        <div class="info-card">
+          <h3>🚚 Giao hàng &amp; lưu ý nhỏ</h3>
+          <ul>
+            <li><strong>Khu vực phục vụ:</strong> Phường Chương Mỹ, phường Hai Bà Trưng và phường Bát Tràng (đồ gốm).</li>
+            <li><strong>Phí ship:</strong> Tính theo giá thị trường (app/đơn vị vận chuyển thực tế) tại thời điểm gửi. Muối sẽ kiểm tra và báo rõ phí để bạn đồng ý trước khi giao.</li>
+            <li><strong>Đóng gói:</strong> Đồ đông được giữ nhiệt cẩn thận; hàng gốm bọc chống sốc trước khi gửi.</li>
+            <li><strong>Sản phẩm rượu:</strong> Chỉ dành cho người từ <strong>18 tuổi trở lên</strong>.</li>
+          </ul>
+          <a id="policyMapsLink" class="maps-btn" href="https://www.google.com/maps" target="_blank" rel="noopener">
+            📍 Xem khoảng cách tham khảo trên Google Maps
+          </a>
+        </div>
+      </section>
     </main>
 
-    <!-- ==================== 2 NÚT NỔI GÓC DƯỚI ==================== -->
-    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 z-40 w-full max-w-[480px] px-4 pb-safe pointer-events-none flex items-center justify-between gap-2.5">
-      <button
-        type="button"
-        onclick="openBotDrawer()"
-        class="pointer-events-auto inline-flex items-center gap-1.5 px-4 py-3 rounded-full bg-beige-card text-ink border border-clay shadow-float text-xs font-bold active:scale-95 transition"
-      >
-        <svg class="w-4 h-4 text-brick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
-        </svg>
-        Hỏi nhanh
-      </button>
-
-      <button
-        id="floatingCartBtn"
-        type="button"
-        onclick="openCartDrawer()"
-        class="pointer-events-auto inline-flex items-center gap-2 px-4 py-3 rounded-full bg-brick text-beige-card shadow-float text-xs font-bold active:scale-95 transition"
-      >
-        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M6 8h12l-1 12H7L6 8z" />
-          <path stroke-linecap="round" stroke-linejoin="round" d="M9 8V6a3 3 0 016 0v2" />
-        </svg>
-        <span id="floatingCartText">Giỏ gom tạm</span>
-      </button>
-    </div>
-
-    <!-- ==================== MODAL 1: CHI TIẾT SẢN PHẨM ==================== -->
-    <div id="productModal" class="hidden fixed inset-0 z-50 flex items-end justify-center">
-      <div class="absolute inset-0 bg-ink/45 backdrop-blur-[2px]" onclick="closeProductModal()"></div>
-      <div class="relative w-full max-w-[480px] max-h-[90vh] overflow-y-auto rounded-t-3xl bg-beige-card p-4 pb-safe shadow-2xl">
-        <div class="w-10 h-1 rounded-full bg-clay mx-auto mb-3"></div>
-        <div id="productModalBody"></div>
-      </div>
-    </div>
-
-    <!-- ==================== MODAL 2: CHI TIẾT CẨM NANG ==================== -->
-    <div id="guideModal" class="hidden fixed inset-0 z-50 flex items-end justify-center">
-      <div class="absolute inset-0 bg-ink/45 backdrop-blur-[2px]" onclick="closeGuideModal()"></div>
-      <div class="relative w-full max-w-[480px] max-h-[90vh] overflow-y-auto rounded-t-3xl bg-beige-card p-4 pb-safe shadow-2xl">
-        <div class="w-10 h-1 rounded-full bg-clay mx-auto mb-3"></div>
-        <div id="guideModalBody"></div>
-      </div>
-    </div>
-
-    <!-- ==================== DRAWER 3: GIỎ GOM TẠM ==================== -->
-    <div id="cartDrawer" class="hidden fixed inset-0 z-50 flex items-end justify-center">
-      <div class="absolute inset-0 bg-ink/45 backdrop-blur-[2px]" onclick="closeCartDrawer()"></div>
-      <div class="relative w-full max-w-[480px] max-h-[92vh] overflow-y-auto rounded-t-3xl bg-beige-card p-4 pb-safe shadow-2xl">
-        <div class="w-10 h-1 rounded-full bg-clay mx-auto mb-2.5"></div>
-        <div class="flex items-center justify-between mb-3">
-          <div>
-            <h3 class="font-display text-xl font-bold text-ink">Giỏ gom tạm</h3>
-            <p class="text-[11px] text-ink-muted">Tính tạm tiền hàng trước khi gửi đơn</p>
-          </div>
-          <button type="button" onclick="closeCartDrawer()" class="w-8 h-8 rounded-full bg-beige-soft text-ink-muted flex items-center justify-center text-sm">✕</button>
+    <!-- TAB 2: CẨM NANG BẾP -->
+    <section id="tab-guide" class="section hidden">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Cẩm nang bếp hằng ngày</h2>
+          <p class="section-sub">Công thức dễ làm, mẹo bếp, chọn &amp; bảo quản thực phẩm</p>
         </div>
-        <div id="cartDrawerBody"></div>
       </div>
+
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input id="guideSearch" type="search" placeholder="Gõ tên món hoặc nguyên liệu (vd: bắp bò, nem, rượu...)" />
+      </div>
+
+      <div id="guideChips" class="chip-row"></div>
+      <div id="guideGrid" class="guide-grid"></div>
+    </section>
+
+    <!-- Chân trang & Liên kết mạng xã hội -->
+    <footer class="footer">
+      <div class="zen-divider" aria-hidden="true">
+        <span class="line"></span>
+        <span class="tile-dot red"></span>
+        <span class="line"></span>
+      </div>
+      <p class="footer-note"><strong>Muối</strong> — Quê gửi vị - phố nhận ngon</p>
+      <div class="social-row" id="socialRow"></div>
+      <span class="alcohol-note">Sản phẩm có cồn dành cho người từ 18 tuổi trở lên</span>
+    </footer>
+  </div>
+
+  <!-- Thanh dưới cùng: Bot hỏi nhanh + Giỏ gom tạm -->
+  <div class="bottom-dock">
+    <button class="dock-bot" id="openBotBtn" type="button">💬 Hỏi nhanh</button>
+    <button class="dock-cart" id="openCartBtn" type="button">
+      <span style="display:flex;align-items:center;gap:7px;">
+        <span>🧺 Giỏ gom tạm</span>
+        <span class="cart-badge" id="cartCount">0</span>
+      </span>
+      <span id="cartMiniTotal">0đ</span>
+    </button>
+  </div>
+
+  <!-- Modal chi tiết sản phẩm / bài cẩm nang -->
+  <div class="overlay" id="detailModal">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h3 class="sheet-title" id="detailTitle">Chi tiết</h3>
+        <button class="close-btn" data-close="detailModal" type="button">×</button>
+      </div>
+      <div class="sheet-body" id="detailBody"></div>
     </div>
+  </div>
 
-    <!-- ==================== DRAWER 4: BOT HỎI NHANH ==================== -->
-    <div id="botDrawer" class="hidden fixed inset-0 z-50 flex items-end justify-center">
-      <div class="absolute inset-0 bg-ink/45 backdrop-blur-[2px]" onclick="closeBotDrawer()"></div>
-      <div class="relative w-full max-w-[480px] h-[82vh] max-h-[680px] rounded-t-3xl bg-beige-card shadow-2xl flex flex-col overflow-hidden">
-        <div class="px-4 pt-3 pb-2.5 border-b border-clay/70 bg-beige-bg/80 shrink-0">
-          <div class="w-10 h-1 rounded-full bg-clay mx-auto mb-2"></div>
-          <div class="flex items-center justify-between">
-            <div>
-              <h3 class="font-display text-lg font-bold text-ink leading-tight">Hỏi nhanh cùng Muối</h3>
-              <p class="text-[11px] text-ink-muted">Trả lời tự động ngay trên web, không cần nhắn shop</p>
-            </div>
-            <button type="button" onclick="closeBotDrawer()" class="w-8 h-8 rounded-full bg-beige-soft text-ink-muted flex items-center justify-center text-sm">✕</button>
-          </div>
-          <div id="botQuickChips" class="mt-2.5 flex gap-1.5 overflow-x-auto no-scrollbar pb-0.5"></div>
-        </div>
+  <!-- Modal Giỏ gom tạm -->
+  <div class="overlay" id="cartModal">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h3 class="sheet-title">Giỏ gom tạm</h3>
+        <button class="close-btn" data-close="cartModal" type="button">×</button>
+      </div>
+      <div class="sheet-body" id="cartBody"></div>
+    </div>
+  </div>
 
-        <div id="botMessages" class="flex-1 overflow-y-auto px-4 py-3 space-y-2.5 bg-beige-bg/40"></div>
-
-        <form onsubmit="handleBotSubmit(event)" class="px-3 py-2.5 pb-safe border-t border-clay/70 bg-beige-card flex items-center gap-2 shrink-0">
-          <input
-            id="botInput"
-            type="text"
-            placeholder="Gõ tên món, giá, ship, bảo quản..."
-            class="flex-1 px-3.5 py-2 rounded-full bg-beige-bg border border-clay text-ink placeholder:text-ink-light focus:outline-none focus:border-brick"
-          />
-          <button
-            type="submit"
-            class="shrink-0 px-4 py-2 rounded-full bg-brick text-beige-card text-xs font-bold active:scale-95 transition"
-          >
-            Hỏi
-          </button>
+  <!-- Modal Bot Hỏi nhanh (dành cho người hướng nội) -->
+  <div class="overlay" id="botModal">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h3 class="sheet-title">Hỏi nhanh tự động</h3>
+        <button class="close-btn" data-close="botModal" type="button">×</button>
+      </div>
+      <div class="sheet-body">
+        <p style="font-size:12px;color:var(--muted);margin:0 0 8px;">Chọn câu hỏi hoặc gõ tên món (vd: rượu mơ, nem, ship, bảo quản) để xem câu trả lời ngay, không cần nhắn chờ shop.</p>
+        <div class="bot-chips" id="botChips"></div>
+        <div class="bot-chat" id="botChat"></div>
+        <form class="bot-form" id="botForm">
+          <input class="field-input" id="botInput" type="text" placeholder="Hỏi nhanh về giá, ship, bảo quản..." />
+          <button class="btn-mini" type="submit">Gửi</button>
         </form>
       </div>
     </div>
-
-    <!-- ==================== TOAST THÔNG BÁO ==================== -->
-    <div id="toast" class="pointer-events-none fixed top-5 left-1/2 -translate-x-1/2 z-[70] w-[90%] max-w-[380px] opacity-0 -translate-y-2 transition-all duration-300">
-      <div id="toastInner" class="rounded-2xl bg-ink text-beige-card px-4 py-2.5 text-xs font-medium text-center shadow-lg"></div>
-    </div>
-
   </div>
 
+  <div class="toast" id="toast">Đã sao chép</div>
+
   <script>
-    /**
-     * =========================================================================
-     * CẤU HÌNH CỬA HÀNG (SỬA TRỰC TIẾP TRÊN GITHUB BẰNG ĐIỆN THOẠI KHI CẦN)
-     * =========================================================================
-     */
+    /* ============================================================
+       CẤU HÌNH CỬA HÀNG — CHỈ CẦN SỬA Ở ĐÂY KHI MUỐN ĐỔI LINK
+       ============================================================ */
     const APP_CONFIG = {
-      shopName: 'Muối',
-      slogan: 'Quê gửi vị - phố nhận ngon',
-
-      // Điền link liên hệ thật của quán vào giữa dấu nháy đơn ''
-      zaloUrl: '',       // Ví dụ: 'https://zalo.me/09xxxxxxxx'
-      messengerUrl: '',  // Ví dụ: 'https://m.me/tenfanpage'
-      facebookUrl: '',   // Ví dụ: 'https://facebook.com/tenfanpage'
-      threadsUrl: '',    // Ví dụ: 'https://www.threads.net/@tenacc'
-      instagramUrl: '',  // Ví dụ: 'https://instagram.com/tenacc'
-
-      // Điểm lấy hàng mặc định để mở chỉ đường Google Maps (chỉ nên ghi tên phường/khu vực chung hoặc để trống)
-      pickupMapQuery: 'Hai Bà Trưng, Hà Nội',
-
-      // Link Google Sheets xuất CSV (để trống nếu dùng dữ liệu sẵn trong file này)
-      sheetProductsCsvUrl: '',
-      sheetGuidesCsvUrl: '',
-      sheetSettingsCsvUrl: '',
-
-      // Mã Cloudflare Web Analytics miễn phí (để trống nếu chưa bật)
-      cloudflareAnalyticsToken: '',
-
-      // Trạng thái gom đơn riêng cho từng danh mục
-      categoryStatuses: {
-        'Tất cả': 'Phí ship tính theo giá thị trường, shop báo rõ trước khi gửi đơn.',
-        'Rượu': 'Có sẵn 1L / 5L / 10L',
-        'Món ngọt': 'Nhận đặt theo mùa',
-        'Đồ đông': 'Gom đơn theo đợt',
-        'Đồ tươi': 'Đặt trước',
-        'Gia vị': 'Có sẵn',
-        'Đồ gốm': 'Đóng gói chống sốc, gửi từ xưởng Bát Tràng'
+      shopName: "Muối",
+      slogan: "Quê gửi vị - phố nhận ngon",
+      zaloPhone: "0356924858",
+      zaloUrl: "https://zalo.me/0356924858",
+      facebookUrl: "https://www.facebook.com/share/1JNxruKWc4/?mibextid=wwXIfr",
+      messengerUrl: "", // Nếu có link m.me/... riêng thì dán vào đây, bỏ trống sẽ mở facebookUrl
+      instagramUrl: "https://www.instagram.com/muoi.queguivi.phonhanngon/",
+      threadsUrl: "https://www.threads.com/@muoi.queguivi.phonhanngon",
+      mapsOrigin: "Chương Mỹ, Hà Nội", // Điểm mốc tham khảo khoảng cách (có thể đổi)
+      // Ẩn khỏi giao diện khách: nếu sau này dùng Google Sheets CSV thì dán link vào đây
+      sheetsCsv: {
+        products: "",
+        guides: ""
       }
     };
 
-    // Tự động gắn Cloudflare Web Analytics nếu chủ shop có điền token
-    if (APP_CONFIG.cloudflareAnalyticsToken && APP_CONFIG.cloudflareAnalyticsToken.trim()) {
-      const cfScript = document.createElement('script');
-      cfScript.defer = true;
-      cfScript.src = 'https://static.cloudflareinsights.com/beacon.min.js';
-      cfScript.setAttribute('data-cf-beacon', JSON.stringify({ token: APP_CONFIG.cloudflareAnalyticsToken.trim() }));
-      document.head.appendChild(cfScript);
-    }
+    const CATEGORIES = ["Tất cả", "Rượu", "Món ngọt", "Đồ đông", "Đồ tươi", "Gia vị", "Đồ gốm"];
 
-    const CATEGORIES = ['Tất cả', 'Rượu', 'Món ngọt', 'Đồ đông', 'Đồ tươi', 'Gia vị', 'Đồ gốm'];
-    const GUIDE_GROUPS = ['Tất cả', 'Công thức', 'Mẹo bếp', 'Chọn & bảo quản'];
+    /* Trạng thái gom đơn riêng cho từng danh mục */
+    const CATEGORY_STATUS = {
+      "Rượu": "Có sẵn chai 1L, 5L, 10L — giao linh hoạt (18+).",
+      "Đồ đông": "Có sẵn — đóng giữ nhiệt khi giao, nhận hàng kiểm tra ngay.",
+      "Gia vị": "Có sẵn — đóng hũ kín, gửi hàng linh hoạt.",
+      "Món ngọt": "Làm theo đợt & nhận đặt trước theo mùa.",
+      "Đồ tươi": "Gom đơn theo chuyến, giao tươi trong ngày.",
+      "Đồ gốm": "Đặt gom từ xưởng Bát Tràng — bọc chống sốc cẩn thận."
+    };
 
-    /**
-     * =========================================================================
-     * DỮ LIỆU SẢN PHẨM MẪU (ẢNH TỈ LỆ 1:1 TRONG THƯ MỤC images/)
-     * =========================================================================
-     */
-    const DEFAULT_PRODUCTS = [
+    /* Danh sách sản phẩm — đổi số order để xếp thứ tự, đổi active:false để ẩn theo mùa */
+    let PRODUCTS = [
       {
-        id: 'ruou-mo',
-        name: 'Rượu mơ',
-        category: 'Rượu',
+        id: "ruou-mo",
+        order: 1,
         hot: true,
-        thu_tu: 1,
-        status: 'Còn hàng',
+        active: true,
+        name: "Rượu mơ",
+        category: "Rượu",
+        unit: "Chai 1L / Can 5L / Can 10L",
+        price: 100000,
+        variants: [
+          { label: "1L", price: 100000 },
+          { label: "5L", price: 500000 },
+          { label: "10L", price: 1000000 }
+        ],
+        status: "Còn hàng",
+        image: "images/ruou-mo.jpg",
         isAlcohol: true,
-        pricePerUnit: 100000,
-        unitLabel: 'L',
-        variants: [1, 5, 10],
-        image: 'images/ruou-mo.jpg',
-        usage: 'Uống trực tiếp ngon hơn khi ướp lạnh hoặc thêm đá viên, hợp dùng kèm các món chiên, nướng.',
-        storage: 'Đậy kín nắp, để nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp.',
-        shelfLife: 'Khuyến nghị dùng ngon nhất trong 24 tháng sau khi mở nắp.'
+        shortDesc: "Mơ chín ngâm ủ truyền thống, vị chua ngọt êm, dễ uống trong bữa cơm và dịp họp mặt.",
+        usage: "Dùng trực tiếp, ngon hơn khi ướp mát hoặc thêm đá sạch.",
+        storage: "Đậy kín nắp, để nơi thoáng mát tránh nắng trực tiếp.",
+        shelfLife: "Để càng lâu càng đầm vị (dành cho người từ 18 tuổi trở lên)."
       },
       {
-        id: 'ruou-tao-meo',
-        name: 'Rượu táo mèo',
-        category: 'Rượu',
+        id: "ruou-tao-meo",
+        order: 2,
         hot: true,
-        thu_tu: 2,
-        status: 'Còn hàng',
+        active: true,
+        name: "Rượu táo mèo",
+        category: "Rượu",
+        unit: "Chai 1L / Can 5L / Can 10L",
+        price: 100000,
+        variants: [
+          { label: "1L", price: 100000 },
+          { label: "5L", price: 500000 },
+          { label: "10L", price: 1000000 }
+        ],
+        status: "Còn hàng",
+        image: "images/ruou-tao-meo.jpg",
         isAlcohol: true,
-        pricePerUnit: 100000,
-        unitLabel: 'L',
-        variants: [1, 5, 10],
-        image: 'images/ruou-tao-meo.jpg',
-        usage: 'Dùng lượng vừa đủ kèm bữa cơm gia đình hoặc các món mặn, món đông.',
-        storage: 'Đậy chặt nắp sau khi rót, đặt nơi râm mát, tránh nhiệt độ cao.',
-        shelfLife: 'Khuyến nghị dùng ngon nhất trong 24 tháng sau khi mở nắp.'
+        shortDesc: "Hương táo mèo rừng thơm dịu, hậu vị chua chát nhẹ cân bằng.",
+        usage: "Uống lượng vừa phải trong bữa ăn, dùng ngon khi để mát.",
+        storage: "Đậy kín nắp, tránh ánh nắng trực tiếp và nguồn nhiệt.",
+        shelfLife: "Bảo quản kín, càng ủ lâu vị càng dịu (chỉ dành cho người 18+)."
       },
       {
-        id: 'ruou-nep-cai-hoa-vang',
-        name: 'Rượu nếp cái hoa vàng',
-        category: 'Rượu',
+        id: "ruou-nep-cai-hoa-vang",
+        order: 3,
         hot: false,
-        thu_tu: 3,
-        status: 'Còn hàng',
+        active: true,
+        name: "Rượu nếp cái hoa vàng",
+        category: "Rượu",
+        unit: "Chai 1L / Can 5L / Can 10L",
+        price: 60000,
+        variants: [
+          { label: "1L", price: 60000 },
+          { label: "5L", price: 300000 },
+          { label: "10L", price: 600000 }
+        ],
+        status: "Còn hàng",
+        image: "images/ruou-nep-cai-hoa-vang.jpg",
         isAlcohol: true,
-        pricePerUnit: 60000,
-        unitLabel: 'L',
-        variants: [1, 5, 10],
-        image: 'images/ruou-nep-cai-hoa-vang.jpg',
-        usage: 'Dùng trong bữa cơm hoặc làm rượu nền ngâm trái cây, thảo mộc theo mùa.',
-        storage: 'Đậy kín tránh bay hơi, bảo quản nơi khô thoáng.',
-        shelfLife: 'Dùng tốt trên 24 tháng khi đậy kín.'
+        shortDesc: "Rượu nếp thơm mùi men gạo quê, êm cổ, hợp ngâm thêm trái cây hoặc uống trực tiếp.",
+        usage: "Dùng trong bữa cơm hoặc làm nền ngâm rượu hoa quả tại nhà.",
+        storage: "Đậy chặt nắp, bảo quản nơi mát, tránh nắng.",
+        shelfLife: "Ổn định lâu dài khi bảo quản kín (sản phẩm 18+)."
       },
       {
-        id: 'nem-tom-pho-mai',
-        name: 'Nem tôm phô mai',
-        category: 'Đồ đông',
+        id: "nem-tom-pho-mai",
+        order: 4,
         hot: true,
-        thu_tu: 4,
-        status: 'Còn hàng',
-        isAlcohol: false,
+        active: true,
+        name: "Nem tôm phô mai",
+        category: "Đồ đông",
+        unit: "Set 10 cái",
         price: 170000,
-        packLabel: '10 cái',
-        image: 'images/nem-tom-pho-mai.jpg',
-        usage: 'Chiên ngập dầu lửa vừa hoặc nồi chiên không dầu 170–180°C khoảng 10–12 phút tới khi vàng giòn.',
-        storage: 'Bảo quản ngăn đông tủ lạnh (-18°C), bọc kín tránh ám mùi.',
-        shelfLife: 'Khoảng 1–2 tháng ở ngăn đông.'
+        status: "Còn hàng",
+        image: "images/nem-tom-pho-mai.jpg",
+        isAlcohol: false,
+        shortDesc: "Nhân tôm giòn ngọt quyện phô mai béo ngậy, trẻ nhỏ và người lớn đều mê.",
+        usage: "Chiên ngập dầu lửa vừa hoặc dùng nồi chiên không dầu (180°C) đến khi vàng giòn.",
+        storage: "Cấp đông ở ngăn đá (-18°C), đậy kín hộp tránh ám mùi.",
+        shelfLife: "Khoảng 1–2 tháng trong ngăn đá kín."
       },
       {
-        id: 'nem-truyen-thong',
-        name: 'Nem truyền thống',
-        category: 'Đồ đông',
+        id: "nem-truyen-thong",
+        order: 5,
         hot: false,
-        thu_tu: 5,
-        status: 'Còn hàng',
-        isAlcohol: false,
+        active: true,
+        name: "Nem truyền thống",
+        category: "Đồ đông",
+        unit: "Set 7 cái to",
         price: 110000,
-        packLabel: '7 cái to',
-        image: 'images/nem-truyen-thong.jpg',
-        usage: 'Chiên lửa vừa tới khi vỏ giòn đều, vớt giấy thấm dầu, ăn kèm nước mắm chua ngọt.',
-        storage: 'Ngăn đông tủ lạnh (-18°C), không cấp đông lại sau khi rã đông hoàn toàn.',
-        shelfLife: 'Khoảng 1–2 tháng ở ngăn đông.'
+        status: "Còn hàng",
+        image: "images/nem-truyen-thong.jpg",
+        isAlcohol: false,
+        shortDesc: "Cuốn đầy đặn chuẩn vị nhà làm, nhân đậm đà thơm tiêu mộc nhĩ.",
+        usage: "Chiên rán 2 lửa hoặc quay nồi chiên không dầu để vỏ giòn lâu.",
+        storage: "Bảo quản ngăn đá tủ lạnh, lấy ra chiên không cần rã đông lâu.",
+        shelfLife: "Khoảng 1–2 tháng khi giữ đông kín."
       },
       {
-        id: 'cha-ram-tom-dat',
-        name: 'Chả ram tôm đất',
-        category: 'Đồ đông',
+        id: "cha-ram-tom-dat",
+        order: 6,
         hot: true,
-        thu_tu: 6,
-        status: 'Còn hàng',
-        isAlcohol: false,
+        active: true,
+        name: "Chả ram tôm đất",
+        category: "Đồ đông",
+        unit: "Hộp 400g (15–17 cái)",
         price: 140000,
-        packLabel: 'Hộp 400g · 15–17 cái',
-        image: 'images/cha-ram-tom-dat.jpg',
-        usage: 'Bỏ trực tiếp từ ngăn đông vào dầu nóng vừa, chiên 5–7 phút vàng giòn, cuốn rau sống bún tươi.',
-        storage: 'Ngăn đông tủ lạnh, đậy kín hộp sau khi lấy một phần.',
-        shelfLife: 'Khoảng 2–3 tháng ở ngăn đông.'
-      },
-      {
-        id: 'mam-tep-chung-thit',
-        name: 'Mắm tép chưng thịt đặc biệt',
-        category: 'Gia vị',
-        hot: true,
-        thu_tu: 7,
-        status: 'Còn hàng',
+        status: "Còn hàng",
+        image: "images/cha-ram-tom-dat.jpg",
         isAlcohol: false,
+        shortDesc: "Cuốn nhỏ gọn, vỏ bánh tráng giòn rụm kèm tôm đất nguyên con ngọt thịt.",
+        usage: "Chiên thẳng không cần rã đông ở lửa vừa khoảng 5–7 phút cho vàng đều.",
+        storage: "Bảo quản ngăn đá, bọc kín sau khi mở hộp.",
+        shelfLife: "Khoảng 2–3 tháng ở ngăn đá (-18°C)."
+      },
+      {
+        id: "mam-tep-chung-thit",
+        order: 7,
+        hot: true,
+        active: true,
+        name: "Mắm tép chưng thịt đặc biệt",
+        category: "Gia vị",
+        unit: "Hộp 300g",
         price: 130000,
-        packLabel: 'Hộp 300g',
-        image: 'images/mam-tep-chung-thit.jpg',
-        usage: 'Ăn liền với cơm nóng, xôi trắng, cháo hoặc bánh mì; dùng thìa khô sạch mỗi lần múc.',
-        storage: 'Đậy kín nắp, bảo quản ngăn mát tủ lạnh sau khi mở.',
-        shelfLife: '7–10 ngày ngăn mát sau khi mở nắp (hoặc 1 tháng khi chưa khui).'
+        status: "Còn hàng",
+        image: "images/mam-tep-chung-thit.jpg",
+        isAlcohol: false,
+        shortDesc: "Thịt xay mềm đậm vị, thơm mắm tép sả riềng, ăn kèm cơm nóng, xôi hay bánh mì đều hợp.",
+        usage: "Ăn liền hoặc hâm nóng nhanh bằng chảo/lò vi sóng trước khi dùng.",
+        storage: "Đậy kín nắp, để ngăn mát tủ lạnh và dùng thìa khô sạch khi lấy.",
+        shelfLife: "Khoảng 2–3 tuần trong ngăn mát tủ lạnh."
       }
     ];
 
-    /**
-     * =========================================================================
-     * DỮ LIỆU CẨM NANG MẪU (ẢNH TỈ LỆ 4:5 TRONG THƯ MỤC images/)
-     * =========================================================================
-     */
-    const DEFAULT_GUIDES = [
+    /* Cẩm nang bếp (tỉ lệ ảnh 4:5) — điền relatedProductId để nối sang món bán */
+    let GUIDES = [
       {
-        id: 'cam-nang-bap-bo',
-        title: 'Bắp bò kho gừng',
-        group: 'Công thức',
-        image: 'images/cam-nang-bap-bo.jpg',
-        summary: 'Ướp sâu 4–8 tiếng, kho lửa nhỏ 50–75 phút rồi để nguội thái mỏng cho thớ thịt đẹp, không khô.',
-        ingredients: ['1kg bắp bò', 'Nước mắm ngon', 'Gừng già đập dập & thái sợi', 'Tiêu xanh'],
+        id: "g-bap-bo",
+        title: "Bắp bò kho gừng ấm bụng",
+        category: "Món ngon mỗi ngày",
+        image: "images/cam-nang-bap-bo.jpg",
+        summary: "Thịt mềm thơm gừng sả, ăn cùng cơm nóng những ngày se lạnh rất đưa cơm.",
+        ingredients: ["500g bắp bò hoa", "1 củ gừng già thái sợi", "2 nhánh sả đập dập", "Nước mắm, tiêu, chút đường thốt nốt"],
         steps: [
-          'Rửa sạch bắp bò, ướp với nước mắm, gừng và tiêu xanh trong 4–8 tiếng cho thấm.',
-          'Kho lửa nhỏ 50–75 phút tới khi thịt mềm vừa ý.',
-          'Để nguội hẳn rồi thái lát mỏng để miếng thịt giữ nước và không bị nát.'
+          "Chần sơ bắp bò với nước sôi và vài lát gừng cho sạch, sau đó cắt miếng vừa ăn.",
+          "Ướp thịt với gừng sợi, sả, nước mắm, tiêu trong khoảng 20 phút.",
+          "Áp chảo săn mặt rồi thêm nước ấm ngập mặt, đun nhỏ lửa tới khi mềm và nước sánh lại."
         ],
-        tip: 'Thái mỏng dùng nguội chấm muối tiêu chanh hoặc ăn kèm cơm nóng đều ngon.',
-        linkedProductIds: ['ruou-tao-meo']
+        tip: "Thêm một chút rượu nấu hoặc rượu nếp vào bước ướp giúp thịt bò dậy mùi thơm hơn.",
+        relatedProductId: "ruou-nep-cai-hoa-vang"
       },
       {
-        id: 'cam-nang-gio-thu',
-        title: 'Giò thủ truyền thống',
-        group: 'Công thức',
-        image: 'images/cam-nang-gio-thu.jpg',
-        summary: 'Sơ chế tai mũi sạch thơm bằng chút rượu nếp, xào mộc nhĩ nấm hương và ép chặt khi còn nóng.',
-        ingredients: ['Tai heo, mũi heo (hoặc chân giò) 1kg', 'Mộc nhĩ, nấm hương khô', 'Rượu nếp cái hoa vàng để khử mùi', 'Tiêu hạt đập dập, nước mắm'],
+        id: "g-gio-thu",
+        title: "Giò thủ giòn sần sật ít ngấy",
+        category: "Món ngon mỗi ngày",
+        image: "images/cam-nang-gio-thu.jpg",
+        summary: "Cân đối tai, lưỡi, mộc nhĩ và tiêu sọ giúp khoanh giò chắc, không bị mỡ.",
+        ingredients: ["Tai heo, mũi/lưỡi heo", "Mộc nhĩ, nấm hương", "Hành tím, tiêu đập dập, nước mắm ngon"],
         steps: [
-          'Chà sạch tai mũi heo với muối và chút rượu nếp cái hoa vàng, chần sơ rồi thái mỏng.',
-          'Xào lửa lớn cho săn, thêm mộc nhĩ, nấm hương, nước mắm và tiêu hạt đảo đến khi dính dẻo.',
-          'Cho vào khuôn ép thật chặt khi còn nóng, để nguội hẳn rồi cất ngăn mát 6–8 tiếng trước khi cắt.'
+          "Làm sạch tai và thịt với muối, gừng, chần qua rồi thái mỏng vừa miếng.",
+          "Xào săn thịt trên lửa vừa với hành tím và nước mắm cho dậy mùi.",
+          "Cho mộc nhĩ, nấm hương, tiêu vào đảo nhanh tay rồi gói chặt khi còn nóng, ép nguội."
         ],
-        tip: 'Bọc kín bằng màng bọc thực phẩm hoặc lá chuối để giữ mùi thơm.',
-        linkedProductIds: ['ruou-nep-cai-hoa-vang']
+        tip: "Bảo quản ngăn mát trước khi cắt giúp khoanh giò đứng dáng, giòn đều.",
+        relatedProductId: "mam-tep-chung-thit"
       },
       {
-        id: 'cam-nang-xoi-vo',
-        title: 'Xôi vò đỗ xanh tơi hạt',
-        group: 'Công thức',
-        image: 'images/cam-nang-xoi-vo.jpg',
-        summary: 'Đồ xôi hai lửa cho hạt nếp áo đều đỗ xanh, rắc thêm thìa mắm tép chưng thịt đậm đà.',
-        ingredients: ['Gạo nếp cái hoa vàng 500g', 'Đỗ xanh xát vỏ 250g', 'Mỡ gà hoặc dầu ăn, muối tinh'],
+        id: "g-xoi-vo",
+        title: "Xôi vò đỗ xanh tơi hạt",
+        category: "Món ngon mỗi ngày",
+        image: "images/cam-nang-xoi-vo.jpg",
+        summary: "Bí quyết trộn đỗ tán nhuyễn và đồ hai lửa để hạt nếp tơi bóng, không nhão.",
+        ingredients: ["500g gạo nếp cái hoa vàng", "250g đỗ xanh tách vỏ", "Chút muối, dầu ăn hoặc mỡ gà"],
         steps: [
-          'Ngâm gạo 6–8 tiếng, ngâm đỗ 3–4 tiếng rồi đồ chín, giã tơi mịn.',
-          'Trộn gạo ráo nước với 1/2 phần đỗ, muối và 1 thìa mỡ gà rồi đồ lửa 1 khoảng 20 phút.',
-          'Xới tơi, trộn nốt phần đỗ còn lại rồi đồ lửa 2 thêm 10–15 phút.'
+          "Ngâm gạo và đỗ riêng qua đêm, để thật ráo rồi hấp chín đỗ và giã nhuyễn khi còn ấm.",
+          "Trộn đỗ cùng nếp với chút muối và thìa dầu ăn để đỗ áo đều từng hạt.",
+          "Đồ lần 1 khoảng 25 phút, tơi ra quạt nguội bớt rồi đồ thêm lần 2 khoảng 10 phút."
         ],
-        tip: 'Hợp ăn sáng cùng mắm tép chưng thịt đặc biệt của Muối.',
-        linkedProductIds: ['mam-tep-chung-thit']
+        tip: "Xôi vò nguội vẫn mềm tơi, ăn kèm mắm tép chưng thịt rất hợp cho bữa sáng nhanh.",
+        relatedProductId: "mam-tep-chung-thit"
       },
       {
-        id: 'cam-nang-trung-ngam-tuong',
-        title: 'Trứng lòng đào ngâm tương',
-        group: 'Công thức',
-        image: 'images/cam-nang-trung-ngam-tuong.jpg',
-        summary: 'Canh chuẩn 6 phút 30 giây, ngâm nước tương hành tỏi vừng rang béo dẻo.',
-        ingredients: ['6 quả trứng gà', '100ml nước tương + 100ml nước lọc', '2 thìa đường, hành lá, hành tây, tỏi, ớt, vừng rang'],
+        id: "g-trung-ngam",
+        title: "Trứng lòng đào ngâm tương",
+        category: "Món ngon mỗi ngày",
+        image: "images/cam-nang-trung-ngam.jpg",
+        summary: "Món ăn kèm cơm nóng cực tiện, làm một hộp để ngăn mát dùng dần vài ngày.",
+        ingredients: ["6 quả trứng gà", "Nước tương, nước lọc", "Hành lá, tỏi, ớt, mè rang"],
         steps: [
-          'Nước sôi mới thả trứng, luộc đúng 6 phút 30 giây.',
-          'Vớt ra ngâm nước đá 5–10 phút rồi bóc vỏ.',
-          'Khuấy tan nước tương, nước lọc, đường và gia vị, ngâm ngập trứng tối thiểu 6 tiếng trong ngăn mát.'
+          "Luộc trứng từ nước sôi vừa lửa khoảng 6 phút 30 giây rồi ngâm ngay nước đá lạnh.",
+          "Pha nước tương với nước lọc, hành tỏi ớt băm và chút vị ngọt dịu theo khẩu vị.",
+          "Bóc vỏ trứng, đổ nước tương ngập mặt rồi để ngăn mát từ 6–12 giờ là thấm."
         ],
-        tip: 'Dùng ngon nhất trong 2–3 ngày ở ngăn mát.',
-        linkedProductIds: []
+        tip: "Nên dùng thìa sạch gắp trứng và ăn hết trong khoảng 3–4 ngày.",
+        relatedProductId: null
       },
       {
-        id: 'cam-nang-chien-nem',
-        title: 'Mẹo chiên nem & chả ram vàng giòn rụm',
-        group: 'Mẹo bếp',
-        image: 'images/cam-nang-chien-nem.jpg',
-        summary: 'Bí quyết chiên hai lửa giúp vỏ nem và chả ram giòn lâu, ráo dầu mà bên trong vẫn mềm ngọt.',
-        ingredients: ['Chả ram tôm đất hoặc Nem tôm phô mai Muối', 'Dầu ăn sạch, giấy thấm dầu'],
+        id: "g-chien-nem",
+        title: "Mẹo chiên nem & chả ram vàng giòn ráo dầu",
+        category: "Mẹo bếp",
+        image: "images/cam-nang-chien-nem.jpg",
+        summary: "Không cần rã đông lâu vẫn giòn lâu, vỏ không bị ỉu hay vỡ nhân.",
+        ingredients: ["Nem / chả ram đông lạnh", "Dầu ăn đủ ngập nửa cuốn", "Giấy thấm dầu"],
         steps: [
-          'Chả ram chiên thẳng từ ngăn đông; nem to chỉ rã đông sơ bên ngoài.',
-          'Chiên lần 1 lửa vừa cho chín đều và se vàng, vớt ra giấy thấm dầu.',
-          'Ngay trước khi ăn, chiên nhanh lần 2 lửa vừa-lớn 1–2 phút cho vỏ giòn rụm.'
+          "Làm nóng dầu vừa phải (thử đầu đũa sủi bọt nhỏ là được), thả nem khi còn lạnh.",
+          "Giữ lửa vừa để nhân chín đều từ trong ra ngoài trước khi tăng nhẹ lửa tạo màu vàng.",
+          "Vớt ra giấy thấm dầu và xếp đứng hoặc thưa nhau cho hơi nước thoát hết."
         ],
-        tip: 'Có thể dùng nồi chiên không dầu ở 170–180°C trong 10–12 phút.',
-        linkedProductIds: ['cha-ram-tom-dat', 'nem-tom-pho-mai']
+        tip: "Với nồi chiên không dầu, quét lớp dầu mỏng quanh vỏ và chiên 180°C, lật giữa chừng.",
+        relatedProductId: "cha-ram-tom-dat"
       },
       {
-        id: 'cam-nang-bao-quan',
-        title: 'Cách bảo quản đồ đông & rượu ngâm tại nhà',
-        group: 'Chọn & bảo quản',
-        image: 'images/cam-nang-bao-quan.jpg',
-        summary: 'Chia khẩu phần vừa ăn cho ngăn đông, đặt bình rượu tránh nắng giữ hương thơm bền lâu.',
-        ingredients: ['Hộp kín nắp hoặc túi zip sạch', 'Nơi râm mát, tránh nắng trực tiếp'],
+        id: "g-bao-quan",
+        title: "Chọn & bảo quản đồ đông, mắm tép, rượu ngâm",
+        category: "Chọn & bảo quản",
+        image: "images/cam-nang-bao-quan.jpg",
+        summary: "Giữ trọn vị tươi ngon, không bị ám mùi tủ lạnh hay giảm chất lượng.",
+        ingredients: ["Hộp kín hoặc túi zip", "Thìa sạch khô ráo", "Nơi thoáng mát tránh nắng"],
         steps: [
-          'Đồ đông nên chia từng phần vừa 1 bữa, bọc kín để tránh đóng tuyết và ám mùi tủ lạnh.',
-          'Không cấp đông lại thực phẩm đã rã đông hoàn toàn.',
-          'Rượu ngâm (mơ, táo mèo, nếp cái hoa vàng) đậy nắp chặt, tránh đặt gần bếp gas hoặc cửa sổ nắng gắt.'
+          "Đồ đông (nem, chả ram): chia sẵn theo bữa, bọc kín và giữ ổn định ngăn đá.",
+          "Mắm tép chưng thịt: luôn dùng thìa khô, sạch khi múc và đậy nắp kín trong ngăn mát.",
+          "Rượu ngâm: đậy chặt nắp sau khi rót, cất nơi râm mát, tránh ánh sáng trực tiếp."
         ],
-        tip: 'Rượu bảo quản kín càng lâu hương vị càng dịu êm.',
-        linkedProductIds: ['ruou-mo']
+        tip: "Không rã đông rồi cấp đông lại đồ đông lạnh để tránh làm nhão vỏ và giảm độ ngọt.",
+        relatedProductId: "ruou-mo"
       }
     ];
 
-    /**
-     * =========================================================================
-     * TRẠNG THÁI ỨNG DỤNG
-     * =========================================================================
-     */
+    const GUIDE_CATS = ["Tất cả", "Món ngon mỗi ngày", "Mẹo bếp", "Chọn & bảo quản"];
+
+    /* Trạng thái ứng dụng */
     const state = {
-      activeTab: 'shop',
-      selectedCategory: 'Tất cả',
-      selectedGuideGroup: 'Tất cả',
-      guideSearch: '',
-      products: [...DEFAULT_PRODUCTS],
-      guides: [...DEFAULT_GUIDES],
-      categoryStatuses: { ...APP_CONFIG.categoryStatuses },
+      activeTab: "shop",
+      activeCat: "Tất cả",
+      activeGuideCat: "Tất cả",
+      guideQuery: "",
+      selectedVariants: {},
       cart: [],
-      cartAddress: '',
-      cartNote: '',
-      botHistory: [],
-      modalVariant: 1,
-      modalQty: 1
+      msgIntent: "Đặt các món trong giỏ",
+      customerAddress: ""
     };
 
-    const CART_LS_KEY = 'muoi_cart_v3';
+    try {
+      const saved = JSON.parse(localStorage.getItem("muoi_cart_v1") || "[]");
+      if (Array.isArray(saved)) state.cart = saved;
+    } catch (_) {}
 
-    /**
-     * =========================================================================
-     * TIỆN ÍCH CHUNG
-     * =========================================================================
-     */
-    function formatVND(num) {
-      return `${(Number(num) || 0).toLocaleString('vi-VN')}đ`;
+    /* Hàm tiện ích */
+    const fmt = (n) => Number(n || 0).toLocaleString("vi-VN") + "đ";
+    const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").trim();
+    const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+    function saveCart() {
+      try { localStorage.setItem("muoi_cart_v1", JSON.stringify(state.cart)); } catch (_) {}
     }
 
-    function formatShortK(num) {
-      const n = Number(num) || 0;
-      if (n >= 1000 && n % 1000 === 0) return `${(n / 1000).toLocaleString('vi-VN')}k`;
-      return `${n.toLocaleString('vi-VN')}đ`;
+    function showToast(text) {
+      const el = document.getElementById("toast");
+      el.textContent = text;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2100);
     }
 
-    function normalizeVN(str) {
-      return String(str || '')
-        .toLowerCase()
-        .normalize('NFD')
-        .replace(/[\u0300-\u036f]/g, '')
-        .replace(/đ/g, 'd')
-        .replace(/[^a-z0-9\s]/g, ' ')
-        .replace(/\s+/g, ' ')
-        .trim();
-    }
-
-    function escapeHtml(str) {
-      return String(str || '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#39;');
-    }
-
-    let toastTimer = null;
-    function showToast(msg) {
-      const wrap = document.getElementById('toast');
-      document.getElementById('toastInner').textContent = msg;
-      wrap.classList.remove('opacity-0', '-translate-y-2');
-      wrap.classList.add('opacity-100', 'translate-y-0');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        wrap.classList.add('opacity-0', '-translate-y-2');
-        wrap.classList.remove('opacity-100', 'translate-y-0');
-      }, 2700);
-    }
-
-    function copyText(text) {
-      try {
-        const ta = document.createElement('textarea');
-        ta.value = text;
-        ta.setAttribute('readonly', '');
-        ta.style.position = 'fixed';
-        ta.style.left = '-9999px';
-        document.body.appendChild(ta);
-        ta.select();
-        ta.setSelectionRange(0, text.length);
-        const ok = document.execCommand('copy');
-        document.body.removeChild(ta);
-        return ok;
-      } catch (e) {
-        return false;
+    /* Hình SVG phong cách Zen tự động thay thế khi chưa up ảnh */
+    function makeFallbackSvg(label, isLogo, isGuide) {
+      const safeLabel = (label || "Muối").slice(0, 22).replace(/[<>&"']/g, "");
+      if (isLogo) {
+        return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(
+          `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+            <rect width="120" height="120" rx="60" fill="#EFE4D2"/>
+            <path d="M22 62C20 34 45 18 72 22C98 26 108 50 99 76C90 100 62 106 39 94C27 87 23 76 22 62Z" fill="#A33B2A"/>
+            <text x="60" y="66" text-anchor="middle" fill="#F6F0E6" font-family="Georgia,serif" font-size="24" font-weight="bold">MUỐI</text>
+          </svg>`
+        );
       }
+      const w = isGuide ? 320 : 300;
+      const h = isGuide ? 400 : 300;
+      const cy = Math.round(h * 0.44);
+      const ty = Math.round(h * 0.72);
+      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(
+        `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}">
+          <rect width="${w}" height="${h}" fill="#EDE2D2"/>
+          <rect x="14" y="14" width="${w - 28}" height="${h - 28}" rx="18" fill="none" stroke="#B89364" stroke-opacity="0.45" stroke-dasharray="5 5"/>
+          <circle cx="${w / 2}" cy="${cy}" r="54" fill="#F6F0E6"/>
+          <path d="M${w / 2 - 26} ${cy + 14} C${w / 2 - 8} ${cy - 22}, ${w / 2 + 12} ${cy - 26}, ${w / 2 + 28} ${cy - 10} C${w / 2 + 14} ${cy + 12}, ${w / 2 - 6} ${cy + 20}, ${w / 2 - 26} ${cy + 14}Z" fill="#DCE5D8" stroke="#5F775A" stroke-width="2"/>
+          <circle cx="${w / 2 + 6}" cy="${cy - 4}" r="6" fill="#A33B2A" fill-opacity="0.82"/>
+          <text x="${w / 2}" y="${ty}" text-anchor="middle" fill="#705F53" font-family="Georgia,serif" font-size="16" font-weight="bold">${safeLabel}</text>
+          <text x="${w / 2}" y="${ty + 20}" text-anchor="middle" fill="#9A8879" font-family="sans-serif" font-size="11">Ảnh đang cập nhật</text>
+        </svg>`
+      );
     }
 
-    // Mở Google Maps chỉ đường để khách xem khoảng cách sơ bộ
-    function openGoogleMapsDistance(inputId = '') {
-      let dest = '';
-      if (inputId) {
-        const el = document.getElementById(inputId);
-        if (el) dest = el.value.trim();
-      } else if (state.cartAddress) {
-        dest = state.cartAddress.trim();
-      }
-
-      const origin = (APP_CONFIG.pickupMapQuery || '').trim();
-      const params = new URLSearchParams({ api: '1' });
-      if (origin) params.set('origin', origin);
-      if (dest) params.set('destination', dest);
-
-      const url = `https://www.google.com/maps/dir/?${params.toString()}`;
-      window.open(url, '_blank', 'noopener');
-    }
-
-    // SVG placeholder Zen khi chưa tải ảnh lên thư mục images/
-    function createFallbackSVG(title, category, isPortrait = false) {
-      const bgMap = {
-        'Rượu': '#D8E0D6',
-        'Đồ đông': '#E7DDD0',
-        'Gia vị': '#F4E3DE',
-        'Món ngọt': '#D8E0D6',
-        'Công thức': '#D8E0D6',
-        'Mẹo bếp': '#E7DDD0',
-        'Chọn & bảo quản': '#F4E3DE'
-      };
-      const bg = bgMap[category] || '#EFE6D8';
-      const w = 320;
-      const h = isPortrait ? 400 : 320;
-      const shortTitle = title.length > 26 ? `${title.slice(0, 24)}…` : title;
-      const svg = `
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}">
-          <rect width="${w}" height="${h}" fill="${bg}"/>
-          <circle cx="${w - 42}" cy="44" r="56" fill="#FDFBF7" fill-opacity="0.48"/>
-          <path d="M24 ${h - 24} Q ${w / 2} ${h - 80} ${w - 24} ${h - 28}" stroke="#A33B2A" stroke-opacity="0.22" stroke-width="2" fill="none"/>
-          <g transform="translate(${w / 2 - 26}, ${h / 2 - 58})" stroke="#6B5A4E" stroke-opacity="0.6" stroke-width="2" fill="none">
-            <path d="M12 18h28l-4 22H16L12 18z"/>
-            <path d="M18 18c1-8 5-12 8-12s7 4 8 12"/>
-          </g>
-          <text x="${w / 2}" y="${h / 2 + 12}" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#2E2620">${escapeHtml(shortTitle)}</text>
-          <text x="${w / 2}" y="${h / 2 + 34}" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#A33B2A">Muối · ${escapeHtml(category)}</text>
-        </svg>
-      `;
-      return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
-    }
-
-    /**
-     * =========================================================================
-     * ĐỒNG BỘ GOOGLE SHEETS ẨN (CHỈ CHẠY KHI APP_CONFIG CÓ LINK CSV)
-     * =========================================================================
-     */
-    function parseCSV(text) {
-      const rows = [];
-      let row = [];
-      let field = '';
-      let inQuotes = false;
-
-      for (let i = 0; i < text.length; i++) {
-        const ch = text[i];
-        const next = text[i + 1];
-        if (inQuotes) {
-          if (ch === '"' && next === '"') { field += '"'; i++; }
-          else if (ch === '"') { inQuotes = false; }
-          else { field += ch; }
-        } else {
-          if (ch === '"') { inQuotes = true; }
-          else if (ch === ',') { row.push(field.trim()); field = ''; }
-          else if (ch === '\r' && next === '\n') { row.push(field.trim()); rows.push(row); row = []; field = ''; i++; }
-          else if (ch === '\n' || ch === '\r') { row.push(field.trim()); rows.push(row); row = []; field = ''; }
-          else { field += ch; }
-        }
-      }
-      if (field.length > 0 || row.length > 0) {
-        row.push(field.trim());
-        rows.push(row);
-      }
-      if (rows.length < 2) return [];
-      const headers = rows[0].map(h => h.replace(/^\uFEFF/, '').trim().toLowerCase());
-      return rows.slice(1).filter(r => r.some(Boolean)).map(r => {
-        const obj = {};
-        headers.forEach((h, idx) => { obj[h] = (r[idx] || '').trim(); });
-        return obj;
+    function attachFallback(img, label, isLogo = false, isGuide = false) {
+      if (!img) return;
+      img.addEventListener("error", function onErr() {
+        img.removeEventListener("error", onErr);
+        img.src = makeFallbackSvg(label, isLogo, isGuide);
       });
     }
 
-    function withCacheBust(url) {
-      const sep = url.includes('?') ? '&' : '?';
-      return `${url}${sep}t=${Date.now()}`;
+    function getProductVariant(p) {
+      if (!p.variants || !p.variants.length) return { label: p.unit, price: p.price };
+      const idx = state.selectedVariants[p.id] || 0;
+      return p.variants[idx] || p.variants[0];
     }
 
-    async function loadRemoteData() {
-      if (APP_CONFIG.sheetSettingsCsvUrl) {
-        try {
-          const res = await fetch(withCacheBust(APP_CONFIG.sheetSettingsCsvUrl));
-          if (res.ok) {
-            parseCSV(await res.text()).forEach(r => {
-              if (r.danh_muc && r.thong_bao) state.categoryStatuses[r.danh_muc] = r.thong_bao;
-            });
-          }
-        } catch (e) { /* Im lặng dùng dữ liệu mặc định */ }
+    function getMapsLink(destination) {
+      const origin = encodeURIComponent(APP_CONFIG.mapsOrigin || "Chương Mỹ, Hà Nội");
+      if (destination && destination.trim()) {
+        return `https://www.google.com/maps/dir/?api=1&origin=${origin}&destination=${encodeURIComponent(destination.trim())}`;
       }
-
-      if (APP_CONFIG.sheetProductsCsvUrl) {
-        try {
-          const res = await fetch(withCacheBust(APP_CONFIG.sheetProductsCsvUrl));
-          if (res.ok) {
-            const mapped = parseCSV(await res.text())
-              .filter(r => r.name || r.ten)
-              .map((r, i) => {
-                const variantsRaw = (r.variants || r.tuy_chon || '').split('|').map(x => Number(x.replace(/[^\d.]/g, ''))).filter(Boolean);
-                const priceNum = Number(String(r.price || r.gia_so || '').replace(/[^\d]/g, '')) || 0;
-                return {
-                  id: r.id || `sp-${i + 1}`,
-                  name: r.name || r.ten,
-                  category: r.category || r.danh_muc || 'Gia vị',
-                  hot: /^(true|1|yes|co|có)$/i.test(r.hot || ''),
-                  thu_tu: Number(r.thu_tu || r.order) || (i + 1),
-                  status: r.status || r.tinh_trang || 'Còn hàng',
-                  isAlcohol: /^(true|1|yes|co|có)$/i.test(r.is_alcohol || '') || (r.category || r.danh_muc) === 'Rượu',
-                  pricePerUnit: variantsRaw.length ? priceNum : 0,
-                  unitLabel: r.unit_label || r.don_vi || 'L',
-                  variants: variantsRaw,
-                  price: variantsRaw.length ? 0 : priceNum,
-                  packLabel: r.pack_label || r.don_vi || '',
-                  image: r.image || r.anh_url || '',
-                  usage: r.usage || r.cach_dung || '',
-                  storage: r.storage || r.bao_quan || '',
-                  shelfLife: r.shelf_life || r.han_dung || ''
-                };
-              })
-              .sort((a, b) => a.thu_tu - b.thu_tu);
-            if (mapped.length) state.products = mapped;
-          }
-        } catch (e) { /* Im lặng dùng dữ liệu mặc định */ }
-      }
-
-      if (APP_CONFIG.sheetGuidesCsvUrl) {
-        try {
-          const res = await fetch(withCacheBust(APP_CONFIG.sheetGuidesCsvUrl));
-          if (res.ok) {
-            const mapped = parseCSV(await res.text())
-              .filter(r => r.title || r.tieu_de)
-              .map((r, i) => ({
-                id: r.id || `cn-${i + 1}`,
-                title: r.title || r.tieu_de,
-                group: r.group || r.nhom || 'Công thức',
-                image: r.image || r.anh_url || '',
-                summary: r.summary || r.tom_tat || '',
-                ingredients: (r.ingredients || r.nguyen_lieu || '').split('|').map(s => s.trim()).filter(Boolean),
-                steps: (r.steps || r.cach_lam || '').split('|').map(s => s.trim()).filter(Boolean),
-                tip: r.tip || r.meo || '',
-                linkedProductIds: (r.linked_product_ids || '').split('|').map(s => s.trim()).filter(Boolean)
-              }));
-            if (mapped.length) state.guides = mapped;
-          }
-        } catch (e) { /* Im lặng dùng dữ liệu mặc định */ }
-      }
-
-      renderAll();
+      return `https://www.google.com/maps/search/?api=1&query=${origin}`;
     }
 
-    /**
-     * =========================================================================
-     * GIỎ GOM TẠM (LƯU TRONG LOCALSTORAGE)
-     * =========================================================================
-     */
-    function loadCart() {
-      try {
-        const raw = localStorage.getItem(CART_LS_KEY);
-        state.cart = raw ? JSON.parse(raw) : [];
-      } catch {
-        state.cart = [];
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
       }
+      fallbackCopy(text);
+      return Promise.resolve();
+    }
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try { document.execCommand("copy"); } catch (_) {}
+      document.body.removeChild(ta);
     }
 
-    function saveCart() {
-      try {
-        localStorage.setItem(CART_LS_KEY, JSON.stringify(state.cart));
-      } catch {}
-      updateFloatingCartBtn();
+    /* Render liên kết mạng xã hội & nút Maps */
+    function renderStaticLinks() {
+      attachFallback(document.getElementById("shopLogo"), "Muối", true);
+      document.getElementById("policyMapsLink").href = getMapsLink("");
+
+      const links = [
+        APP_CONFIG.zaloUrl && `<a class="social-link zalo" href="${esc(APP_CONFIG.zaloUrl)}" target="_blank" rel="noopener">Zalo · ${esc(APP_CONFIG.zaloPhone)}</a>`,
+        APP_CONFIG.facebookUrl && `<a class="social-link fb" href="${esc(APP_CONFIG.facebookUrl)}" target="_blank" rel="noopener">Facebook</a>`,
+        APP_CONFIG.instagramUrl && `<a class="social-link ig" href="${esc(APP_CONFIG.instagramUrl)}" target="_blank" rel="noopener">Instagram</a>`,
+        APP_CONFIG.threadsUrl && `<a class="social-link" href="${esc(APP_CONFIG.threadsUrl)}" target="_blank" rel="noopener">Threads</a>`
+      ].filter(Boolean);
+      document.getElementById("socialRow").innerHTML = links.join("");
     }
 
-    function addToCart(productId, variantLiters = null, qty = 1) {
-      const p = state.products.find(x => x.id === productId);
-      if (!p) return;
-      if (normalizeVN(p.status).includes('tam het')) {
-        showToast('Món này tạm hết hàng rồi bạn ơi!');
+    /* Render hộp trạng thái gom đơn từng danh mục */
+    function renderBatchList() {
+      document.getElementById("batchList").innerHTML = Object.entries(CATEGORY_STATUS)
+        .map(([cat, note]) => `<div class="batch-row"><span class="batch-cat">${esc(cat)}</span><span class="batch-note">${esc(note)}</span></div>`)
+        .join("");
+    }
+
+    /* Render món hot ngang */
+    function renderHot() {
+      const list = PRODUCTS.filter((p) => p.active && p.hot).sort((a, b) => a.order - b.order);
+      const wrap = document.getElementById("hotList");
+      wrap.innerHTML = list.map((p) => {
+        const v = getProductVariant(p);
+        return `
+          <article class="hot-card" data-open-prod="${esc(p.id)}">
+            <div class="img-box">
+              <img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" data-fb-label="${esc(p.name)}" />
+              <span class="badge">Hot</span>
+              ${p.isAlcohol ? '<span class="badge-age">18+</span>' : ''}
+            </div>
+            <div class="hot-body">
+              <h3 class="hot-name">${esc(p.name)}</h3>
+              <div class="hot-price">${fmt(v.price)}${p.variants ? ' / ' + esc(v.label) : ''}</div>
+            </div>
+          </article>
+        `;
+      }).join("");
+      wrap.querySelectorAll("img").forEach((img) => attachFallback(img, img.dataset.fbLabel));
+    }
+
+    /* Render chips danh mục & menu */
+    function renderCatChips() {
+      document.getElementById("catChips").innerHTML = CATEGORIES.map((c) =>
+        `<button class="chip ${state.activeCat === c ? 'active' : ''}" data-cat="${esc(c)}" type="button">${esc(c)}</button>`
+      ).join("");
+    }
+
+    function renderProducts() {
+      const banner = document.getElementById("catStatusBanner");
+      if (state.activeCat !== "Tất cả" && CATEGORY_STATUS[state.activeCat]) {
+        banner.classList.remove("hidden");
+        banner.innerHTML = `<span>📅</span><span><strong>${esc(state.activeCat)}:</strong> ${esc(CATEGORY_STATUS[state.activeCat])}</span>`;
+      } else {
+        banner.classList.add("hidden");
+      }
+
+      const items = PRODUCTS
+        .filter((p) => p.active && (state.activeCat === "Tất cả" || p.category === state.activeCat))
+        .sort((a, b) => a.order - b.order);
+
+      const grid = document.getElementById("productGrid");
+      if (!items.length) {
+        grid.innerHTML = `
+          <div class="empty-state">
+            <strong>Danh mục ${esc(state.activeCat)} đang cập nhật</strong>
+            Nhắn Muối qua Zalo để hỏi nhanh các món theo mùa mới nhất nhé.
+            <div style="margin-top:10px;">
+              <a class="btn-mini" style="text-decoration:none;display:inline-block;" href="${esc(APP_CONFIG.zaloUrl)}" target="_blank" rel="noopener">Nhắn Zalo hỏi món</a>
+            </div>
+          </div>`;
         return;
       }
 
-      const isVar = p.variants && p.variants.length > 0;
-      const chosenVar = isVar ? (variantLiters || p.variants[0]) : null;
-      const key = isVar ? `${p.id}__${chosenVar}L` : p.id;
-      const unitPrice = isVar ? p.pricePerUnit * chosenVar : p.price;
-      const label = isVar ? `${chosenVar}${p.unitLabel || 'L'}` : (p.packLabel || '');
-
-      const existing = state.cart.find(item => item.key === key);
-      if (existing) existing.qty += qty;
-      else {
-        state.cart.push({
-          key,
-          productId: p.id,
-          name: p.name,
-          label,
-          unitPrice,
-          qty,
-          isAlcohol: Boolean(p.isAlcohol)
-        });
-      }
-
-      saveCart();
-      showToast(`Đã thêm ${p.name}${label ? ` (${label})` : ''} vào giỏ!`);
-    }
-
-    function changeCartQty(key, delta) {
-      const idx = state.cart.findIndex(x => x.key === key);
-      if (idx === -1) return;
-      state.cart[idx].qty += delta;
-      if (state.cart[idx].qty <= 0) state.cart.splice(idx, 1);
-      saveCart();
-      renderCartDrawer();
-    }
-
-    function removeCartItem(key) {
-      state.cart = state.cart.filter(x => x.key !== key);
-      saveCart();
-      renderCartDrawer();
-    }
-
-    function getCartTotals() {
-      const totalQty = state.cart.reduce((s, x) => s + x.qty, 0);
-      const totalPrice = state.cart.reduce((s, x) => s + x.unitPrice * x.qty, 0);
-      const hasAlcohol = state.cart.some(x => x.isAlcohol);
-      return { totalQty, totalPrice, hasAlcohol };
-    }
-
-    function updateFloatingCartBtn() {
-      const { totalQty, totalPrice } = getCartTotals();
-      const textEl = document.getElementById('floatingCartText');
-      textEl.textContent = totalQty > 0 ? `Giỏ (${totalQty} · ${formatShortK(totalPrice)})` : 'Giỏ gom tạm';
-    }
-
-    function buildOrderMessage() {
-      const { totalPrice, hasAlcohol } = getCartTotals();
-      const lines = state.cart.map(item =>
-        `- ${item.name}${item.label ? ` (${item.label})` : ''} x${item.qty} = ${formatVND(item.unitPrice * item.qty)}`
-      );
-      let msg = `Chào Muối, mình gửi đơn gom:\n${lines.join('\n')}\nTạm tính tiền hàng: ${formatVND(totalPrice)}\nPhí ship: Theo giá thị trường (shop báo rõ trước khi giao)`;
-      if (state.cartAddress.trim()) msg += `\nĐịa chỉ / khu vực: ${state.cartAddress.trim()}`;
-      if (state.cartNote.trim()) msg += `\nGhi chú: ${state.cartNote.trim()}`;
-      if (hasAlcohol) msg += `\n(Xác nhận: mình từ 18 tuổi trở lên)`;
-      return msg;
-    }
-
-    /**
-     * =========================================================================
-     * RENDER GIAO DIỆN
-     * =========================================================================
-     */
-    function openSocial(name, url) {
-      if (url && url.trim()) {
-        window.open(url, '_blank', 'noopener');
-      } else {
-        showToast(`Liên kết ${name} của Muối đang được cập nhật`);
-      }
-    }
-
-    function renderSocials() {
-      const items = [
-        { name: 'Zalo', short: 'Z', url: APP_CONFIG.zaloUrl },
-        { name: 'FB', short: 'FB', url: APP_CONFIG.facebookUrl },
-        { name: 'Threads', short: 'Th', url: APP_CONFIG.threadsUrl },
-        { name: 'IG', short: 'IG', url: APP_CONFIG.instagramUrl }
-      ];
-
-      document.getElementById('headerSocials').innerHTML = items.map(s => `
-        <button
-          type="button"
-          onclick="openSocial('${s.name}', '${escapeHtml(s.url)}')"
-          title="${s.name}"
-          class="w-7 h-7 rounded-full bg-beige-card border border-clay text-[10px] font-bold text-ink-muted hover:text-brick hover:border-brick transition"
-        >
-          ${s.short}
-        </button>
-      `).join('');
-
-      document.getElementById('footerSocialLinks').innerHTML = items.map(s => `
-        <button
-          type="button"
-          onclick="openSocial('${s.name}', '${escapeHtml(s.url)}')"
-          class="px-3.5 py-1.5 rounded-full bg-beige-card border border-clay text-[11px] font-semibold text-ink-muted hover:text-brick hover:border-brick transition"
-        >
-          ${s.name}
-        </button>
-      `).join('');
-    }
-
-    function getStatusBadgeClass(status) {
-      const norm = normalizeVN(status);
-      if (norm.includes('tam het')) return 'bg-clay text-ink-muted';
-      if (norm.includes('dat truoc')) return 'bg-brick-soft text-brick';
-      return 'bg-sage text-ink';
-    }
-
-    function renderHotProducts() {
-      const track = document.getElementById('hotProductsTrack');
-      const hotList = state.products.filter(p => p.hot).sort((a, b) => a.thu_tu - b.thu_tu);
-
-      track.innerHTML = hotList.map(p => {
-        const isOut = normalizeVN(p.status).includes('tam het');
-        const priceStr = p.variants?.length
-          ? `${formatShortK(p.pricePerUnit)}/${p.unitLabel}`
-          : formatShortK(p.price);
-        const fallback = createFallbackSVG(p.name, p.category, false);
+      grid.innerHTML = items.map((p) => {
+        const v = getProductVariant(p);
+        const isOut = p.status === "Tạm hết";
+        const statusClass = p.status === "Còn hàng" ? "status-ok" : p.status === "Đặt trước" ? "status-pre" : "status-out";
+        const variantsHtml = p.variants ? `
+          <div class="variant-row">
+            ${p.variants.map((vr, i) => `
+              <button class="var-btn ${(state.selectedVariants[p.id] || 0) === i ? 'active' : ''}" data-var-prod="${esc(p.id)}" data-var-idx="${i}" type="button">${esc(vr.label)}</button>
+            `).join("")}
+          </div>` : '';
 
         return `
-          <article class="snap-start shrink-0 w-[148px] rounded-2xl bg-beige-card border border-clay/80 shadow-card overflow-hidden flex flex-col ${isOut ? 'opacity-65' : ''}">
-            <button type="button" onclick="openProductModal('${p.id}')" class="relative block w-full overflow-hidden text-left">
-              <img
-                src="${escapeHtml(p.image || fallback)}"
-                alt="${escapeHtml(p.name)}"
-                class="w-full aspect-square object-cover bg-beige-soft"
-                loading="lazy"
-                onerror="this.onerror=null; this.src='${fallback}'"
-              />
-              <span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded-full text-[9px] font-bold ${getStatusBadgeClass(p.status)}">${escapeHtml(p.status)}</span>
-              ${p.isAlcohol ? `<span class="absolute top-1.5 right-1.5 px-1.5 py-0.5 rounded-full bg-ink/80 text-beige-card text-[9px] font-bold">18+</span>` : ''}
-            </button>
-            <div class="p-2.5 flex-1 flex flex-col">
-              <button type="button" onclick="openProductModal('${p.id}')" class="text-left text-xs font-bold text-ink leading-snug line-clamp-2 min-h-[2.1rem]">${escapeHtml(p.name)}</button>
-              <div class="mt-auto pt-1.5 flex items-center justify-between gap-1">
-                <span class="text-xs font-bold text-brick">${escapeHtml(priceStr)}</span>
-                <button
-                  type="button"
-                  ${isOut ? 'disabled' : ''}
-                  onclick="addToCart('${p.id}')"
-                  aria-label="Thêm ${escapeHtml(p.name)}"
-                  class="w-7 h-7 rounded-full bg-brick text-beige-card font-bold text-sm flex items-center justify-center active:scale-90 transition disabled:bg-clay disabled:text-ink-muted"
-                >
-                  +
-                </button>
+          <article class="prod-card ${isOut ? 'sold-out' : ''}">
+            <div class="prod-thumb" data-open-prod="${esc(p.id)}">
+              <img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" data-fb-label="${esc(p.name)}" />
+              ${p.isAlcohol ? '<span class="badge-age">18+</span>' : ''}
+            </div>
+            <div class="prod-info">
+              <div class="prod-meta-top">
+                <span class="status-tag ${statusClass}">${esc(p.status)}</span>
+                <span style="font-size:10.5px;color:var(--muted);">${esc(p.category)}</span>
+              </div>
+              <h3 class="prod-name" data-open-prod="${esc(p.id)}">${esc(p.name)}</h3>
+              <p class="prod-unit">${esc(p.variants ? "Chọn dung tích: " + v.label : p.unit)}</p>
+              ${variantsHtml}
+              <div class="prod-bottom">
+                <span class="prod-price">${fmt(v.price)}</span>
+                <div class="prod-actions">
+                  <button class="btn-mini ghost" data-open-prod="${esc(p.id)}" type="button">Xem</button>
+                  <button class="btn-mini" data-add-prod="${esc(p.id)}" ${isOut ? 'disabled' : ''} type="button">+ Giỏ</button>
+                </div>
               </div>
             </div>
           </article>
         `;
-      }).join('');
+      }).join("");
+      grid.querySelectorAll("img").forEach((img) => attachFallback(img, img.dataset.fbLabel));
     }
 
-    function renderCategoryTabs() {
-      document.getElementById('categoryTabs').innerHTML = CATEGORIES.map(cat => {
-        const active = state.selectedCategory === cat;
-        return `
-          <button
-            type="button"
-            onclick="selectCategory('${cat}')"
-            class="shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold transition ${
-              active ? 'bg-brick text-beige-card shadow-sm' : 'bg-beige-card text-ink-muted border border-clay'
-            }"
-          >
-            ${cat}
-          </button>
-        `;
-      }).join('');
-
-      const statusText = state.categoryStatuses[state.selectedCategory] || state.categoryStatuses['Tất cả'];
-      document.getElementById('categoryStatusBox').innerHTML = `
-        <strong class="text-brick">${escapeHtml(state.selectedCategory === 'Tất cả' ? 'Thông tin giao hàng' : `Nhóm ${state.selectedCategory}`)}:</strong>
-        ${escapeHtml(statusText)}
-      `;
-
-      document.getElementById('alcoholNoticeStrip').classList.toggle('hidden', state.selectedCategory !== 'Rượu');
+    /* Cẩm nang bếp */
+    function renderGuideChips() {
+      document.getElementById("guideChips").innerHTML = GUIDE_CATS.map((c) =>
+        `<button class="chip ${state.activeGuideCat === c ? 'active' : ''}" data-gcat="${esc(c)}" type="button">${esc(c)}</button>`
+      ).join("");
     }
 
-    function renderProductGrid() {
-      const wrap = document.getElementById('productGridWrap');
-      const items = state.products
-        .filter(p => state.selectedCategory === 'Tất cả' || p.category === state.selectedCategory)
-        .sort((a, b) => a.thu_tu - b.thu_tu);
+    function renderGuides() {
+      const q = norm(state.guideQuery);
+      const list = GUIDES.filter((g) => {
+        if (state.activeGuideCat !== "Tất cả" && g.category !== state.activeGuideCat) return false;
+        if (!q) return true;
+        const hay = norm([g.title, g.category, g.summary, ...(g.ingredients || []), g.tip].join(" "));
+        return hay.includes(q);
+      });
 
-      if (items.length === 0) {
-        wrap.innerHTML = `
-          <div class="rounded-2xl bg-beige-soft/80 border border-dashed border-clay p-6 text-center">
-            <p class="text-xs font-semibold text-ink">Đang cập nhật món theo mùa</p>
-            <p class="mt-1 text-[11px] text-ink-muted">Bạn có thể mở <strong>Hỏi nhanh</strong> để xem tình trạng nhóm ${escapeHtml(state.selectedCategory)} nhé.</p>
-            <button type="button" onclick="openBotDrawer('Tình trạng gom đơn?')" class="mt-3 px-4 py-1.5 rounded-full bg-beige-card border border-brick/40 text-[11px] font-semibold text-brick">Mở Hỏi nhanh</button>
-          </div>
-        `;
+      const grid = document.getElementById("guideGrid");
+      if (!list.length) {
+        grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;"><strong>Chưa tìm thấy bài phù hợp</strong>Thử gõ từ khóa khác như “bắp bò”, “nem”, “rượu” hoặc “bảo quản”.</div>`;
         return;
       }
 
-      wrap.innerHTML = `
-        <div class="grid grid-cols-2 gap-3">
-          ${items.map(p => {
-            const isOut = normalizeVN(p.status).includes('tam het');
-            const priceStr = p.variants?.length
-              ? `${formatShortK(p.pricePerUnit)}/${p.unitLabel}`
-              : formatShortK(p.price);
-            const subLabel = p.variants?.length ? 'Có 1L / 5L / 10L' : (p.packLabel || '');
-            const fallback = createFallbackSVG(p.name, p.category, false);
-
-            return `
-              <article class="rounded-2xl bg-beige-card border border-clay/80 shadow-card overflow-hidden flex flex-col ${isOut ? 'opacity-65' : ''}">
-                <button type="button" onclick="openProductModal('${p.id}')" class="relative block w-full overflow-hidden text-left">
-                  <img
-                    src="${escapeHtml(p.image || fallback)}"
-                    alt="${escapeHtml(p.name)}"
-                    class="w-full aspect-square object-cover bg-beige-soft"
-                    loading="lazy"
-                    onerror="this.onerror=null; this.src='${fallback}'"
-                  />
-                  <span class="absolute top-2 left-2 px-1.5 py-0.5 rounded-full text-[9px] font-bold ${getStatusBadgeClass(p.status)}">${escapeHtml(p.status)}</span>
-                  ${p.isAlcohol ? `<span class="absolute top-2 right-2 px-1.5 py-0.5 rounded-full bg-ink/80 text-beige-card text-[9px] font-bold">18+</span>` : ''}
-                </button>
-                <div class="p-2.5 flex-1 flex flex-col">
-                  <button type="button" onclick="openProductModal('${p.id}')" class="text-left text-xs font-bold text-ink leading-snug line-clamp-2 min-h-[2.1rem]">${escapeHtml(p.name)}</button>
-                  <p class="mt-0.5 text-[10px] text-ink-light truncate">${escapeHtml(subLabel)}</p>
-                  <div class="mt-auto pt-2 flex items-center justify-between gap-1">
-                    <span class="text-xs font-bold text-brick">${escapeHtml(priceStr)}</span>
-                    <button
-                      type="button"
-                      ${isOut ? 'disabled' : ''}
-                      onclick="addToCart('${p.id}')"
-                      class="px-2.5 py-1 rounded-full bg-brick text-beige-card text-[10px] font-bold active:scale-95 transition disabled:bg-clay disabled:text-ink-muted"
-                    >
-                      + Giỏ
-                    </button>
-                  </div>
-                </div>
-              </article>
-            `;
-          }).join('')}
-        </div>
-      `;
-    }
-
-    function renderGuideGroupTabs() {
-      document.getElementById('guideGroupTabs').innerHTML = GUIDE_GROUPS.map(g => {
-        const active = state.selectedGuideGroup === g;
-        return `
-          <button
-            type="button"
-            onclick="selectGuideGroup('${g}')"
-            class="shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold transition ${
-              active ? 'bg-brick text-beige-card shadow-sm' : 'bg-beige-card text-ink-muted border border-clay'
-            }"
-          >
-            ${g}
-          </button>
-        `;
-      }).join('');
-    }
-
-    function renderGuideList() {
-      const wrap = document.getElementById('guideListContainer');
-      const q = normalizeVN(state.guideSearch);
-      const list = state.guides
-        .filter(g => state.selectedGuideGroup === 'Tất cả' || g.group === state.selectedGuideGroup)
-        .filter(g => {
-          if (!q) return true;
-          const hay = normalizeVN(`${g.title} ${g.group} ${g.summary} ${g.ingredients.join(' ')}`);
-          return hay.includes(q);
-        });
-
-      if (list.length === 0) {
-        wrap.innerHTML = `
-          <div class="rounded-2xl bg-beige-soft/80 border border-dashed border-clay p-6 text-center">
-            <p class="text-xs font-semibold text-ink">Chưa thấy bài phù hợp</p>
-            <p class="mt-1 text-[11px] text-ink-muted">Thử gõ: <em>bap bo, ruou, nem, gio thu, xoi vo</em></p>
+      grid.innerHTML = list.map((g) => `
+        <article class="guide-card" data-open-guide="${esc(g.id)}">
+          <div class="guide-thumb">
+            <img src="${esc(g.image)}" alt="${esc(g.title)}" loading="lazy" data-fb-label="${esc(g.title)}" />
+            <span class="guide-cat-tag">${esc(g.category)}</span>
           </div>
-        `;
-        return;
-      }
-
-      wrap.innerHTML = list.map(g => {
-        const fallback = createFallbackSVG(g.title, g.group, true);
-        return `
-          <button
-            type="button"
-            onclick="openGuideModal('${g.id}')"
-            class="w-full text-left rounded-2xl bg-beige-card border border-clay/80 shadow-card p-2.5 flex gap-3 items-center active:scale-[0.99] transition"
-          >
-            <div class="shrink-0 w-[76px] rounded-xl overflow-hidden bg-beige-soft">
-              <img
-                src="${escapeHtml(g.image || fallback)}"
-                alt="${escapeHtml(g.title)}"
-                class="w-full aspect-[4/5] object-cover"
-                loading="lazy"
-                onerror="this.onerror=null; this.src='${fallback}'"
-              />
-            </div>
-            <div class="min-w-0 flex-1">
-              <span class="inline-block px-2 py-0.5 rounded-full bg-sage text-[10px] font-semibold text-ink mb-1">${escapeHtml(g.group)}</span>
-              <h3 class="text-sm font-bold text-ink leading-snug line-clamp-2">${escapeHtml(g.title)}</h3>
-              <p class="mt-1 text-[11px] text-ink-muted line-clamp-2 leading-relaxed">${escapeHtml(g.summary)}</p>
-            </div>
-          </button>
-        `;
-      }).join('');
+          <div class="guide-body">
+            <h3 class="guide-title">${esc(g.title)}</h3>
+            <p class="guide-desc">${esc(g.summary)}</p>
+          </div>
+        </article>
+      `).join("");
+      grid.querySelectorAll("img").forEach((img) => attachFallback(img, img.dataset.fbLabel, false, true));
     }
 
-    function renderAll() {
-      renderSocials();
-      renderHotProducts();
-      renderCategoryTabs();
-      renderProductGrid();
-      renderGuideGroupTabs();
-      renderGuideList();
-      updateFloatingCartBtn();
-    }
-
-    /**
-     * =========================================================================
-     * CHUYỂN TAB & LỌC
-     * =========================================================================
-     */
-    function switchTab(tab) {
-      state.activeTab = tab;
-      const isShop = tab === 'shop';
-      document.getElementById('tabShop').classList.toggle('hidden', !isShop);
-      document.getElementById('tabGuide').classList.toggle('hidden', isShop);
-
-      document.getElementById('tabBtnShop').className = isShop
-        ? 'py-2 rounded-full text-xs font-bold transition bg-brick text-beige-card shadow-sm'
-        : 'py-2 rounded-full text-xs font-semibold transition bg-beige-card text-ink-muted border border-clay';
-
-      document.getElementById('tabBtnGuide').className = !isShop
-        ? 'py-2 rounded-full text-xs font-bold transition bg-brick text-beige-card shadow-sm'
-        : 'py-2 rounded-full text-xs font-semibold transition bg-beige-card text-ink-muted border border-clay';
-
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    function selectCategory(cat) {
-      state.selectedCategory = cat;
-      renderCategoryTabs();
-      renderProductGrid();
-    }
-
-    function selectGuideGroup(group) {
-      state.selectedGuideGroup = group;
-      renderGuideGroupTabs();
-      renderGuideList();
-    }
-
-    function clearGuideSearch() {
-      document.getElementById('guideSearchInput').value = '';
-      state.guideSearch = '';
-      document.getElementById('guideSearchClear').classList.add('hidden');
-      renderGuideList();
-    }
-
-    function scrollToShippingPolicy() {
-      document.getElementById('shippingPolicySection').scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
-
-    /**
-     * =========================================================================
-     * POPUP CHI TIẾT SẢN PHẨM
-     * =========================================================================
-     */
-    function openProductModal(productId) {
-      const p = state.products.find(x => x.id === productId);
+    /* Modal chi tiết sản phẩm */
+    function openProductModal(id) {
+      const p = PRODUCTS.find((x) => x.id === id);
       if (!p) return;
-      state.modalVariant = p.variants?.length ? p.variants[0] : null;
-      state.modalQty = 1;
-      renderProductModalContent(p);
-      document.getElementById('productModal').classList.remove('hidden');
-      document.body.style.overflow = 'hidden';
-    }
+      const v = getProductVariant(p);
+      document.getElementById("detailTitle").textContent = p.name;
+      const body = document.getElementById("detailBody");
 
-    function closeProductModal() {
-      document.getElementById('productModal').classList.add('hidden');
-      document.body.style.overflow = '';
-    }
+      const varBtns = p.variants ? `
+        <div class="variant-row" style="margin:8px 0 10px;">
+          ${p.variants.map((vr, i) => `
+            <button class="var-btn ${(state.selectedVariants[p.id] || 0) === i ? 'active' : ''}" data-modal-var="${esc(p.id)}" data-var-idx="${i}" type="button">${esc(vr.label)} — ${fmt(vr.price)}</button>
+          `).join("")}
+        </div>` : '';
 
-    function setModalVariant(productId, v) {
-      state.modalVariant = v;
-      const p = state.products.find(x => x.id === productId);
-      if (p) renderProductModalContent(p);
-    }
-
-    function setModalQty(productId, delta) {
-      state.modalQty = Math.max(1, state.modalQty + delta);
-      const p = state.products.find(x => x.id === productId);
-      if (p) renderProductModalContent(p);
-    }
-
-    function renderProductModalContent(p) {
-      const isOut = normalizeVN(p.status).includes('tam het');
-      const fallback = createFallbackSVG(p.name, p.category, false);
-      const unitPrice = p.variants?.length ? p.pricePerUnit * state.modalVariant : p.price;
-
-      document.getElementById('productModalBody').innerHTML = `
-        <div class="relative rounded-2xl overflow-hidden bg-beige-soft mb-3">
-          <img
-            src="${escapeHtml(p.image || fallback)}"
-            alt="${escapeHtml(p.name)}"
-            class="w-full aspect-square object-cover"
-            onerror="this.onerror=null; this.src='${fallback}'"
-          />
-          <button type="button" onclick="closeProductModal()" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-beige-card/90 text-ink flex items-center justify-center shadow text-sm">✕</button>
-          <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full text-[10px] font-bold ${getStatusBadgeClass(p.status)}">${escapeHtml(p.status)}</span>
+      body.innerHTML = `
+        <div class="detail-hero">
+          <img id="modalHeroImg" src="${esc(p.image)}" alt="${esc(p.name)}" />
         </div>
-
-        <div class="flex items-start justify-between gap-2">
-          <div>
-            <h3 class="font-display text-xl font-bold text-ink leading-snug">${escapeHtml(p.name)}</h3>
-            <p class="text-xs text-ink-muted">${escapeHtml(p.category)}${p.packLabel ? ` · ${escapeHtml(p.packLabel)}` : ''}</p>
-          </div>
-          <p class="text-lg font-bold text-brick shrink-0">${formatVND(unitPrice)}</p>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
+          <span class="prod-price" style="font-size:19px;">${fmt(v.price)}</span>
+          <span class="status-tag ${p.status === 'Còn hàng' ? 'status-ok' : 'status-pre'}">${esc(p.status)} · ${esc(v.label)}</span>
         </div>
-
-        ${p.isAlcohol ? `
-          <div class="mt-2.5 rounded-xl bg-brick-soft/85 border border-brick/20 px-3 py-2 text-[11px] font-medium text-brick">
-            Sản phẩm dành cho người từ 18 tuổi trở lên.
-          </div>
-        ` : ''}
-
-        ${p.variants?.length ? `
-          <div class="mt-3">
-            <p class="text-[11px] font-semibold text-ink-muted mb-1.5">Chọn dung tích</p>
-            <div class="grid grid-cols-3 gap-2">
-              ${p.variants.map(v => {
-                const active = v === state.modalVariant;
-                return `
-                  <button
-                    type="button"
-                    onclick="setModalVariant('${p.id}', ${v})"
-                    class="py-2 rounded-xl border text-xs font-bold transition ${
-                      active ? 'bg-brick text-beige-card border-brick' : 'bg-beige-bg text-ink border-clay'
-                    }"
-                  >
-                    ${v}${p.unitLabel || 'L'} · ${formatShortK(p.pricePerUnit * v)}
-                  </button>
-                `;
-              }).join('')}
-            </div>
-          </div>
-        ` : ''}
-
-        <div class="mt-3.5 space-y-2 text-[11px] leading-relaxed">
-          <div class="rounded-xl bg-beige-bg border border-clay/80 p-2.5">
-            <strong class="text-brick">Cách dùng:</strong> <span class="text-ink">${escapeHtml(p.usage || 'Xem hướng dẫn trên bao bì.')}</span>
-          </div>
-          <div class="rounded-xl bg-beige-bg border border-clay/80 p-2.5">
-            <strong class="text-brick">Bảo quản:</strong> <span class="text-ink">${escapeHtml(p.storage || 'Để nơi khô ráo, thoáng mát.')}</span>
-          </div>
-          <div class="rounded-xl bg-beige-bg border border-clay/80 p-2.5">
-            <strong class="text-brick">Hạn dùng:</strong> <span class="text-ink">${escapeHtml(p.shelfLife || 'Xem trên nhãn hộp.')}</span>
-          </div>
-        </div>
-
-        <div class="mt-4 flex items-center gap-2.5">
-          <div class="flex items-center rounded-full border border-clay bg-beige-bg overflow-hidden shrink-0">
-            <button type="button" onclick="setModalQty('${p.id}', -1)" class="w-9 h-10 text-base font-bold text-ink">−</button>
-            <span class="w-7 text-center text-xs font-bold text-ink">${state.modalQty}</span>
-            <button type="button" onclick="setModalQty('${p.id}', 1)" class="w-9 h-10 text-base font-bold text-ink">+</button>
-          </div>
-          <button
-            type="button"
-            ${isOut ? 'disabled' : ''}
-            onclick="addToCart('${p.id}', ${state.modalVariant === null ? 'null' : state.modalVariant}, ${state.modalQty}); closeProductModal();"
-            class="flex-1 py-3 rounded-full bg-brick text-beige-card text-xs font-bold shadow-soft active:scale-95 transition disabled:bg-clay disabled:text-ink-muted"
-          >
-            ${isOut ? 'Tạm hết hàng' : `Thêm vào giỏ · ${formatVND(unitPrice * state.modalQty)}`}
-          </button>
+        <p style="font-size:13px;color:var(--muted);margin:0 0 10px;">${esc(p.shortDesc)}</p>
+        ${varBtns}
+        ${p.isAlcohol ? '<div class="detail-block" style="background:var(--accent-soft);border-color:rgba(163,59,42,0.25);"><strong>Lưu ý 18+</strong>Sản phẩm có cồn chỉ dành cho người từ 18 tuổi trở lên.</div>' : ''}
+        <div class="detail-block"><strong>Cách sử dụng</strong>${esc(p.usage)}</div>
+        <div class="detail-block"><strong>Bảo quản</strong>${esc(p.storage)}</div>
+        <div class="detail-block"><strong>Hạn dùng tham khảo</strong>${esc(p.shelfLife)}</div>
+        <button class="btn-primary-full" data-add-prod="${esc(p.id)}" data-close-after="1" ${p.status === 'Tạm hết' ? 'disabled' : ''} type="button">+ Thêm vào giỏ gom tạm</button>
+        <div class="btn-row-2">
+          <button class="btn-channel btn-zalo" data-quick-ask="zalo" data-prod-id="${esc(p.id)}" type="button">Hỏi Zalo món này</button>
+          <button class="btn-channel btn-fb" data-quick-ask="fb" data-prod-id="${esc(p.id)}" type="button">Hỏi Facebook</button>
         </div>
       `;
+      attachFallback(document.getElementById("modalHeroImg"), p.name);
+      openModal("detailModal");
     }
 
-    /**
-     * =========================================================================
-     * POPUP CHI TIẾT CẨM NANG (ẢNH 4:5 + NÚT XEM MÓN LIÊN QUAN)
-     * =========================================================================
-     */
-    function openGuideModal(guideId) {
-      const g = state.guides.find(x => x.id === guideId);
+    /* Modal chi tiết bài cẩm nang + nút nối sang món bán */
+    function openGuideModal(id) {
+      const g = GUIDES.find((x) => x.id === id);
       if (!g) return;
-      const fallback = createFallbackSVG(g.title, g.group, true);
-      const linked = (g.linkedProductIds || [])
-        .map(id => state.products.find(p => p.id === id))
-        .filter(Boolean);
+      document.getElementById("detailTitle").textContent = g.category;
+      const related = g.relatedProductId ? PRODUCTS.find((p) => p.id === g.relatedProductId && p.active) : null;
+      const body = document.getElementById("detailBody");
 
-      document.getElementById('guideModalBody').innerHTML = `
-        <div class="relative max-w-[260px] mx-auto rounded-2xl overflow-hidden bg-beige-soft mb-3">
-          <img
-            src="${escapeHtml(g.image || fallback)}"
-            alt="${escapeHtml(g.title)}"
-            class="w-full aspect-[4/5] object-cover"
-            onerror="this.onerror=null; this.src='${fallback}'"
-          />
-          <button type="button" onclick="closeGuideModal()" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-beige-card/95 text-ink flex items-center justify-center shadow text-sm">✕</button>
+      body.innerHTML = `
+        <div class="detail-hero guide-hero">
+          <img id="modalGuideImg" src="${esc(g.image)}" alt="${esc(g.title)}" />
         </div>
-
-        <span class="inline-block px-2.5 py-0.5 rounded-full bg-sage text-[10px] font-semibold text-ink mb-1.5">${escapeHtml(g.group)}</span>
-        <h3 class="font-display text-xl font-bold text-ink leading-snug">${escapeHtml(g.title)}</h3>
-        <p class="mt-1 text-xs text-ink-muted leading-relaxed">${escapeHtml(g.summary)}</p>
-
-        ${g.ingredients.length ? `
-          <div class="mt-3.5 rounded-2xl bg-beige-bg border border-clay p-3">
-            <h4 class="text-[11px] font-bold text-brick uppercase tracking-wide mb-1.5">Nguyên liệu</h4>
-            <ul class="list-disc pl-4 space-y-1 text-xs text-ink leading-relaxed">
-              ${g.ingredients.map(i => `<li>${escapeHtml(i)}</li>`).join('')}
-            </ul>
-          </div>
-        ` : ''}
-
-        ${g.steps.length ? `
-          <div class="mt-3.5">
-            <h4 class="text-[11px] font-bold text-brick uppercase tracking-wide mb-2">Các bước làm</h4>
-            <ol class="space-y-2 text-xs text-ink leading-relaxed">
-              ${g.steps.map((s, idx) => `
-                <li class="flex gap-2">
-                  <span class="shrink-0 w-5 h-5 rounded-full bg-brick-soft text-brick font-bold text-[10px] flex items-center justify-center mt-0.5">${idx + 1}</span>
-                  <span>${escapeHtml(s)}</span>
-                </li>
-              `).join('')}
-            </ol>
-          </div>
-        ` : ''}
-
-        ${g.tip ? `
-          <div class="mt-3.5 rounded-2xl bg-sage-light border border-clay p-3 text-xs text-ink">
-            <strong>Mẹo nhỏ:</strong> ${escapeHtml(g.tip)}
-          </div>
-        ` : ''}
-
-        ${linked.length ? `
-          <div class="mt-4 pt-3 border-t border-clay/80 space-y-2">
-            ${linked.map(p => `
-              <button
-                type="button"
-                onclick="closeGuideModal(); openProductModal('${p.id}')"
-                class="w-full py-2.5 px-3.5 rounded-xl bg-brick-soft/80 border border-brick/25 text-xs font-bold text-brick flex items-center justify-between active:scale-[0.99] transition"
-              >
-                <span class="truncate">Xem món liên quan ở quán: ${escapeHtml(p.name)}</span>
-                <span class="shrink-0 ml-2">→</span>
-              </button>
-            `).join('')}
-          </div>
-        ` : ''}
+        <h4 style="font-family:'Lora',serif;font-size:19px;margin:0 0 6px;">${esc(g.title)}</h4>
+        <p style="font-size:12.5px;color:var(--muted);margin:0 0 12px;">${esc(g.summary)}</p>
+        <div class="detail-block">
+          <strong>Nguyên liệu / chuẩn bị</strong>
+          <ul style="margin:4px 0 0;padding-left:18px;">${(g.ingredients || []).map((i) => `<li>${esc(i)}</li>`).join("")}</ul>
+        </div>
+        <div class="detail-block">
+          <strong>Các bước thực hiện</strong>
+          <ol style="margin:4px 0 0;padding-left:18px;">${(g.steps || []).map((s) => `<li style="margin-bottom:4px;">${esc(s)}</li>`).join("")}</ol>
+        </div>
+        ${g.tip ? `<div class="detail-block" style="background:var(--leaf-soft);border-color:rgba(95,119,90,0.25);"><strong style="color:#3A5236;">Mẹo nhỏ</strong>${esc(g.tip)}</div>` : ''}
+        ${related ? `<button class="btn-primary-full" data-open-prod="${esc(related.id)}" type="button">Xem món liên quan ở quán: ${esc(related.name)} →</button>` : ''}
       `;
-
-      document.getElementById('guideModal').classList.remove('hidden');
-      document.body.style.overflow = 'hidden';
+      attachFallback(document.getElementById("modalGuideImg"), g.title, false, true);
+      openModal("detailModal");
     }
 
-    function closeGuideModal() {
-      document.getElementById('guideModal').classList.add('hidden');
-      document.body.style.overflow = '';
+    /* Giỏ hàng */
+    function addToCart(id) {
+      const p = PRODUCTS.find((x) => x.id === id);
+      if (!p || p.status === "Tạm hết") return;
+      const v = getProductVariant(p);
+      const key = `${p.id}__${v.label}`;
+      const existing = state.cart.find((item) => item.key === key);
+      if (existing) existing.qty += 1;
+      else state.cart.push({ key, id: p.id, name: p.name, label: v.label, price: v.price, qty: 1, isAlcohol: !!p.isAlcohol });
+      saveCart();
+      updateCartDock();
+      showToast(`Đã thêm ${p.name} (${v.label})`);
     }
 
-    /**
-     * =========================================================================
-     * DRAWER GIỎ GOM TẠM
-     * =========================================================================
-     */
-    function openCartDrawer() {
-      renderCartDrawer();
-      document.getElementById('cartDrawer').classList.remove('hidden');
-      document.body.style.overflow = 'hidden';
+    function getCartTotals() {
+      const count = state.cart.reduce((s, i) => s + i.qty, 0);
+      const total = state.cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const hasAlcohol = state.cart.some((i) => i.isAlcohol);
+      return { count, total, hasAlcohol };
     }
 
-    function closeCartDrawer() {
-      document.getElementById('cartDrawer').classList.add('hidden');
-      document.body.style.overflow = '';
+    function updateCartDock() {
+      const { count, total } = getCartTotals();
+      document.getElementById("cartCount").textContent = count;
+      document.getElementById("cartMiniTotal").textContent = fmt(total);
     }
 
-    function renderCartDrawer() {
-      const body = document.getElementById('cartDrawerBody');
-      if (state.cart.length === 0) {
+    function buildCartMessage() {
+      const { total, hasAlcohol } = getCartTotals();
+      const lines = [`Chào Muối, mình muốn: ${state.msgIntent}.`];
+      if (state.cart.length) {
+        lines.push("", "Danh sách món:");
+        state.cart.forEach((i) => lines.push(`- ${i.name} (${i.label}) x${i.qty} = ${fmt(i.price * i.qty)}`));
+        lines.push(`Tạm tính tiền hàng: ${fmt(total)} (chưa gồm phí ship)`);
+      }
+      if (state.customerAddress.trim()) lines.push(`Khu vực nhận: ${state.customerAddress.trim()}`);
+      lines.push("Nhờ Muối kiểm tra tình trạng hàng & báo giúp mình phí ship theo app nhé.");
+      if (hasAlcohol) lines.push("(Xác nhận người mua/nhận đủ 18 tuổi trở lên.)");
+      return lines.join("\n");
+    }
+
+    function renderCartModal() {
+      const body = document.getElementById("cartBody");
+      const { total, hasAlcohol } = getCartTotals();
+      if (!state.cart.length) {
         body.innerHTML = `
-          <div class="py-8 text-center">
-            <p class="text-sm font-semibold text-ink">Giỏ gom tạm đang trống</p>
-            <p class="mt-1 text-xs text-ink-muted">Chọn món ở mục Cửa hàng để Muối tính tạm tiền hàng giúp bạn nhé.</p>
-            <div class="mt-4 flex justify-center gap-2">
-              <button type="button" onclick="closeCartDrawer(); switchTab('shop')" class="px-4 py-2 rounded-full bg-brick text-beige-card text-xs font-bold">Xem thực đơn</button>
-              <button type="button" onclick="closeCartDrawer(); openBotDrawer('Phí ship tính sao?')" class="px-4 py-2 rounded-full bg-beige-soft border border-clay text-xs font-semibold text-ink">Hỏi bot về ship</button>
-            </div>
+          <div class="empty-state">
+            <strong>Giỏ gom tạm đang trống</strong>
+            Chọn món bạn thích để Muối tính tạm tổng tiền hàng và soạn sẵn tin nhắn nhé.
           </div>
+          <button class="btn-outline-full" data-close="cartModal" type="button">Quay lại xem thực đơn</button>
         `;
         return;
       }
 
-      const { totalPrice, hasAlcohol } = getCartTotals();
+      const intents = ["Đặt các món trong giỏ", "Hỏi bảng giá các món", "Hỏi cách dùng & bảo quản"];
       body.innerHTML = `
-        <div class="space-y-2.5 max-h-[32vh] overflow-y-auto pr-1 mb-3">
-          ${state.cart.map(item => `
-            <div class="flex items-center justify-between gap-2 p-2.5 rounded-2xl bg-beige-bg border border-clay/80">
-              <div class="min-w-0 flex-1">
-                <p class="text-xs font-bold text-ink truncate">${escapeHtml(item.name)}${item.label ? ` <span class="text-ink-muted font-medium">(${escapeHtml(item.label)})</span>` : ''}</p>
-                <p class="text-[11px] font-semibold text-brick">${formatVND(item.unitPrice * item.qty)}</p>
-              </div>
-              <div class="flex items-center gap-1.5 shrink-0">
-                <button type="button" onclick="changeCartQty('${item.key}', -1)" class="w-7 h-7 rounded-full bg-beige-card border border-clay text-sm font-bold text-ink">−</button>
-                <span class="w-5 text-center text-xs font-bold text-ink">${item.qty}</span>
-                <button type="button" onclick="changeCartQty('${item.key}', 1)" class="w-7 h-7 rounded-full bg-beige-card border border-clay text-sm font-bold text-ink">+</button>
-                <button type="button" onclick="removeCartItem('${item.key}')" class="w-6 h-6 text-ink-light text-xs" aria-label="Xóa món">✕</button>
-              </div>
+        ${state.cart.map((item) => `
+          <div class="cart-item">
+            <div style="min-width:0;">
+              <div style="font-weight:700;font-size:13px;">${esc(item.name)}</div>
+              <div style="font-size:11.5px;color:var(--muted);">${esc(item.label)} · ${fmt(item.price)}</div>
             </div>
-          `).join('')}
+            <div class="qty-ctrl">
+              <button data-qty-key="${esc(item.key)}" data-qty-delta="-1" type="button">−</button>
+              <span style="min-width:16px;text-align:center;font-weight:700;font-size:12.5px;">${item.qty}</span>
+              <button data-qty-key="${esc(item.key)}" data-qty-delta="1" type="button">+</button>
+            </div>
+          </div>
+        `).join("")}
+
+        <div class="summary-box">
+          <div class="summary-line"><span>Tạm tính tiền hàng</span><span class="summary-total">${fmt(total)}</span></div>
+          <div class="summary-line" style="color:var(--muted);font-size:11.5px;"><span>Phí ship</span><span>Theo giá thị trường (app)</span></div>
+          ${hasAlcohol ? '<div style="margin-top:6px;font-size:11.5px;color:var(--accent);font-weight:600;">⚠️ Đơn có sản phẩm rượu — dành cho người từ 18 tuổi trở lên.</div>' : ''}
         </div>
 
-        <div class="space-y-2.5 mb-3">
-          <div>
-            <label for="cartAddressInput" class="block text-[11px] font-semibold text-ink-muted mb-1">Địa chỉ / khu vực nhận hàng (tùy chọn)</label>
-            <input
-              id="cartAddressInput"
-              type="text"
-              value="${escapeHtml(state.cartAddress)}"
-              oninput="state.cartAddress = this.value"
-              placeholder="Ví dụ: tên phường hoặc địa chỉ giao..."
-              class="w-full px-3 py-2 rounded-xl bg-beige-bg border border-clay text-xs text-ink focus:outline-none focus:border-brick"
-            />
-            <button
-              type="button"
-              onclick="openGoogleMapsDistance('cartAddressInput')"
-              class="mt-1.5 w-full py-2 rounded-xl bg-sage-light border border-clay text-[11px] font-semibold text-ink active:scale-95 transition"
-            >
-              Xem khoảng cách trên Google Maps
-            </button>
-            <p class="mt-1 text-[10px] text-ink-light">Khoảng cách chỉ giúp ước tính sơ bộ; phí ship thực tế trên app tùy thời điểm, thời tiết và loại xe.</p>
-          </div>
-          <div>
-            <label class="block text-[11px] font-semibold text-ink-muted mb-1">Ghi chú thêm (tùy chọn)</label>
-            <textarea
-              rows="2"
-              oninput="state.cartNote = this.value"
-              placeholder="Ghi chú mong muốn về giờ nhận hoặc đóng gói..."
-              class="w-full px-3 py-2 rounded-xl bg-beige-bg border border-clay text-xs text-ink focus:outline-none focus:border-brick"
-            >${escapeHtml(state.cartNote)}</textarea>
-          </div>
+        <label style="font-size:12px;font-weight:700;display:block;margin-bottom:5px;">Nhu cầu nhắn Muối:</label>
+        <div class="intent-row">
+          ${intents.map((it) => `<button class="chip ${state.msgIntent === it ? 'active' : ''}" data-intent="${esc(it)}" type="button">${esc(it)}</button>`).join("")}
         </div>
 
-        <div class="rounded-2xl bg-beige-soft/90 border border-clay p-3 mb-3">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-semibold text-ink">Tạm tính tiền hàng</span>
-            <span class="text-base font-bold text-brick">${formatVND(totalPrice)}</span>
-          </div>
-          <p class="mt-1 text-[11px] font-medium text-ink-muted">Phí ship: Theo giá thị trường (shop báo trước khi giao)</p>
-          ${hasAlcohol ? `<p class="mt-1 text-[10px] font-semibold text-brick">Lưu ý: Đơn có Rượu — chỉ dành cho người từ 18 tuổi trở lên.</p>` : ''}
-        </div>
+        <label style="font-size:12px;font-weight:700;display:block;margin:8px 0 5px;">Khu vực/phường nhận (để xem khoảng cách tham khảo):</label>
+        <input class="field-input" id="cartAddrInput" type="text" placeholder="Vd: phường Hai Bà Trưng, Chương Mỹ..." value="${esc(state.customerAddress)}" />
+        <a id="cartMapsLink" class="maps-btn" style="margin:7px 0 10px;" href="${esc(getMapsLink(state.customerAddress))}" target="_blank" rel="noopener">
+          📍 Xem quãng đường trên Google Maps (tham khảo)
+        </a>
 
-        <div class="space-y-2">
-          <button
-            type="button"
-            onclick="copyOrderOnly()"
-            class="w-full py-3 rounded-2xl bg-brick text-beige-card text-xs font-bold shadow-soft active:scale-95 transition"
-          >
-            Sao chép đơn hàng
-          </button>
-          <div class="grid grid-cols-2 gap-2">
-            <button type="button" onclick="sendCartTo('zalo')" class="py-2.5 rounded-2xl bg-[#0068FF] text-white text-xs font-bold active:scale-95 transition">Gửi qua Zalo</button>
-            <button type="button" onclick="sendCartTo('messenger')" class="py-2.5 rounded-2xl bg-ink text-beige-card text-xs font-bold active:scale-95 transition">Gửi qua Messenger</button>
-          </div>
+        <label style="font-size:12px;font-weight:700;display:block;margin:4px 0 5px;">Tin nhắn soạn sẵn (tự sao chép khi bấm mở Zalo/FB):</label>
+        <textarea class="msg-preview" id="cartMsgPreview" readonly>${esc(buildCartMessage())}</textarea>
+
+        <div class="btn-row-2">
+          <button class="btn-channel btn-zalo" data-send-cart="zalo" type="button">Sao chép &amp; mở Zalo</button>
+          <button class="btn-channel btn-fb" data-send-cart="fb" type="button">Sao chép &amp; mở FB</button>
         </div>
+        <button class="btn-outline-full" id="copyOnlyCartBtn" type="button">Chỉ sao chép tin nhắn</button>
+        <button class="btn-outline-full" id="clearCartBtn" style="border-color:var(--line);color:var(--muted);" type="button">Xóa toàn bộ giỏ tạm</button>
       `;
+
+      document.getElementById("cartAddrInput").addEventListener("input", (e) => {
+        state.customerAddress = e.target.value;
+        document.getElementById("cartMsgPreview").value = buildCartMessage();
+        document.getElementById("cartMapsLink").href = getMapsLink(state.customerAddress);
+      });
     }
 
-    function copyOrderOnly() {
-      copyText(buildOrderMessage());
-      showToast('Đã sao chép đơn hàng! Bạn dán gửi Muối là xong.');
-    }
-
-    function sendCartTo(channel) {
-      copyText(buildOrderMessage());
-      const url = channel === 'zalo' ? APP_CONFIG.zaloUrl : APP_CONFIG.messengerUrl;
-      const label = channel === 'zalo' ? 'Zalo' : 'Messenger';
-      if (url && url.trim()) {
-        showToast(`Đã sao chép đơn! Đang mở ${label}...`);
-        setTimeout(() => window.open(url, '_blank', 'noopener'), 350);
-      } else {
-        showToast(`Đã sao chép đơn! Mở ${label} dán gửi Muối nhé.`);
-      }
-    }
-
-    /**
-     * =========================================================================
-     * BOT HỎI NHANH (CHO NGƯỜI HƯỚNG NỘI)
-     * =========================================================================
-     */
-    const BOT_CHIPS = [
-      'Bảng giá món',
-      'Phí ship tính sao?',
-      'Tình trạng gom đơn?',
-      'Bảo quản & hạn dùng',
-      'Lưu ý 18+ cho rượu',
-      'Cách đặt không cần gọi'
+    /* Bot hỏi nhanh (tự động trả lời offline ngay trên web) */
+    const BOT_QUICK = [
+      "Bảng giá các món?",
+      "Phí ship tính sao?",
+      "Cách bảo quản đồ đông?",
+      "Cách bảo quản rượu?",
+      "Món nào đang sẵn hàng?"
     ];
 
-    function openBotDrawer(autoQuestion = '') {
-      document.getElementById('botQuickChips').innerHTML = BOT_CHIPS.map(q => `
-        <button
-          type="button"
-          onclick="askBot('${q}')"
-          class="shrink-0 px-3 py-1.5 rounded-full bg-beige-card border border-clay text-[11px] font-medium text-ink active:scale-95 transition"
-        >
-          ${q}
-        </button>
-      `).join('');
+    function getBotReply(query) {
+      const q = norm(query);
+      if (!q) return "Bạn thử chọn câu hỏi gợi ý hoặc gõ tên một món (vd: rượu mơ, nem, chả ram, mắm tép) nhé.";
 
-      if (state.botHistory.length === 0) {
-        state.botHistory.push({
-          role: 'bot',
-          text: 'Chào bạn 👋 Mình là trợ lý tự động của Muối. Bạn bấm câu hỏi sẵn bên trên hoặc gõ tên món (vd: "rượu mơ", "nem tôm", "chả ram", "mắm tép") để xem nhanh nhé!'
+      if (q.includes("bang gia") || q.includes("gia") || q.includes("bao nhieu")) {
+        const lines = PRODUCTS.filter((p) => p.active).map((p) => {
+          if (p.variants) return `• ${p.name}: ${p.variants.map((v) => `${v.label} ${fmt(v.price)}`).join(" | ")}`;
+          return `• ${p.name} (${p.unit}): ${fmt(p.price)}`;
         });
-      }
-      renderBotMessages();
-      document.getElementById('botDrawer').classList.remove('hidden');
-      document.body.style.overflow = 'hidden';
-
-      if (autoQuestion) askBot(autoQuestion);
-    }
-
-    function closeBotDrawer() {
-      document.getElementById('botDrawer').classList.add('hidden');
-      document.body.style.overflow = '';
-    }
-
-    function renderBotMessages() {
-      const box = document.getElementById('botMessages');
-      box.innerHTML = state.botHistory.map(m => {
-        if (m.role === 'user') {
-          return `<div class="flex justify-end"><div class="max-w-[82%] rounded-2xl rounded-br-sm bg-brick text-beige-card px-3.5 py-2 text-xs leading-relaxed">${escapeHtml(m.text)}</div></div>`;
-        }
-        return `
-          <div class="flex justify-start">
-            <div class="max-w-[88%] rounded-2xl rounded-bl-sm bg-beige-card border border-clay px-3.5 py-2.5 text-xs text-ink leading-relaxed shadow-sm">
-              <div class="whitespace-pre-line">${escapeHtml(m.text)}</div>
-              ${m.productId ? `
-                <div class="mt-2 pt-2 border-t border-clay/70 flex gap-2">
-                  <button type="button" onclick="closeBotDrawer(); openProductModal('${m.productId}')" class="px-2.5 py-1 rounded-lg bg-beige-bg border border-clay text-[10px] font-semibold text-ink">Xem món</button>
-                  <button type="button" onclick="addToCart('${m.productId}')" class="px-2.5 py-1 rounded-lg bg-brick text-beige-card text-[10px] font-bold">+ Thêm vào giỏ</button>
-                </div>
-              ` : ''}
-            </div>
-          </div>
-        `;
-      }).join('');
-      box.scrollTop = box.scrollHeight;
-    }
-
-    function handleBotSubmit(e) {
-      e.preventDefault();
-      const input = document.getElementById('botInput');
-      const val = input.value.trim();
-      if (!val) return;
-      input.value = '';
-      askBot(val);
-    }
-
-    function askBot(question) {
-      state.botHistory.push({ role: 'user', text: question });
-      const q = normalizeVN(question);
-      let reply = null;
-
-      const matchedProduct = state.products.find(p => {
-        const pn = normalizeVN(p.name);
-        return q.includes(pn) || pn.split(' ').filter(w => w.length > 2).every(w => q.includes(w));
-      });
-
-      if (matchedProduct) {
-        const priceInfo = matchedProduct.variants?.length
-          ? `${formatVND(matchedProduct.pricePerUnit)}/${matchedProduct.unitLabel} (1L / 5L / 10L)`
-          : `${formatVND(matchedProduct.price)} (${matchedProduct.packLabel || ''})`;
-        reply = {
-          role: 'bot',
-          productId: matchedProduct.id,
-          text: `${matchedProduct.name} — ${matchedProduct.status}\n• Giá: ${priceInfo}\n• Cách dùng: ${matchedProduct.usage}\n• Bảo quản: ${matchedProduct.storage}\n• Hạn dùng: ${matchedProduct.shelfLife}${matchedProduct.isAlcohol ? '\n(Sản phẩm dành cho người từ 18 tuổi trở lên)' : ''}`
-        };
-      } else if (q.includes('bang gia') || q.includes('gia mon')) {
-        const lines = state.products.map(p =>
-          `• ${p.name}: ${p.variants?.length ? `${formatShortK(p.pricePerUnit)}/${p.unitLabel}` : formatShortK(p.price)}`
-        );
-        reply = {
-          role: 'bot',
-          text: `Bảng giá hiện có tại Muối:\n${lines.join('\n')}`
-        };
-      } else if (q.includes('ship') || q.includes('giao') || q.includes('phi')) {
-        reply = {
-          role: 'bot',
-          text: `Phí ship được tính theo giá thị trường (theo biểu phí thực tế của đơn vị vận chuyển / app giao hàng ngoài tùy khoảng cách, kích thước/trọng lượng kiện hàng và thời điểm giao). Shop sẽ báo rõ phí ship để bạn xác nhận trước khi gửi đơn.\n\nBạn có thể bấm "Ước tính khoảng cách trên Google Maps" ở mục Quy định giao hàng hoặc trong Giỏ gom tạm để tham khảo sơ bộ.`
-        };
-      } else if (q.includes('tinh trang') || q.includes('gom don') || q.includes('lich')) {
-        const lines = Object.entries(state.categoryStatuses)
-          .filter(([k]) => k !== 'Tất cả')
-          .map(([k, v]) => `• ${k}: ${v}`);
-        reply = {
-          role: 'bot',
-          text: `Tình trạng gom đơn theo từng nhóm:\n${lines.join('\n')}`
-        };
-      } else if (q.includes('bao quan') || q.includes('han dung')) {
-        reply = {
-          role: 'bot',
-          text: `Tóm tắt bảo quản & hạn dùng:\n• Rượu ngâm: đậy kín, tránh nắng, dùng ngon nhất trong 24 tháng sau mở nắp.\n• Đồ đông: bảo quản ngăn đông (-18°C), 1–3 tháng tùy món.\n• Mắm tép chưng thịt: đậy kín ngăn mát, dùng 7–10 ngày sau khi mở nắp (múc bằng thìa khô sạch).\nBạn gõ tên món cụ thể để xem chi tiết nhé!`
-        };
-      } else if (q.includes('18') || q.includes('tuoi')) {
-        reply = {
-          role: 'bot',
-          text: `Tất cả sản phẩm Rượu tại Muối chỉ dành cho người từ 18 tuổi trở lên.`
-        };
-      } else if (q.includes('cach dat') || q.includes('khong can goi') || q.includes('huong noi')) {
-        reply = {
-          role: 'bot',
-          text: `Bạn không cần gọi điện đâu ạ 😊 Chỉ cần chọn món vào "Giỏ gom tạm", bấm "Sao chép đơn hàng" rồi dán gửi qua Zalo hoặc Messenger là xong!`
-        };
-      } else {
-        reply = {
-          role: 'bot',
-          text: `Mình chưa rõ ý bạn lắm. Bạn thử bấm các câu hỏi sẵn ở trên hoặc gõ tên món (vd: "rượu mơ", "nem tôm phô mai", "chả ram", "mắm tép") nhé!`
-        };
+        return "Bảng giá hiện tại của Muối:\n" + lines.join("\n") + "\n\n(Phí ship tính riêng theo giá thị trường/app tại thời điểm gửi.)";
       }
 
-      state.botHistory.push(reply);
-      renderBotMessages();
+      if (q.includes("ship") || q.includes("giao") || q.includes("phi")) {
+        return "Muối giao tại khu vực phường Chương Mỹ, phường Hai Bà Trưng và phường Bát Tràng (gốm).\nPhí ship được tính theo giá thị trường (app/đơn vị vận chuyển thực tế) tại thời điểm gửi — Muối sẽ báo rõ trước để bạn duyệt.\nBạn có thể mở nút Google Maps trong giỏ tạm để xem khoảng cách tham khảo trước nhé.";
+      }
+
+      if (q.includes("san") || q.includes("con hang") || q.includes("gom don")) {
+        return "Tình trạng hiện tại:\n" + Object.entries(CATEGORY_STATUS).map(([k, v]) => `• ${k}: ${v}`).join("\n");
+      }
+
+      const found = PRODUCTS.find((p) => p.active && (norm(p.name).includes(q) || q.includes(norm(p.name))));
+      if (found) {
+        const priceTxt = found.variants
+          ? found.variants.map((v) => `${v.label}: ${fmt(v.price)}`).join(" | ")
+          : `${found.unit}: ${fmt(found.price)}`;
+        return `${found.name} (${found.status})\n• Giá: ${priceTxt}\n• Cách dùng: ${found.usage}\n• Bảo quản: ${found.storage}\n• Hạn dùng: ${found.shelfLife}` + (found.isAlcohol ? "\n(Sản phẩm dành cho người từ 18 tuổi trở lên.)" : "");
+      }
+
+      if (q.includes("ruou")) {
+        return "Các dòng rượu (mơ, táo mèo 100k/L; nếp cái hoa vàng 60k/L) đều có sẵn chai 1L, 5L, 10L.\nBảo quản: đậy kín nắp, để nơi thoáng mát tránh nắng trực tiếp.\nLưu ý: Sản phẩm chỉ dành cho người từ 18 tuổi trở lên.";
+      }
+
+      if (q.includes("do dong") || q.includes("nem") || q.includes("cha ram") || q.includes("bao quan")) {
+        return "Mẹo bảo quản nhanh:\n• Đồ đông (nem, chả ram): giữ ngăn đá (-18°C), bọc kín để không ám mùi. Không rã đông rồi cấp đông lại.\n• Mắm tép chưng thịt: đậy kín ngăn mát, múc bằng thìa khô sạch.\n• Rượu ngâm: đậy chặt nắp, tránh nắng trực tiếp.";
+      }
+
+      if (q.includes("gom") || q.includes("bat trang")) {
+        return "Hàng gốm Bát Tràng được đặt gom và bọc chống sốc cẩn thận trước khi gửi. Phí ship tính theo giá app/đơn vị vận chuyển thực tế tùy quãng đường.";
+      }
+
+      return "Mình chưa hiểu rõ ý bạn lắm. Bạn thử gõ tên món (vd: “nem tôm phô mai”, “chả ram”, “mắm tép”, “rượu mơ”) hoặc bấm các nút câu hỏi phía trên nhé!";
     }
 
-    /**
-     * =========================================================================
-     * KHỞI CHẠY
-     * =========================================================================
-     */
-    document.addEventListener('DOMContentLoaded', () => {
-      loadCart();
+    function appendBotMsg(text, who) {
+      const chat = document.getElementById("botChat");
+      const div = document.createElement("div");
+      div.className = "msg " + who;
+      div.textContent = text;
+      chat.appendChild(div);
+      chat.scrollTop = chat.scrollHeight;
+    }
 
-      const searchInput = document.getElementById('guideSearchInput');
-      const clearBtn = document.getElementById('guideSearchClear');
-      searchInput.addEventListener('input', e => {
-        state.guideSearch = e.target.value;
-        clearBtn.classList.toggle('hidden', !state.guideSearch.trim());
-        renderGuideList();
-      });
+    function initBot() {
+      document.getElementById("botChips").innerHTML = BOT_QUICK.map((q) =>
+        `<button class="chip" data-bot-q="${esc(q)}" type="button">${esc(q)}</button>`
+      ).join("");
+      appendBotMsg("Chào bạn 👋 Mình là trợ lý tự động của Muối. Bạn có thể bấm câu hỏi nhanh ở trên để xem giá, ship hoặc cách bảo quản ngay.", "bot");
+    }
 
-      renderAll();
-      loadRemoteData();
+    /* Đóng mở Modal */
+    function openModal(id) {
+      document.getElementById(id).classList.add("show");
+      document.body.style.overflow = "hidden";
+    }
+    function closeModal(id) {
+      document.getElementById(id).classList.remove("show");
+      document.body.style.overflow = "";
+    }
+
+    /* Chuyển tab */
+    function switchTab(tab) {
+      state.activeTab = tab;
+      document.querySelectorAll(".nav-btn").forEach((b) => b.classList.toggle("active", b.dataset.tab === tab));
+      document.getElementById("tab-shop").classList.toggle("hidden", tab !== "shop");
+      document.getElementById("tab-guide").classList.toggle("hidden", tab !== "guide");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    /* Event delegation gọn sạch, không lỗi dấu nháy */
+    document.addEventListener("click", (e) => {
+      const t = e.target;
+
+      const closeBtn = t.closest("[data-close]");
+      if (closeBtn) return closeModal(closeBtn.dataset.close);
+
+      if (t.classList.contains("overlay")) return closeModal(t.id);
+
+      const navBtn = t.closest("[data-tab]");
+      if (navBtn) return switchTab(navBtn.dataset.tab);
+
+      if (t.closest("#batchToggle")) {
+        const box = document.getElementById("batchBox");
+        box.classList.toggle("open");
+        document.getElementById("batchArrow").textContent = box.classList.contains("open") ? "▴" : "▾";
+        return;
+      }
+
+      const catBtn = t.closest("[data-cat]");
+      if (catBtn) {
+        state.activeCat = catBtn.dataset.cat;
+        renderCatChips();
+        renderProducts();
+        return;
+      }
+
+      const gcatBtn = t.closest("[data-gcat]");
+      if (gcatBtn) {
+        state.activeGuideCat = gcatBtn.dataset.gcat;
+        renderGuideChips();
+        renderGuides();
+        return;
+      }
+
+      const varBtn = t.closest("[data-var-prod]");
+      if (varBtn) {
+        state.selectedVariants[varBtn.dataset.varProd] = Number(varBtn.dataset.varIdx);
+        renderHot();
+        renderProducts();
+        return;
+      }
+
+      const mVarBtn = t.closest("[data-modal-var]");
+      if (mVarBtn) {
+        state.selectedVariants[mVarBtn.dataset.modalVar] = Number(mVarBtn.dataset.varIdx);
+        renderHot();
+        renderProducts();
+        openProductModal(mVarBtn.dataset.modalVar);
+        return;
+      }
+
+      const addBtn = t.closest("[data-add-prod]");
+      if (addBtn) {
+        addToCart(addBtn.dataset.addProd);
+        if (addBtn.dataset.closeAfter) closeModal("detailModal");
+        return;
+      }
+
+      const openProd = t.closest("[data-open-prod]");
+      if (openProd) return openProductModal(openProd.dataset.openProd);
+
+      const openGuide = t.closest("[data-open-guide]");
+      if (openGuide) return openGuideModal(openGuide.dataset.openGuide);
+
+      const quickAsk = t.closest("[data-quick-ask]");
+      if (quickAsk) {
+        const p = PRODUCTS.find((x) => x.id === quickAsk.dataset.prodId);
+        if (!p) return;
+        const v = getProductVariant(p);
+        const msg = `Chào Muối, mình muốn hỏi thêm về món ${p.name} (${v.label} - ${fmt(v.price)}): còn hàng không và cách bảo quản/ship giúp mình nhé.`;
+        copyText(msg).then(() => showToast("Đã sao chép lời nhắn"));
+        const target = quickAsk.dataset.quickAsk === "zalo" ? APP_CONFIG.zaloUrl : (APP_CONFIG.messengerUrl || APP_CONFIG.facebookUrl);
+        if (target) window.open(target, "_blank", "noopener");
+        return;
+      }
+
+      if (t.closest("#openCartBtn")) {
+        renderCartModal();
+        openModal("cartModal");
+        return;
+      }
+      if (t.closest("#openBotBtn")) return openModal("botModal");
+
+      const qtyBtn = t.closest("[data-qty-key]");
+      if (qtyBtn) {
+        const item = state.cart.find((x) => x.key === qtyBtn.dataset.qtyKey);
+        if (!item) return;
+        item.qty += Number(qtyBtn.dataset.qtyDelta);
+        if (item.qty <= 0) state.cart = state.cart.filter((x) => x.key !== item.key);
+        saveCart();
+        updateCartDock();
+        renderCartModal();
+        return;
+      }
+
+      const intentBtn = t.closest("[data-intent]");
+      if (intentBtn) {
+        state.msgIntent = intentBtn.dataset.intent;
+        renderCartModal();
+        return;
+      }
+
+      const sendCart = t.closest("[data-send-cart]");
+      if (sendCart) {
+        const msg = buildCartMessage();
+        copyText(msg).then(() => showToast("Đã sao chép đơn hàng"));
+        const url = sendCart.dataset.sendCart === "zalo" ? APP_CONFIG.zaloUrl : (APP_CONFIG.messengerUrl || APP_CONFIG.facebookUrl);
+        if (url) window.open(url, "_blank", "noopener");
+        return;
+      }
+
+      if (t.closest("#copyOnlyCartBtn")) {
+        copyText(buildCartMessage()).then(() => showToast("Đã sao chép tin nhắn đơn hàng"));
+        return;
+      }
+
+      if (t.closest("#clearCartBtn")) {
+        state.cart = [];
+        saveCart();
+        updateCartDock();
+        renderCartModal();
+        return;
+      }
+
+      const botChip = t.closest("[data-bot-q]");
+      if (botChip) {
+        const q = botChip.dataset.botQ;
+        appendBotMsg(q, "user");
+        appendBotMsg(getBotReply(q), "bot");
+      }
     });
+
+    document.getElementById("guideSearch").addEventListener("input", (e) => {
+      state.guideQuery = e.target.value;
+      renderGuides();
+    });
+
+    document.getElementById("botForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const input = document.getElementById("botInput");
+      const q = input.value.trim();
+      if (!q) return;
+      appendBotMsg(q, "user");
+      appendBotMsg(getBotReply(q), "bot");
+      input.value = "";
+    });
+
+    /* Tùy chọn ẩn: đọc Google Sheets CSV nếu APP_CONFIG.sheetsCsv có link */
+    function parseCsvLine(line) {
+      const out = [];
+      let cur = "", inQ = false;
+      for (let i = 0; i < line.length; i++) {
+        const ch = line[i];
+        if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; }
+        else if (ch === '"') inQ = !inQ;
+        else if (ch === "," && !inQ) { out.push(cur); cur = ""; }
+        else cur += ch;
+      }
+      out.push(cur);
+      return out.map((s) => s.trim());
+    }
+    async function tryLoadSheets() {
+      const url = APP_CONFIG.sheetsCsv && APP_CONFIG.sheetsCsv.products;
+      if (!url) return;
+      try {
+        const res = await fetch(url + (url.includes("?") ? "&" : "?") + "t=" + Date.now());
+        if (!res.ok) return;
+        const rows = (await res.text()).split(/\r?\n/).filter(Boolean).map(parseCsvLine);
+        if (rows.length < 2) return;
+        const head = rows[0].map((h) => h.toLowerCase());
+        const idx = (k) => head.indexOf(k);
+        const parsed = rows.slice(1).map((r, n) => {
+          const obj = (k, d = "") => (idx(k) >= 0 && r[idx(k)] !== undefined ? r[idx(k)] : d);
+          const name = obj("ten") || obj("name");
+          if (!name) return null;
+          return {
+            id: obj("id") || "sp-" + n,
+            order: Number(obj("thu_tu") || obj("order") || n + 1),
+            hot: ["true", "1", "co", "yes"].includes(norm(obj("hot"))),
+            active: !["false", "0", "an", "no"].includes(norm(obj("hien_thi") || "true")),
+            name,
+            category: obj("danh_muc") || obj("category") || "Khác",
+            unit: obj("don_vi") || obj("unit"),
+            price: Number(String(obj("gia") || obj("price")).replace(/[^\d]/g, "")) || 0,
+            status: obj("trang_thai") || "Còn hàng",
+            image: obj("anh") || "",
+            isAlcohol: norm(obj("danh_muc") || "").includes("ruou"),
+            shortDesc: obj("mo_ta") || "",
+            usage: obj("cach_dung") || "",
+            storage: obj("bao_quan") || "",
+            shelfLife: obj("han_dung") || ""
+          };
+        }).filter(Boolean);
+        if (parsed.length) {
+          PRODUCTS = parsed;
+          renderHot();
+          renderProducts();
+        }
+      } catch (_) {}
+    }
+
+    /* Khởi chạy */
+    renderStaticLinks();
+    renderBatchList();
+    renderHot();
+    renderCatChips();
+    renderProducts();
+    renderGuideChips();
+    renderGuides();
+    initBot();
+    updateCartDock();
+    tryLoadSheets();
   </script>
 </body>
 </html>
