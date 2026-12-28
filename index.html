@@ -25,13 +25,10 @@
   <link rel="apple-touch-icon" href="images/logo.jpg" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23A33B2A'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23F6F0E6' font-family='Georgia,serif' font-size='34' font-weight='bold'%3EM%3C/text%3E%3C/svg%3E" />
 
-  <!-- Font tiếng Việt mượt -->
+  <!-- Font tiếng Việt mượt + Font viết tay cho Hero Banner -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-
-  <!-- Thống kê lượt xem miễn phí Cloudflare Web Analytics (bỏ dấu chú thích & dán token khi dùng) -->
-  <!-- <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"DAN_TOKEN_CUA_BAN"}'></script> -->
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Caveat+Brush&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Patrick+Hand&display=swap" rel="stylesheet" />
 
   <style>
     :root {
@@ -81,74 +78,109 @@
       overflow-x: clip;
     }
 
-    /* Họa tiết đan mây tre tinh tế ở mép trên */
-    .rattan-strip {
-      height: 6px;
-      background: repeating-linear-gradient(
-        135deg,
-        var(--accent) 0 10px,
-        #C78D6D 10px 16px,
-        var(--bamboo) 16px 22px,
-        var(--bg-soft) 22px 28px
-      );
-      opacity: 0.9;
-    }
-
-    /* Header */
-    .header {
-      padding: 18px 16px 14px;
+    /* KHỐI HERO BANNER MỚI (THAY CHO DẢI SỌC & HEADER CŨ) */
+    .hero-muoi {
       position: relative;
-      overflow: hidden;
-    }
-    .header-deco {
-      position: absolute;
-      top: -4px;
-      right: -12px;
-      width: 112px;
-      height: 112px;
-      opacity: 0.22;
-      pointer-events: none;
-    }
-    .brand-row {
+      width: 100%;
+      min-height: 460px;
       display: flex;
+      flex-direction: column;
       align-items: center;
-      gap: 12px;
-      position: relative;
+      justify-content: center;
+      text-align: center;
+      padding: 52px 20px 26px;
+      box-sizing: border-box;
+      overflow: hidden;
+      /* Ảnh tạm bàn ăn quê rau củ quả tươi - sau này chỉ cần thay link trong url('...') */
+      background-image: url('https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1200&q=80');
+      background-size: cover;
+      background-position: center;
+      color: #ffffff;
+    }
+    .hero-muoi::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(24, 18, 14, 0.58); /* Kéo tối nền ~58% để chữ trắng nổi bật */
       z-index: 1;
     }
-    .logo-wrap {
-      width: 58px;
-      height: 58px;
-      border-radius: 50%;
-      border: 2px solid rgba(163, 59, 42, 0.22);
-      background: var(--card);
-      overflow: hidden;
-      flex-shrink: 0;
-      box-shadow: 0 4px 12px rgba(163, 59, 42, 0.14);
+    .hero-muoi-content {
+      position: relative;
+      z-index: 2;
+      max-width: 420px;
+      margin: 0 auto;
     }
-    .logo-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .brand-title {
-      font-family: 'Lora', Georgia, serif;
-      font-size: 26px;
+    .hero-brand {
+      font-family: 'Caveat Brush', cursive;
+      font-size: clamp(60px, 16vw, 88px);
       font-weight: 700;
-      color: var(--accent);
-      line-height: 1.05;
-      margin: 0;
-      letter-spacing: 0.2px;
+      font-style: italic;
+      letter-spacing: 2px;
+      line-height: 0.98;
+      margin: 0 0 10px 0;
+      color: #fffdfa;
+      text-transform: uppercase;
+      transform: rotate(-3deg);
+      text-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
     }
-    .brand-slogan {
-      margin: 3px 0 0;
-      font-size: 12.5px;
-      color: var(--muted);
+    .hero-slogan {
+      font-family: 'Caveat Brush', cursive;
+      font-size: clamp(22px, 6vw, 28px);
+      font-style: italic;
+      letter-spacing: 0.5px;
+      margin: 0 0 22px 0;
+      color: #fffaf2;
+      transform: rotate(-2deg);
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.42);
+    }
+    .hero-desc {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.94);
+      margin: 0 auto 12px auto;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+    }
+    .hero-quote {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-size: 14px;
       font-weight: 500;
+      color: #ffffff;
+      text-decoration: underline;
+      text-underline-offset: 5px;
+      text-decoration-thickness: 1.5px;
+      margin: 0 0 28px 0;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
     }
+    .hero-btn {
+      display: inline-block;
+      background-color: #fbf7f2;
+      color: #3a2b22;
+      font-family: 'Patrick Hand', cursive;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 11px 32px;
+      border-radius: 2px;
+      border: 0;
+      text-decoration: none;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+      transition: transform 0.2s ease, background-color 0.2s ease;
+      cursor: pointer;
+    }
+    .hero-btn:hover { background-color: #ffffff; transform: translateY(-2px); }
+    .hero-btn:active { transform: scale(0.97); }
 
+    /* Thanh thông tin khu vực ngay dưới Hero */
+    .area-wrap {
+      padding: 12px 16px 6px;
+    }
     .area-bar {
-      margin-top: 12px;
-      background: rgba(255, 251, 245, 0.88);
+      background: rgba(255, 251, 245, 0.92);
       border: 1px solid var(--line);
       border-radius: 14px;
-      padding: 8px 12px;
+      padding: 9px 12px;
       display: flex;
       align-items: flex-start;
       gap: 7px;
@@ -782,7 +814,7 @@
       border-top: 1px dashed var(--line);
     }
 
-    /* Hộp quy định ship & lưu ý nhỏ (GIỮ NGUYÊN) */
+    /* Hộp quy định ship & lưu ý nhỏ */
     .info-card {
       background: var(--card);
       border: 1px solid var(--line);
@@ -1197,37 +1229,30 @@
 </head>
 <body>
   <div class="app-shell">
-    <div class="rattan-strip"></div>
+    <!-- Hero Banner mới (đã bỏ dải gạch ngang sọc trên đầu) -->
+    <section class="hero-muoi">
+      <div class="hero-muoi-content">
+        <h1 class="hero-brand">MUỐI</h1>
+        <p class="hero-slogan">Quê gửi vị - phố nhận ngon</p>
 
-    <!-- Header -->
-    <header class="header">
-      <svg class="header-deco" viewBox="0 0 120 120" fill="none" aria-hidden="true">
-        <path d="M98 10C72 22 50 48 36 88" stroke="#5F775A" stroke-width="1.6"/>
-        <path d="M84 26C95 22 106 25 112 31C100 34 90 34 84 26Z" stroke="#5F775A" stroke-width="1.3"/>
-        <path d="M70 42C57 38 45 41 39 48C51 50 61 50 70 42Z" stroke="#5F775A" stroke-width="1.3"/>
-        <path d="M58 60C71 57 83 61 91 69C77 70 66 68 58 60Z" stroke="#5F775A" stroke-width="1.3"/>
-        <path d="M46 18C61 11 77 12 88 18C73 24 58 24 46 18Z" stroke="#A33B2A" stroke-width="1.1"/>
-        <circle cx="96" cy="96" r="14" stroke="#B89364" stroke-width="1.2" stroke-dasharray="3 3"/>
-      </svg>
+        <p class="hero-desc">
+          Dành cho những bạn trẻ nơi phố thị, hãy tạm gác lại những lo toan ngoài kia, cùng vào bếp và chia sẻ bữa cơm gia đình với những người bạn yêu thương.
+        </p>
+        <p class="hero-quote">Nếu có thể - đừng bao giờ nên ăn một mình</p>
 
-      <div class="brand-row">
-        <div class="logo-wrap">
-          <img id="shopLogo" src="images/logo.jpg" alt="Logo Muối" />
-        </div>
-        <div>
-          <h1 class="brand-title">Muối</h1>
-          <p class="brand-slogan">Quê gửi vị - phố nhận ngon</p>
-        </div>
+        <a href="#cua-hang" class="hero-btn" id="heroShopBtn">Hôm nay ăn gì?</a>
       </div>
+    </section>
 
+    <div class="area-wrap">
       <div class="area-bar">
         <span>🧺</span>
         <span><strong>Thực phẩm</strong> gom đơn giao nội thành Hà Nội · <strong>Đồ gốm</strong> giao từ xưởng Bát Tràng</span>
       </div>
-    </header>
+    </div>
 
     <!-- Tab điều hướng -->
-    <nav class="sticky-nav" aria-label="Điều hướng chính">
+    <nav class="sticky-nav" id="cua-hang" aria-label="Điều hướng chính">
       <div class="nav-pills">
         <button class="nav-btn active" data-tab="shop" type="button">🍽️ Cửa hàng</button>
         <button class="nav-btn" data-tab="guide" type="button">📖 Cẩm nang bếp</button>
@@ -1267,7 +1292,7 @@
         <div class="section-head">
           <div>
             <h2 class="section-title">Thực đơn Muối</h2>
-            <p class="section-sub">Bấm vào từng món để xem cách dùng &amp; bảo quản</p>
+            <p class="section-sub">Bấm vào từng món để xem cách dùng & bảo quản</p>
           </div>
         </div>
         <div id="catChips" class="chip-row"></div>
@@ -1275,10 +1300,9 @@
         <div id="productGrid" class="product-grid"></div>
       </section>
 
-      <!-- GIỮ NGUYÊN -->
       <section class="section">
         <div class="info-card">
-          <h3>🚚 Giao hàng &amp; lưu ý nhỏ</h3>
+          <h3>🚚 Giao hàng & lưu ý nhỏ</h3>
           <ul>
             <li><strong>Khu vực phục vụ:</strong> Phường Chương Mỹ, phường Hai Bà Trưng và phường Bát Tràng (đồ gốm).</li>
             <li><strong>Phí ship:</strong> Tính theo giá thị trường (app/đơn vị vận chuyển thực tế) tại thời điểm gửi. Muối sẽ kiểm tra và báo rõ phí để bạn đồng ý trước khi giao.</li>
@@ -1294,7 +1318,6 @@
 
     <!-- TAB 2: CẨM NANG BẾP -->
     <section id="tab-guide" class="section hidden" aria-label="Cẩm nang bếp">
-      <!-- Hàng ngang ảnh to: Hôm nay ăn gì? -->
       <div class="today-section" id="todayEatSection">
         <div class="section-head">
           <div>
@@ -1316,7 +1339,6 @@
 
       <div id="guideChips" class="chip-row"></div>
 
-      <!-- Khung tìm kiếm & lưới công thức -->
       <div id="guideListPanel">
         <div class="search-box">
           <span class="search-icon">🔍</span>
@@ -1326,11 +1348,10 @@
         <div id="guideGrid" class="guide-grid"></div>
       </div>
 
-      <!-- Khung tab Thực đơn cả tuần -->
       <div id="weeklyMenuPanel" class="hidden">
         <div class="pantry-box">
           <h3 class="pantry-title">Tủ lạnh nhà bạn đang có gì?</h3>
-          <p class="pantry-sub">Gõ nguyên liệu (cách nhau dấu phẩy) hoặc bấm nhanh bên dưới để tìm mâm cơm phù hợp &amp; xem thứ cần mua thêm.</p>
+          <p class="pantry-sub">Gõ nguyên liệu (cách nhau dấu phẩy) hoặc bấm nhanh bên dưới để tìm mâm cơm phù hợp & xem thứ cần mua thêm.</p>
           <div class="search-box" style="margin-bottom:0;">
             <span class="search-icon">🧺</span>
             <input id="pantryInput" type="search" placeholder="Vd: thịt gà, trứng, cà chua, đậu phụ..." />
@@ -1411,16 +1432,13 @@
   <div class="toast" id="toast" role="status" aria-live="polite">Đã sao chép</div>
 
   <script>
-    /* ============================================================
-       CẤU HÌNH CỬA HÀNG — CHỈ CẦN SỬA Ở ĐÂY KHI MUỐN ĐỔI LINK
-       ============================================================ */
     const APP_CONFIG = {
       shopName: "Muối",
       slogan: "Quê gửi vị - phố nhận ngon",
       zaloPhone: "0356924858",
       zaloUrl: "https://zalo.me/0356924858",
       facebookUrl: "https://www.facebook.com/share/1JNxruKWc4/?mibextid=wwXIfr",
-      messengerUrl: "", // Có link m.me/... riêng thì dán vào đây
+      messengerUrl: "",
       instagramUrl: "https://www.instagram.com/muoi.queguivi.phonhanngon/",
       threadsUrl: "https://www.threads.com/@muoi.queguivi.phonhanngon",
       mapsOrigin: "Chương Mỹ, Hà Nội",
@@ -1441,7 +1459,6 @@
       }
     };
 
-    /* Thứ tự danh mục đồng bộ với mục Tình trạng gom đơn */
     const CATEGORIES = ["Tất cả", "Rượu", "Bánh Kẹo", "Đồ tươi sống", "Đồ đóng đông", "Gia Vị", "Đồ Gốm"];
 
     const CATEGORY_STATUS = {
@@ -1683,16 +1700,13 @@
       }
     ];
 
-    /* Thứ tự tab Cẩm nang bếp: Thực đơn cả tuần nằm ngay sau Món ngon mỗi ngày */
     const GUIDE_CATS = ["Tất cả", "Món ngon mỗi ngày", "Thực đơn cả tuần", "Mẹo bếp", "Chọn & bảo quản"];
 
-    /* Chip nguyên liệu gợi ý nhanh cho Thực đơn cả tuần */
     const QUICK_PANTRY_CHIPS = [
       "Thịt gà", "Thịt heo", "Bắp bò", "Tôm", "Cá", "Trứng",
       "Đậu phụ", "Rau muống", "Cà chua", "Khoai tây", "Bắp cải", "Đỗ xanh", "Nấm", "Mộc nhĩ"
     ];
 
-    /* Bộ khung gợi ý 7 mâm cơm trong tuần (bạn có thể sửa món/nguyên liệu tại đây) */
     const WEEKLY_MENUS = [
       {
         id: "wm-t2",
@@ -1802,7 +1816,6 @@
       }
     ];
 
-    /* Trạng thái ứng dụng */
     const state = {
       activeTab: "shop",
       activeCat: "Tất cả",
@@ -1823,10 +1836,9 @@
       if (Array.isArray(saved)) state.cart = saved;
     } catch (_) {}
 
-    /* Hàm tiện ích */
     const fmt = (n) => Number(n || 0).toLocaleString("vi-VN") + "đ";
     const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").trim();
-    const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&", "<": "<", ">": ">", '"': """, "'": "'" }[c]));
     const hasDiacritics = (s) => /[^\u0000-\u007f]/.test(String(s || ""));
     const cleanText = (s) => String(s || "").toLowerCase().replace(/[.,;:!?()[\]{}"'\/\\]/g, " ").replace(/\s+/g, " ").trim();
 
@@ -1924,24 +1936,6 @@
       );
     }
 
-    /* Tự động dò các tên/đuôi file logo phổ biến trước khi chuyển về SVG */
-    function attachLogoLoader(img) {
-      if (!img) return;
-      const list = APP_CONFIG.logoCandidates || ["images/logo.jpg"];
-      let idx = 0;
-      const tryNext = () => {
-        idx += 1;
-        if (idx < list.length) {
-          img.src = list[idx];
-        } else {
-          img.removeEventListener("error", tryNext);
-          img.src = makeFallbackSvg("Muối", true, false);
-        }
-      };
-      img.addEventListener("error", tryNext);
-      if (list.length) img.src = list[0];
-    }
-
     function attachFallback(img, label, isLogo = false, isGuide = false) {
       if (!img) return;
       img.addEventListener("error", function onErr() {
@@ -1985,9 +1979,7 @@
       return ok;
     }
 
-    /* Render liên kết tĩnh & chân trang */
     function renderStaticLinks() {
-      attachLogoLoader(document.getElementById("shopLogo"));
       document.getElementById("policyMapsLink").href = getMapsLink("");
 
       const links = [
@@ -2106,7 +2098,6 @@
       grid.querySelectorAll("img").forEach((img) => attachFallback(img, img.dataset.fbLabel));
     }
 
-    /* Hàng ngang ảnh to "Hôm nay ăn gì?" */
     function renderTodayStrip() {
       const daily = GUIDES.filter((g) => g.category === "Món ngon mỗi ngày");
       const list = daily.length ? daily : GUIDES;
@@ -2125,7 +2116,6 @@
       track.querySelectorAll("img").forEach((img) => attachFallback(img, img.dataset.fbLabel, false, true));
     }
 
-    /* Cẩm nang bếp & chuyển đổi sang Thực đơn cả tuần */
     function renderGuideChips() {
       document.getElementById("guideChips").innerHTML = GUIDE_CATS.map((c) =>
         `<button class="chip ${state.activeGuideCat === c ? 'active' : ''}" data-gcat="${esc(c)}" type="button">${esc(c)}</button>`
@@ -2177,7 +2167,6 @@
       grid.querySelectorAll("img").forEach((img) => attachFallback(img, img.dataset.fbLabel, false, true));
     }
 
-    /* Logic tìm mâm cơm phù hợp theo nguyên liệu sẵn có */
     function parsePantryItems(raw) {
       const text = String(raw || "").trim();
       if (!text) return [];
@@ -2199,7 +2188,6 @@
 
       return userTokens.some((tok) =>
         candidates.some((cand) => {
-          // Nếu khách gõ 1 từ có dấu (vd "cá", "gà"), ưu tiên so có dấu để tránh nhầm "cà chua", "gạo"
           if (tok.accented && !tok.raw.includes(" ") && tok.raw.length <= 4) {
             return hasPhrase(cand.raw, tok.raw) || tok.raw === cand.raw;
           }
@@ -2215,7 +2203,6 @@
       const tokens = parsePantryItems(state.pantryText);
       document.getElementById("pantryClearBtn").classList.toggle("hidden", !state.pantryText.trim());
       document.getElementById("pantryChips").innerHTML = QUICK_PANTRY_CHIPS.map((label) => {
-        const fakeIng = { name: label, aliases: [] };
         const isActive = tokens.some((t) => t.n === norm(label));
         return `<button class="chip small ${isActive ? 'active' : ''}" data-pantry-chip="${esc(label)}" type="button">${isActive ? '✓ ' : '+ '}${esc(label)}</button>`;
       }).join("");
@@ -2294,7 +2281,6 @@
       }).join("");
     }
 
-    /* Modal chi tiết sản phẩm */
     function openProductModal(id, fromGuideId = null) {
       const p = PRODUCTS.find((x) => x.id === id);
       if (!p) return;
@@ -2353,7 +2339,6 @@
       renderProducts();
     }
 
-    /* Modal chi tiết bài cẩm nang */
     function openGuideModal(id) {
       const g = GUIDES.find((x) => x.id === id);
       if (!g) return;
@@ -2384,7 +2369,6 @@
       openModal("detailModal");
     }
 
-    /* Giỏ hàng */
     function addToCart(id) {
       const p = PRODUCTS.find((x) => x.id === id);
       if (!p || p.status === "Tạm hết") return;
@@ -2495,8 +2479,8 @@
         <textarea class="msg-preview" id="cartMsgPreview" readonly>${esc(buildCartMessage())}</textarea>
 
         <div class="btn-row-2">
-          <a class="btn-channel btn-zalo" href="${esc(APP_CONFIG.zaloUrl)}" target="_blank" rel="noopener" data-send-cart="zalo">Sao chép &amp; mở Zalo</a>
-          <a class="btn-channel btn-fb" href="${esc(fbUrl)}" target="_blank" rel="noopener" data-send-cart="fb">Sao chép &amp; mở FB</a>
+          <a class="btn-channel btn-zalo" href="${esc(APP_CONFIG.zaloUrl)}" target="_blank" rel="noopener" data-send-cart="zalo">Sao chép & mở Zalo</a>
+          <a class="btn-channel btn-fb" href="${esc(fbUrl)}" target="_blank" rel="noopener" data-send-cart="fb">Sao chép & mở FB</a>
         </div>
         <button class="btn-outline-full" id="copyOnlyCartBtn" type="button">Chỉ sao chép tin nhắn</button>
         <button class="btn-outline-full" id="clearCartBtn" style="border-color:var(--line);color:var(--muted);" type="button">Xóa toàn bộ giỏ tạm</button>
@@ -2517,7 +2501,6 @@
       }
     }
 
-    /* Bot hỏi nhanh */
     const BOT_QUICK = [
       "Bảng giá các món?",
       "Đặt hàng không cần gọi điện?",
@@ -2540,27 +2523,22 @@
       const q = norm(query);
       if (!q || q.length < 2) return "Bạn thử chọn câu hỏi gợi ý hoặc gõ tên một món (vd: rượu mơ, nem, chả ram, mắm tép, giá ship) nhé.";
 
-      // 1. Cách đặt không cần gọi điện
       if (q.includes("khong can goi") || q.includes("cach dat") || q.includes("mua nhu the nao") || q.includes("chot don")) {
         return "Bạn chọn món bấm “+ Giỏ” → mở “Giỏ gom tạm” ở góc dưới → bấm “Sao chép & mở Zalo” (hoặc FB) rồi dán gửi Muối là xong, không cần gọi điện nhé!";
       }
 
-      // 2. Chiên nem bằng nồi chiên không dầu
       if (q.includes("noi chien") || (q.includes("chien") && (q.includes("nem") || q.includes("cha ram")))) {
         return "Với nem và chả ram đông lạnh: quét một lớp dầu mỏng quanh vỏ, chiên nồi chiên không dầu khoảng 180°C và lật đều giữa chừng cho vàng giòn ráo dầu nhé.";
       }
 
-      // 3. Hỏi ship / khu vực giao
       if (q.includes("ship") || q.includes("giao hang") || q.includes("van chuyen") || q.includes("khu vuc") || q.includes("phi giao")) {
         return "Thực phẩm gom đơn giao nội thành Hà Nội. Đồ gốm giao từ xưởng Bát Tràng — bọc chống sốc — ship toàn quốc.\nPhí ship được tính theo giá thị trường (app/đơn vị vận chuyển thực tế) tại thời điểm gửi — Muối sẽ báo rõ trước để bạn duyệt.";
       }
 
-      // 4. Hỏi tình trạng gom đơn
       if (q.includes("san hang") || q.includes("con hang") || q.includes("gom don") || q.includes("tinh trang") || q.includes("dot giao") || q.includes("lich gom")) {
         return "Tình trạng gom đơn hiện tại:\n" + Object.entries(CATEGORY_STATUS).map(([k, v]) => `• ${k}: ${v}`).join("\n");
       }
 
-      // 5. Tìm món trùng khớp
       const activeProds = PRODUCTS.filter((p) => p.active);
       const qTokens = q.replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length >= 3 && !BOT_STOP.has(w));
       const exactProds = activeProds.filter((p) => q.includes(norm(p.name)));
@@ -2579,7 +2557,6 @@
         return `${p.name} (${p.status})\n• Giá: ${formatProdPrices(p)}\n• Cách dùng: ${p.usage}\n• Bảo quản: ${p.storage}\n• Hạn dùng: ${p.shelfLife}` + (p.isAlcohol ? "\n(Sản phẩm dành cho người từ 18 tuổi trở lên.)" : "");
       }
 
-      // 6. Bảo quản / hạn dùng
       if (q.includes("bao quan") || q.includes("han dung") || q.includes("de duoc")) {
         if (q.includes("ruou")) {
           const ruou = activeProds.filter((p) => p.isAlcohol);
@@ -2589,7 +2566,6 @@
         return "Mẹo bảo quản nhanh:\n• Đồ đóng đông (nem, chả ram): giữ ngăn đá (-18°C), bọc kín để không ám mùi. Không rã đông rồi cấp đông lại.\n• Mắm tép chưng thịt: đậy kín ngăn mát, múc bằng thìa khô sạch.\n• Rượu ngâm: đậy chặt nắp, tránh nắng trực tiếp.";
       }
 
-      // 7. Món bán chạy
       if (q.includes("ban chay") || q.includes("hot") || q.includes("goi y") || q.includes("ngon")) {
         const hots = activeProds.filter((p) => p.hot);
         if (hots.length) {
@@ -2597,7 +2573,6 @@
         }
       }
 
-      // 8. Nhóm món khớp nhiều sản phẩm
       if (partialProds.length > 1 && !q.includes("bang gia")) {
         const hasAlc = partialProds.some((p) => p.isAlcohol);
         return `Mình tìm thấy ${partialProds.length} món phù hợp:\n` +
@@ -2605,12 +2580,10 @@
           (hasAlc ? "\n\n(Sản phẩm rượu dành cho người từ 18 tuổi trở lên.)" : "");
       }
 
-      // 9. Gốm Bát Tràng
       if (q.includes("gom") || q.includes("bat trang")) {
         return "Đồ Gốm: Xưởng Bát Tràng - bọc chống sốc - ship toàn quốc. Phí ship tính theo đơn vị vận chuyển thực tế tùy quãng đường.";
       }
 
-      // 10. Tìm trong cẩm nang bếp
       if (q.includes("cach lam") || q.includes("cong thuc") || q.includes("meo") || q.includes("xoi") || q.includes("bap bo") || q.includes("gio thu") || q.includes("trung")) {
         const gMatch = GUIDES.find((g) => {
           const gNorm = norm(g.title + " " + g.summary);
@@ -2621,7 +2594,6 @@
         }
       }
 
-      // 11. Bảng giá toàn bộ quán
       if (q.includes("bang gia") || q.includes("menu") || q.includes("thuc don") || q.includes("gia") || q.includes("bao nhieu")) {
         return "Bảng giá hiện tại của Muối:\n" +
           activeProds.map((p) => `• ${p.name}: ${formatProdPrices(p)}`).join("\n") +
@@ -2647,7 +2619,6 @@
       appendBotMsg("Chào bạn 👋 Mình là trợ lý tự động của Muối. Bạn bấm câu hỏi nhanh ở trên hoặc gõ tên món để xem giá, ship và bảo quản ngay.", "bot");
     }
 
-    /* Modal & tab */
     function openModal(id) {
       document.getElementById(id).classList.add("show");
       document.body.style.overflow = "hidden";
@@ -2657,15 +2628,25 @@
       document.body.style.overflow = "";
     }
 
-    function switchTab(tab) {
+    function switchTab(tab, scrollTarget = null) {
       state.activeTab = tab;
       document.querySelectorAll(".nav-btn").forEach((b) => b.classList.toggle("active", b.dataset.tab === tab));
       document.getElementById("tab-shop").classList.toggle("hidden", tab !== "shop");
       document.getElementById("tab-guide").classList.toggle("hidden", tab !== "guide");
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (scrollTarget) {
+        const el = document.getElementById(scrollTarget);
+        if (el) el.scrollIntoView({ behavior: "smooth" });
+      } else {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
     }
 
-    /* Xử lý sự kiện tập trung */
+    // Nút "Hôm nay ăn gì?" ở Hero chuyển về tab Cửa hàng và cuộn mượt xuống
+    document.getElementById("heroShopBtn").addEventListener("click", (e) => {
+      e.preventDefault();
+      switchTab("shop", "cua-hang");
+    });
+
     document.addEventListener("click", (e) => {
       const t = e.target;
 
@@ -2881,7 +2862,6 @@
       input.value = "";
     });
 
-    /* Bộ đọc CSV chuẩn (tùy chọn ẩn cho sau này) */
     function parseCsv(rawText) {
       const text = String(rawText || "").replace(/^\uFEFF/, "");
       const rows = [];
@@ -2987,7 +2967,6 @@
       }
     }
 
-    /* Khởi chạy */
     reconcileCart();
     renderStaticLinks();
     renderBatchList();
