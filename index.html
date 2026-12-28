@@ -6,7 +6,7 @@
   <title>Muối — Quê gửi vị - phố nhận ngon</title>
   <meta name="description" content="Tiệm Muối: rượu ngâm, bánh kẹo, đồ tươi sống, đồ đóng đông, gia vị quê nhà, đồ gốm Bát Tràng và cẩm nang nấu ăn hằng ngày." />
 
-  <!-- Xem trước khi chia sẻ link (chỉnh đuôi file ảnh nếu logo của bạn là .png/.jpeg) -->
+  <!-- Xem trước khi chia sẻ link -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://tiemmuoi.github.io/" />
   <meta property="og:title" content="Muối — Quê gửi vị - phố nhận ngon" />
@@ -25,10 +25,10 @@
   <link rel="apple-touch-icon" href="images/logo.jpg" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23A33B2A'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23F6F0E6' font-family='Georgia,serif' font-size='34' font-weight='bold'%3EM%3C/text%3E%3C/svg%3E" />
 
-  <!-- Font tiếng Việt mượt + Font viết tay cho Hero Banner -->
+  <!-- Font tiếng Việt đầy đủ dấu (Caveat Brush, Mali, Be Vietnam Pro, Lora) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Caveat+Brush&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Patrick+Hand&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Caveat+Brush&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Mali:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
 
   <style>
     :root {
@@ -78,7 +78,7 @@
       overflow-x: clip;
     }
 
-    /* KHỐI HERO BANNER MỚI (THAY CHO DẢI SỌC & HEADER CŨ) */
+    /* KHỐI HERO BANNER MỚI (đã bỏ dải gạch ngang sọc) */
     .hero-muoi {
       position: relative;
       width: 100%;
@@ -88,10 +88,10 @@
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 52px 20px 26px;
+      padding: 52px 20px 28px;
       box-sizing: border-box;
       overflow: hidden;
-      /* Ảnh tạm bàn ăn quê rau củ quả tươi - sau này chỉ cần thay link trong url('...') */
+      /* Ảnh tạm bàn ăn quê rau củ quả tươi - sau này thay link trong url('...') */
       background-image: url('https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1200&q=80');
       background-size: cover;
       background-position: center;
@@ -101,7 +101,7 @@
       content: "";
       position: absolute;
       inset: 0;
-      background: rgba(24, 18, 14, 0.58); /* Kéo tối nền ~58% để chữ trắng nổi bật */
+      background: rgba(24, 18, 14, 0.58);
       z-index: 1;
     }
     .hero-muoi-content {
@@ -110,28 +110,30 @@
       max-width: 420px;
       margin: 0 auto;
     }
+    /* Chữ MUỐI to, nét cọ mộc mạc, không ép italic để khỏi lỗi dấu */
     .hero-brand {
       font-family: 'Caveat Brush', cursive;
-      font-size: clamp(60px, 16vw, 88px);
-      font-weight: 700;
-      font-style: italic;
-      letter-spacing: 2px;
-      line-height: 0.98;
+      font-size: clamp(64px, 16vw, 90px);
+      font-weight: 400;
+      font-style: normal;
+      letter-spacing: 3px;
+      line-height: 1;
       margin: 0 0 10px 0;
       color: #fffdfa;
       text-transform: uppercase;
       transform: rotate(-3deg);
-      text-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+      text-shadow: 0 4px 18px rgba(0, 0, 0, 0.48);
     }
+    /* Slogan dùng font Mali nghiêng gốc tiếng Việt mượt */
     .hero-slogan {
-      font-family: 'Caveat Brush', cursive;
-      font-size: clamp(22px, 6vw, 28px);
+      font-family: 'Mali', cursive;
+      font-size: clamp(20px, 5.2vw, 26px);
+      font-weight: 600;
       font-style: italic;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.2px;
       margin: 0 0 22px 0;
       color: #fffaf2;
-      transform: rotate(-2deg);
-      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.42);
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
     }
     .hero-desc {
       font-family: 'Be Vietnam Pro', sans-serif;
@@ -156,12 +158,12 @@
       display: inline-block;
       background-color: #fbf7f2;
       color: #3a2b22;
-      font-family: 'Patrick Hand', cursive;
-      font-size: 20px;
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-size: 15px;
       font-weight: 700;
-      letter-spacing: 0.8px;
+      letter-spacing: 0.6px;
       text-transform: uppercase;
-      padding: 11px 32px;
+      padding: 13px 32px;
       border-radius: 2px;
       border: 0;
       text-decoration: none;
@@ -173,9 +175,7 @@
     .hero-btn:active { transform: scale(0.97); }
 
     /* Thanh thông tin khu vực ngay dưới Hero */
-    .area-wrap {
-      padding: 12px 16px 6px;
-    }
+    .area-wrap { padding: 12px 16px 6px; }
     .area-bar {
       background: rgba(255, 251, 245, 0.92);
       border: 1px solid var(--line);
@@ -1229,7 +1229,7 @@
 </head>
 <body>
   <div class="app-shell">
-    <!-- Hero Banner mới (đã bỏ dải gạch ngang sọc trên đầu) -->
+    <!-- Hero Banner mới -->
     <section class="hero-muoi">
       <div class="hero-muoi-content">
         <h1 class="hero-brand">MUỐI</h1>
@@ -2641,7 +2641,6 @@
       }
     }
 
-    // Nút "Hôm nay ăn gì?" ở Hero chuyển về tab Cửa hàng và cuộn mượt xuống
     document.getElementById("heroShopBtn").addEventListener("click", (e) => {
       e.preventDefault();
       switchTab("shop", "cua-hang");
