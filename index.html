@@ -2,71 +2,3247 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Muối — Quê gửi vị - phố nhận ngon</title>
-  <meta name="description" content="Tiệm Muối: rượu ngâm, bánh kẹo, đồ tươi sống, đồ đóng đông, gia vị quê nhà, đồ gốm Bát Tràng và cẩm nang nấu ăn hằng ngày." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Muối — Quê gửi vị, phố nhận ngon</title>
+  <meta name="description" content="Tiệm Muối — Đặc sản quê nhà, rượu ngâm thủ công, bánh kẹo ít ngọt, gốm Bát Tràng, cẩm nang cơm nhà & thực đơn 7 ngày." />
+  <meta name="theme-color" content="#8E3B2B" />
 
-  <!-- Xem trước khi chia sẻ link -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://tiemmuoi.github.io/" />
-  <meta property="og:title" content="Muối — Quê gửi vị - phố nhận ngon" />
-  <meta property="og:description" content="Thực phẩm gom đơn giao nội thành Hà Nội, đồ gốm xưởng Bát Tràng và cẩm nang bếp hằng ngày." />
-  <meta property="og:image" content="https://tiemmuoi.github.io/images/logo.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Muối — Quê gửi vị - phố nhận ngon" />
-  <meta name="twitter:description" content="Quê gửi vị - phố nhận ngon. Xem nhanh món đang bán và cẩm nang bếp." />
-  <meta name="twitter:image" content="https://tiemmuoi.github.io/images/logo.jpg" />
-
-  <!-- Icon & lưu ra màn hình chính điện thoại -->
-  <meta name="theme-color" content="#A33B2A" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="Muối" />
-  <link rel="apple-touch-icon" href="images/logo.jpg" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23A33B2A'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23F6F0E6' font-family='Georgia,serif' font-size='34' font-weight='bold'%3EM%3C/text%3E%3C/svg%3E" />
-
-  <!-- Font tiếng Việt đầy đủ dấu -->
+  <!-- Fonts hỗ trợ tiếng Việt đầy đủ: Cormorant Garamond (chỉ cho Thông điệp & tiêu đề) + Be Vietnam Pro (nội dung) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Caveat+Brush&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Mali:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --bg: #F6F0E6;
-      --bg-soft: #EFE6D8;
-      --card: #FFFBF5;
-      --accent: #A33B2A;
-      --accent-dark: #812C1E;
-      --accent-soft: #F6E4DE;
-      --bamboo: #B89364;
-      --leaf: #5F775A;
-      --leaf-soft: #E5ECE2;
-      --tile: #E2ECE9;
-      --text: #2E241E;
-      --muted: #705F53;
-      --line: rgba(112, 95, 83, 0.16);
-      --shadow: 0 8px 24px rgba(68, 42, 28, 0.08);
-      --radius: 18px;
+      --bg: #F6F1E9;
+      --bg-soft: #EFE8DD;
+      --card: #FFFDF9;
+      --card-muted: #F3ECE2;
+      --ink: #3B2E25;
+      --ink-soft: #6F5F52;
+      --ink-muted: #938375;
+      --terracotta: #8E3B2B;
+      --terracotta-dark: #742E21;
+      --terracotta-soft: #F4E6E1;
+      --sage: #5E6B55;
+      --sage-soft: #EAEEE6;
+      --border: #E5DACB;
+      --border-strong: #D6C7B3;
+      --shadow-sm: 0 2px 10px rgba(59, 46, 37, 0.05);
+      --shadow-md: 0 10px 28px rgba(59, 46, 37, 0.09);
+      --shadow-lg: 0 18px 42px rgba(59, 46, 37, 0.16);
       --radius-sm: 12px;
-      --safe-top: env(safe-area-inset-top, 0px);
-      --safe-bottom: env(safe-area-inset-bottom, 0px);
+      --radius-md: 18px;
+      --radius-lg: 24px;
+      --font-sans: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
     }
 
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
-      color: var(--text);
-      background: #E9E0D2;
-      line-height: 1.5;
-      font-size: 14px;
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      font-size: 14.5px;
+      overflow-x: hidden;
+      padding-bottom: 84px;
     }
 
-    .app-shell {
-      max-width: 480px;
-      min-height: 100vh;
-      min-height: 100dvh;
+    img { max-width: 100%; display: block; }
+    button, input, textarea, select { font-family: inherit; color: inherit; }
+    button { cursor: pointer; border: none; background: none; padding: 0; }
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: 960px;
       margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* ===== Header & Navigation ===== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(246, 241, 233, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0 8px;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--terracotta);
+      color: #FFFDF9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: -0.02em;
+      box-shadow: 0 4px 12px rgba(142, 59, 43, 0.22);
+      flex-shrink: 0;
+    }
+    .brand-text h1 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: 0.01em;
+    }
+    .brand-text p {
+      margin: 2px 0 0;
+      font-size: 11.5px;
+      color: var(--ink-soft);
+      font-style: italic;
+      font-family: var(--font-serif);
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .cart-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--border-strong);
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .cart-pill:active { transform: scale(0.96); }
+    .cart-badge {
+      min-width: 20px;
+      height: 20px;
+      padding: 0 5px;
+      border-radius: 999px;
+      background: var(--terracotta);
+      color: #FFFDF9;
+      font-size: 11px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      padding: 4px;
+      margin: 0 0 10px;
+      background: var(--bg-soft);
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    .nav-tab {
+      padding: 8px 6px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      text-align: center;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .nav-tab.active {
+      background: var(--terracotta);
+      color: #FFFDF9;
+      box-shadow: 0 3px 10px rgba(142, 59, 43, 0.24);
+    }
+
+    /* ===== Page Containers ===== */
+    .page-section { display: none; padding-top: 18px; }
+    .page-section.active { display: block; animation: fadeInUp 0.24s ease; }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .section-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .section-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .section-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 27px;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+    .section-sub {
+      margin: 4px 0 0;
+      font-size: 12.5px;
+      color: var(--ink-soft);
+    }
+
+    /* ===== Page 1: Quote Card (ONLY Cormorant Garamond, NO font switcher) ===== */
+    .quote-card {
+      position: relative;
+      background: linear-gradient(135deg, #954030 0%, #7F3223 100%);
+      color: #FFF9F2;
+      border-radius: var(--radius-lg);
+      padding: 28px 22px 22px;
+      margin-bottom: 18px;
+      text-align: center;
+      overflow: hidden;
+      box-shadow: 0 12px 28px rgba(142, 59, 43, 0.22);
+    }
+    .quote-sparkle {
+      position: absolute;
+      color: rgba(255, 240, 220, 0.35);
+      pointer-events: none;
+      font-size: 18px;
+      line-height: 1;
+    }
+    .quote-sparkle.s1 { top: 14px; left: 18px; font-size: 14px; }
+    .quote-sparkle.s2 { top: 22px; right: 22px; font-size: 20px; }
+    .quote-sparkle.s3 { bottom: 18px; right: 24px; font-size: 16px; }
+    .quote-sparkle.s4 { bottom: 26px; left: 26px; font-size: 12px; }
+    .quote-eyebrow {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: rgba(255, 244, 232, 0.78);
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+    .quote-text {
+      margin: 0 auto 18px;
+      max-width: 620px;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 500;
+      font-size: clamp(22px, 5vw, 29px);
+      line-height: 1.4;
+      color: #FFFDF9;
+      min-height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .quote-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(255, 249, 242, 0.2);
+      border: 1px solid rgba(255, 249, 242, 0.35);
+      color: #FFFDF9;
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .quote-btn:hover { background: rgba(255, 249, 242, 0.28); }
+    .quote-btn:active { transform: scale(0.96); }
+
+    /* ===== Buttons & Badges ===== */
+    .icon-circle-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: var(--card);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      line-height: 1;
+      transition: background 0.15s ease, transform 0.15s ease;
+      flex-shrink: 0;
+    }
+    .icon-circle-btn:hover { background: var(--bg-soft); }
+    .icon-circle-btn:active { transform: scale(0.92); }
+    .icon-circle-btn:disabled { opacity: 0.38; cursor: not-allowed; }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .badge-hot { background: var(--terracotta); color: #FFFDF9; }
+    .badge-18 { background: #3B2E25; color: #FFFDF9; }
+    .badge-soft { background: var(--terracotta-soft); color: var(--terracotta); }
+    .badge-sage { background: var(--sage-soft); color: var(--sage); }
+
+    .btn-primary {
+      background: var(--terracotta);
+      color: #FFFDF9;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 13px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .btn-primary:hover { background: var(--terracotta-dark); }
+    .btn-primary:active { transform: scale(0.97); }
+    .btn-secondary {
+      background: var(--bg-soft);
+      color: var(--ink);
+      border: 1px solid var(--border-strong);
+      padding: 9px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 12.5px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .btn-secondary:hover { background: #E7DDD0; }
+    .btn-secondary:active { transform: scale(0.97); }
+
+    .btn-add-mini {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--terracotta);
+      color: #FFFDF9;
+      font-size: 18px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.15s ease;
+    }
+    .btn-add-mini:active { transform: scale(0.9); }
+
+    /* ===== Square 1:1 Media Frame with Graceful Fallback ===== */
+    .media-1x1 {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 14px;
+      overflow: hidden;
+      background: linear-gradient(155deg, #F4ECE1 0%, #E9DEC9 100%);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .media-1x1 img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: relative;
+      z-index: 2;
+    }
+    .media-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 16px;
+      background: radial-gradient(circle at 25% 20%, #FAF5EC 0%, #EFE5D6 65%, #E6D8C5 100%);
+      z-index: 1;
+    }
+    .media-fallback-tag {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin-bottom: 6px;
+    }
+    .media-fallback-title {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+    .media-fallback-sub {
+      margin-top: 6px;
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+    .media-corner-badges {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      display: flex;
+      gap: 4px;
+      z-index: 3;
+      flex-wrap: wrap;
+    }
+
+    /* ===== Horizontal Carousel (Muối bán chạy) ===== */
+    .h-scroll {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 8px;
+      scrollbar-width: none;
+    }
+    .h-scroll::-webkit-scrollbar { display: none; }
+    .prod-card-sm {
+      flex: 0 0 185px;
+      scroll-snap-align: start;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .prod-card-sm:hover { box-shadow: var(--shadow-sm); }
+    .prod-name {
+      margin: 9px 0 2px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+    .prod-unit {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-bottom: 8px;
+    }
+    .prod-footer {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .prod-price {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--terracotta);
+    }
+
+    /* ===== 3-Card Fanned Polaroid Carousel (Muối pre-order) ===== */
+    .fan-stage-wrap {
+      position: relative;
+      padding: 10px 0 6px;
+      user-select: none;
+      touch-action: pan-y;
+    }
+    .fan-stage {
+      position: relative;
+      height: 368px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .polaroid-card {
+      position: absolute;
+      width: min(252px, 68vw);
+      background: #FFFDF9;
+      border: 1px solid var(--border-strong);
+      border-radius: 16px;
+      padding: 12px 12px 14px;
+      box-shadow: var(--shadow-md);
+      transition: transform 0.42s cubic-bezier(0.22, 0.61, 0.36, 1), opacity 0.36s ease, filter 0.36s ease;
+      cursor: pointer;
+    }
+    .polaroid-card.pos-center {
+      transform: translateX(0) rotate(0deg) scale(1);
+      opacity: 1;
+      z-index: 4;
+      box-shadow: 0 16px 34px rgba(59, 46, 37, 0.14);
+    }
+    .polaroid-card.pos-left {
+      transform: translateX(-56%) translateY(14px) rotate(-8deg) scale(0.86);
+      opacity: 0.92;
+      z-index: 2;
+      filter: brightness(0.97);
+    }
+    .polaroid-card.pos-right {
+      transform: translateX(56%) translateY(14px) rotate(8deg) scale(0.86);
+      opacity: 0.92;
+      z-index: 2;
+      filter: brightness(0.97);
+    }
+    .polaroid-card.pos-hidden-left {
+      transform: translateX(-105%) translateY(28px) rotate(-14deg) scale(0.75);
+      opacity: 0;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .polaroid-card.pos-hidden-right {
+      transform: translateX(105%) translateY(28px) rotate(14deg) scale(0.75);
+      opacity: 0;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .polaroid-desc {
+      margin: 8px 0 0;
+      font-size: 11.5px;
+      color: var(--ink-soft);
+      line-height: 1.35;
+      min-height: 31px;
+    }
+    .polaroid-prices {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border-strong);
+      display: flex;
+      justify-content: space-between;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--terracotta);
+    }
+    .polaroid-btns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .fan-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 8px;
+    }
+    .dots {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--border-strong);
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+    .dot.active {
+      width: 22px;
+      background: var(--terracotta);
+    }
+    .fan-counter {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      min-width: 34px;
+      text-align: center;
+    }
+
+    /* ===== Category Tabs & Product Grid (Page 1) ===== */
+    .cat-tabs {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+      scrollbar-width: none;
+    }
+    .cat-tabs::-webkit-scrollbar { display: none; }
+    .cat-pill {
+      flex: 0 0 auto;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--ink-soft);
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: all 0.15s ease;
+    }
+    .cat-pill.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFDF9;
+    }
+    .alcohol-note {
+      background: #F6EFE6;
+      border: 1px solid var(--border-strong);
+      border-left: 3px solid var(--terracotta);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-bottom: 14px;
+    }
+    .prod-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    @media (min-width: 680px) {
+      .prod-grid { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    }
+    .prod-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+    }
+    .prod-short {
+      font-size: 11.5px;
+      color: var(--ink-soft);
+      margin: 2px 0 8px;
+      line-height: 1.38;
+    }
+
+    /* ===== Social & Footer ===== */
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+    @media (min-width: 560px) {
+      .social-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .social-btn {
+      padding: 10px 12px;
+      border-radius: 14px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      font-size: 12.5px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.15s ease;
+    }
+    .social-btn:hover { background: var(--bg-soft); }
+    .social-btn.zalo {
+      background: var(--terracotta);
+      border-color: var(--terracotta);
+      color: #FFFDF9;
+    }
+    .info-note {
+      font-size: 12px;
+      color: var(--ink-soft);
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 10px 12px;
+      border: 1px dashed var(--border-strong);
+    }
+
+    /* ===== Page 2: Cẩm nang & Muối bật mí ===== */
+    .search-box {
+      position: relative;
+      margin-bottom: 14px;
+    }
+    .search-input {
+      width: 100%;
+      padding: 12px 16px 12px 42px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--card);
+      font-size: 14px;
+      outline: none;
+      box-shadow: var(--shadow-sm);
+    }
+    .search-input:focus { border-color: var(--terracotta); }
+    .search-icon {
+      position: absolute;
+      left: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--ink-muted);
+      font-size: 16px;
+      pointer-events: none;
+    }
+
+    .batmi-card {
+      flex: 0 0 198px;
+      scroll-snap-align: start;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+    }
+    .batmi-title {
+      margin: 8px 0 4px;
+      font-size: 13.5px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .batmi-sub {
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin-bottom: 8px;
+    }
+
+    .segment-toggle {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      padding: 4px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      margin-bottom: 14px;
+    }
+    .seg-btn {
+      padding: 9px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      transition: all 0.15s ease;
+    }
+    .seg-btn.active {
+      background: var(--ink);
+      color: #FFFDF9;
+    }
+
+    /* Sliders */
+    .filter-panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+    .slider-row { margin-bottom: 14px; }
+    .slider-row:last-child { margin-bottom: 0; }
+    .slider-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      margin-bottom: 6px;
+      color: var(--ink-soft);
+    }
+    .slider-val {
+      font-weight: 700;
+      color: var(--terracotta);
+    }
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 5px;
+      border-radius: 999px;
+      background: var(--border-strong);
+      outline: none;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--terracotta);
+      border: 2px solid #FFFDF9;
+      box-shadow: 0 2px 6px rgba(59, 46, 37, 0.25);
+      cursor: pointer;
+    }
+    input[type="range"]::-moz-range-thumb {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--terracotta);
+      border: 2px solid #FFFDF9;
+      box-shadow: 0 2px 6px rgba(59, 46, 37, 0.25);
+      cursor: pointer;
+    }
+
+    /* Random 3-dish Box */
+    .random-box {
+      background: linear-gradient(135deg, #F8F0E5 0%, #EFE4D4 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 15px;
+      margin-bottom: 14px;
+    }
+    .random-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    @media (min-width: 640px) {
+      .random-list { grid-template-columns: repeat(3, 1fr); }
+    }
+    .random-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    .random-item:hover { transform: translateY(-2px); }
+
+    /* Minimalist Recipe Cards */
+    .recipe-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 580px) {
+      .recipe-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .recipe-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3.5px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .recipe-card:hover { border-left-color: var(--terracotta); box-shadow: var(--shadow-sm); }
+    .recipe-card.is-muoi { border-left-color: var(--terracotta); background: #FFFBF6; }
+    .recipe-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .recipe-card-name {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+    .recipe-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .recipe-meta b { color: var(--terracotta); }
+
+    .tip-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 15px;
+    }
+    .tip-card h4 {
+      margin: 6px 0 6px;
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 700;
+    }
+    .tip-card p { margin: 0; font-size: 13px; color: var(--ink-soft); }
+
+    /* ===== Page 3: 7-Day Meal Planner ===== */
+    .week-summary {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 14px;
+      background: var(--terracotta-soft);
+      border-radius: 14px;
+      margin-top: 12px;
+      font-size: 13px;
+    }
+    .day-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 15px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+    .day-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      border-bottom: 1px dashed var(--border-strong);
+    }
+    .day-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 700;
+    }
+    .meal-block { margin-bottom: 10px; }
+    .meal-block:last-child { margin-bottom: 0; }
+    .meal-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+    .meal-slot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 9px 11px;
+      border-radius: 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      margin-bottom: 6px;
+    }
+    .meal-slot:last-child { margin-bottom: 0; }
+    .slot-info { min-width: 0; flex: 1; }
+    .slot-name {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .slot-sub {
+      font-size: 11.5px;
+      color: var(--ink-soft);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 2px;
+    }
+    .slot-link {
+      color: var(--terracotta);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .slot-actions {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+    .slot-btn {
+      width: 29px;
+      height: 29px;
+      border-radius: 50%;
+      background: var(--card);
+      border: 1px solid var(--border-strong);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s ease;
+    }
+    .slot-btn:hover:not(:disabled) { background: var(--bg-soft); border-color: var(--terracotta); color: var(--terracotta); }
+    .slot-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+    .slot-btn.muoi-add {
+      background: var(--terracotta);
+      border-color: var(--terracotta);
+      color: #FFFDF9;
+    }
+
+    /* ===== Floating Action Buttons ===== */
+    .fab-stack {
+      position: fixed;
+      right: 16px;
+      bottom: 18px;
+      z-index: 45;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: flex-end;
+    }
+    .fab-btn {
+      height: 46px;
+      padding: 0 16px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: #FFFDF9;
+      font-size: 13px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      box-shadow: 0 8px 22px rgba(59, 46, 37, 0.25);
+    }
+    .fab-btn.primary { background: var(--terracotta); }
+
+    /* ===== Modals ===== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(38, 29, 23, 0.56);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      overflow-y: auto;
+    }
+    .modal-backdrop.open { display: flex; animation: fadeIn 0.18s ease; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+    .modal-sheet {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: #FFFDF9;
+      border-radius: 24px;
+      padding: 18px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
+    }
+    .modal-close {
+      position: sticky;
+      top: 0;
+      float: right;
+      z-index: 10;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--bg-soft);
+      border: 1px solid var(--border-strong);
+      color: var(--ink);
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Single 1:1 Gallery Carousel inside Product Modal */
+    .gallery-stage {
+      position: relative;
+      margin: 12px 0 10px;
+      touch-action: pan-y;
+    }
+    .gallery-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 6;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255, 253, 249, 0.92);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .gallery-nav.prev { left: 10px; }
+    .gallery-nav.next { right: 10px; }
+    .gallery-counter {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      z-index: 6;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(59, 46, 37, 0.72);
+      color: #FFFDF9;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    /* Secondary 2 thumbnails in Bat Mi modal */
+    .batmi-sub-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 10px 0 14px;
+    }
+    .batmi-thumb {
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: border-color 0.15s ease;
+    }
+    .batmi-thumb.active { border-color: var(--terracotta); }
+
+    /* Self-rendered 4:5 Editorial Recipe Card */
+    .recipe-poster {
+      aspect-ratio: 4 / 5;
+      min-height: 470px;
       background:
-        radial-gradient(circle at 12% 4%, rgba(226,
+        radial-gradient(circle at 12% 8%, rgba(235, 224, 207, 0.55) 0%, transparent 45%),
+        radial-gradient(circle at 90% 92%, rgba(226, 205, 189, 0.45) 0%, transparent 45%),
+        #FAF5EC;
+      border: 1.5px solid var(--border-strong);
+      border-radius: 18px;
+      padding: 18px 18px 16px;
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+      position: relative;
+      box-shadow: inset 0 0 0 5px #FAF5EC, inset 0 0 0 6px #E2D5C2;
+    }
+    .poster-eyebrow {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      text-align: center;
+    }
+    .poster-title {
+      margin: 6px 0 4px;
+      font-family: var(--font-serif);
+      font-size: 29px;
+      font-weight: 700;
+      line-height: 1.1;
+      text-align: center;
+      color: var(--ink);
+    }
+    .poster-stats {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      font-size: 11.5px;
+      color: var(--ink-soft);
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--border-strong);
+      margin-bottom: 10px;
+    }
+    .poster-scale-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+      padding: 3px;
+      background: var(--bg-soft);
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      margin-bottom: 12px;
+    }
+    .poster-scale-btn {
+      padding: 5px 6px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+    .poster-scale-btn.active {
+      background: var(--terracotta);
+      color: #FFFDF9;
+    }
+    .poster-sec-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin: 6px 0 5px;
+    }
+    .poster-list {
+      margin: 0 0 8px;
+      padding-left: 18px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--ink);
+    }
+    .poster-list li { margin-bottom: 3px; }
+    .poster-footer {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-strong);
+      text-align: center;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    /* Variant selector chips */
+    .variant-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin: 10px 0;
+    }
+    .variant-chip {
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .variant-chip.active {
+      background: var(--terracotta);
+      border-color: var(--terracotta);
+      color: #FFFDF9;
+    }
+
+    /* Cart items */
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .qty-control {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .qty-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 84px;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--ink);
+      color: #FFFDF9;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      z-index: 120;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      max-width: 90vw;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .bot-qa {
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      margin-bottom: 8px;
+      font-size: 13px;
+    }
+    .bot-qa b { color: var(--terracotta); display: block; margin-bottom: 3px; }
+
+    .site-footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin: 22px 0 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <div class="brand" onclick="window.switchPage('shop')">
+          <div class="brand-mark">M</div>
+          <div class="brand-text">
+            <h1>Tiệm Muối</h1>
+            <p>Quê gửi vị — phố nhận ngon</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button class="cart-pill" onclick="window.openCartModal()" aria-label="Mở giỏ hàng">
+            <span>Giỏ hàng</span>
+            <span class="cart-badge" id="header-cart-count">0</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Chuyển trang chính">
+        <button class="nav-tab active" data-page="shop" onclick="window.switchPage('shop')">Tiệm Muối</button>
+        <button class="nav-tab" data-page="guide" onclick="window.switchPage('guide')">Cẩm nang</button>
+        <button class="nav-tab" data-page="menu" onclick="window.switchPage('menu')">Thực đơn 7 ngày</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ==================== PAGE 1: TIỆM MUỐI ==================== -->
+    <section id="page-shop" class="page-section active">
+
+      <!-- Thông điệp từ Muối — CHỈ dùng Cormorant Garamond nghiêng, không nút đổi font -->
+      <div class="quote-card">
+        <span class="quote-sparkle s1">✦</span>
+        <span class="quote-sparkle s2">✧</span>
+        <span class="quote-sparkle s3">✦</span>
+        <span class="quote-sparkle s4">✧</span>
+        <div class="quote-eyebrow">Thông điệp từ Muối</div>
+        <p class="quote-text" id="quote-text"></p>
+        <button class="quote-btn" onclick="window.nextQuote()">✦ Đổi thông điệp</button>
+      </div>
+
+      <!-- Muối bán chạy (5 món cố định đúng thứ tự) -->
+      <div class="section-card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Muối bán chạy</h2>
+            <p class="section-sub">Những món khách ghé tiệm tìm nhiều nhất.</p>
+          </div>
+          <div style="display:flex; gap:6px;">
+            <button class="icon-circle-btn" onclick="window.scrollRow('bestseller-row', -210)" aria-label="Cuộn trái">‹</button>
+            <button class="icon-circle-btn" onclick="window.scrollRow('bestseller-row', 210)" aria-label="Cuộn phải">›</button>
+          </div>
+        </div>
+        <div class="h-scroll" id="bestseller-row"></div>
+      </div>
+
+      <!-- Muối pre-order: 3 thẻ Polaroid xòe quạt -->
+      <div class="section-card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Muối pre-order</h2>
+            <p class="section-sub">Bánh kẹo thủ công ít ngọt — chốt đơn thứ 4, trả hàng thứ 6 hàng tuần.</p>
+          </div>
+          <span class="badge badge-soft">500g / 1kg</span>
+        </div>
+
+        <div class="fan-stage-wrap" id="preorder-swipe-area">
+          <div class="fan-stage" id="preorder-fan-stage"></div>
+          <div class="fan-controls">
+            <button class="icon-circle-btn" onclick="window.movePreorder(-1)" aria-label="Món trước">‹</button>
+            <div class="dots" id="preorder-dots"></div>
+            <span class="fan-counter" id="preorder-counter">1 / 5</span>
+            <button class="icon-circle-btn" onclick="window.movePreorder(1)" aria-label="Món tiếp">›</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tiệm Muối có gì? — 6 tab, Rượu đứng đầu -->
+      <div class="section-card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Tiệm Muối có gì?</h2>
+            <p class="section-sub">Chạm vào từng món để xem 3 ảnh 1:1, cách thưởng thức và bảo quản.</p>
+          </div>
+        </div>
+        <div class="cat-tabs" id="shop-cat-tabs"></div>
+        <div id="alcohol-notice-slot"></div>
+        <div class="prod-grid" id="shop-product-grid"></div>
+      </div>
+
+      <!-- Giao hàng & Liên hệ (Zalo ẩn SĐT) -->
+      <div class="section-card">
+        <h2 class="section-title" style="font-size:24px;">Đặt hàng &amp; Giao nhận</h2>
+        <p class="section-sub" style="margin-bottom:10px;">
+          Muối giao tiện đường buổi sáng từ Chương Mỹ → Bạch Mai (khoảng 9h–10h) hoặc đặt ship theo cước thực tế nội thành Hà Nội &amp; xưởng Bát Tràng.
+        </p>
+        <div class="info-note">
+          Khách chọn món vào giỏ hàng rồi bấm <strong>“Copy đơn gửi Zalo / Messenger”</strong> để chốt nhanh. Các sản phẩm đồ uống lên men chỉ dành cho khách từ <strong>18 tuổi trở lên</strong>.
+        </div>
+        <div class="social-grid">
+          <a class="social-btn zalo" href="https://zalo.me/0356924858" target="_blank" rel="noopener">Nhắn Zalo</a>
+          <a class="social-btn" href="https://www.instagram.com/muoi.queguivi.phonhanngon" target="_blank" rel="noopener">Instagram</a>
+          <a class="social-btn" href="https://www.threads.net/@muoi.queguivi.phonhanngon" target="_blank" rel="noopener">Threads</a>
+          <a class="social-btn" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: CẨM NANG ==================== -->
+    <section id="page-guide" class="page-section">
+      <!-- Tìm kiếm -->
+      <div class="search-box">
+        <span class="search-icon">⌕</span>
+        <input type="search" id="guide-search" class="search-input" placeholder="Tìm món cơm nhà, nguyên liệu, mẹo bếp..." oninput="window.renderGuide()" />
+      </div>
+
+      <!-- Muối bật mí (5 bài tạm thời, quảng bá Tương ớt xay) -->
+      <div class="section-card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Muối bật mí</h2>
+            <p class="section-sub">Các công thức nấu ăn bất bại — bấm vào bài để xem thêm 2 ảnh 1:1 &amp; nguyên liệu nhà Muối.</p>
+          </div>
+          <div style="display:flex; gap:6px;">
+            <button class="icon-circle-btn" onclick="window.scrollRow('batmi-row', -220)" aria-label="Cuộn trái">‹</button>
+            <button class="icon-circle-btn" onclick="window.scrollRow('batmi-row', 220)" aria-label="Cuộn phải">›</button>
+          </div>
+        </div>
+        <div class="h-scroll" id="batmi-row"></div>
+      </div>
+
+      <!-- Chuyển Vào bếp / Mẹo vặt -->
+      <div class="segment-toggle">
+        <button class="seg-btn active" id="seg-recipes" onclick="window.setGuideTab('recipes')">Vào bếp (36 món)</button>
+        <button class="seg-btn" id="seg-tips" onclick="window.setGuideTab('tips')">Mẹo vặt (6 mẹo)</button>
+      </div>
+
+      <div id="guide-recipes-wrap">
+        <!-- Bộ lọc 3 thanh kéo giữ nguyên để tự động nhân định lượng & chi phí -->
+        <div class="filter-panel">
+          <div class="section-head" style="margin-bottom:10px; align-items:center;">
+            <strong style="font-size:13.5px;">Tự động nhân định lượng &amp; Lọc nhanh</strong>
+            <button style="font-size:12px; font-weight:600; color:var(--terracotta);" onclick="window.resetGuideFilters()">Đặt lại</button>
+          </div>
+
+          <div class="slider-row">
+            <div class="slider-label">
+              <span>Khẩu phần</span>
+              <span class="slider-val" id="g-portion-val">1–2 người (×1)</span>
+            </div>
+            <input type="range" id="g-portion" min="0" max="2" step="1" value="0" oninput="window.onGuideFilterChange()" />
+          </div>
+
+          <div class="slider-row">
+            <div class="slider-label">
+              <span>Chi phí tối đa / món</span>
+              <span class="slider-val" id="g-cost-val">250.000đ</span>
+            </div>
+            <input type="range" id="g-cost" min="20" max="250" step="10" value="250" oninput="window.onGuideFilterChange()" />
+          </div>
+
+          <div class="slider-row">
+            <div class="slider-label">
+              <span>Thời gian nấu tối đa</span>
+              <span class="slider-val" id="g-time-val">90 phút</span>
+            </div>
+            <input type="range" id="g-time" min="10" max="90" step="5" value="90" oninput="window.onGuideFilterChange()" />
+          </div>
+
+          <div class="cat-tabs" id="guide-cat-pills" style="margin-top:12px; margin-bottom:0;"></div>
+        </div>
+
+        <!-- Gợi ý mâm cơm random 3 món -->
+        <div class="random-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+            <div>
+              <strong style="font-size:14px;">Hôm nay ăn gì?</strong>
+              <div style="font-size:12px; color:var(--ink-soft);">Gợi ý tự động 1 mặn + 1 canh + 1 rau/ăn kèm theo bộ lọc.</div>
+            </div>
+            <button class="btn-primary" onclick="window.generateRandomCombo()">✦ Random 3 món</button>
+          </div>
+          <div class="random-list" id="random-combo-list"></div>
+        </div>
+
+        <div style="font-size:12px; color:var(--ink-muted); margin-bottom:10px;" id="guide-result-count"></div>
+        <div class="recipe-grid" id="guide-recipe-grid"></div>
+      </div>
+
+      <div id="guide-tips-wrap" style="display:none;">
+        <div class="recipe-grid" id="guide-tips-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: THỰC ĐƠN 7 NGÀY ==================== -->
+    <section id="page-menu" class="page-section">
+      <div class="section-card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Thực đơn 7 ngày</h2>
+            <p class="section-sub">Tự động lên mâm Trưa &amp; Tối cả tuần. Đổi món từng bữa bằng ↻ và quay lại món trước bằng ↶.</p>
+          </div>
+        </div>
+
+        <div class="slider-row">
+          <div class="slider-label">
+            <span>Số người ăn</span>
+            <span class="slider-val" id="m-portion-val">1–2 người (×1)</span>
+          </div>
+          <input type="range" id="m-portion" min="0" max="2" step="1" value="0" oninput="window.onMenuFilterChange()" />
+        </div>
+
+        <div class="slider-row">
+          <div class="slider-label">
+            <span>Ngân sách tối đa / ngày</span>
+            <span class="slider-val" id="m-budget-val">400.000đ</span>
+          </div>
+          <input type="range" id="m-budget" min="80" max="500" step="20" value="400" oninput="window.onMenuFilterChange()" />
+        </div>
+
+        <div class="slider-row">
+          <div class="slider-label">
+            <span>Thời gian nấu tối đa / món</span>
+            <span class="slider-val" id="m-time-val">60 phút</span>
+          </div>
+          <input type="range" id="m-time" min="15" max="90" step="5" value="60" oninput="window.onMenuFilterChange()" />
+        </div>
+
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;">
+          <button class="btn-primary" style="flex:1;" onclick="window.generateWeeklyMenu(true)">✦ Tự động lên thực đơn 7 ngày</button>
+        </div>
+
+        <div class="week-summary" id="menu-week-summary"></div>
+      </div>
+
+      <div id="weekly-menu-list"></div>
+    </section>
+
+    <footer class="site-footer">
+      © Tiệm Muối — Quê gửi vị, phố nhận ngon · Hà Nội
+    </footer>
+  </main>
+
+  <!-- ===== Floating Buttons (Bot hỏi nhanh) ===== -->
+  <div class="fab-stack">
+    <button class="fab-btn" onclick="window.openBotModal()" aria-label="Hỏi nhanh Tiệm Muối">
+      <span>?</span><span>Hỏi Muối</span>
+    </button>
+  </div>
+
+  <!-- ===== Modal: Chi tiết sản phẩm (1 ảnh lớn 1:1 + lướt) ===== -->
+  <div class="modal-backdrop" id="modal-product" onclick="window.backdropClose(event, 'modal-product')">
+    <div class="modal-sheet">
+      <button class="modal-close" onclick="window.closeModal('modal-product')" aria-label="Đóng">×</button>
+      <div id="modal-product-body"></div>
+    </div>
+  </div>
+
+  <!-- ===== Modal: Muối bật mí (1 ảnh lớn + 2 ảnh phụ 1:1) ===== -->
+  <div class="modal-backdrop" id="modal-batmi" onclick="window.backdropClose(event, 'modal-batmi')">
+    <div class="modal-sheet">
+      <button class="modal-close" onclick="window.closeModal('modal-batmi')" aria-label="Đóng">×</button>
+      <div id="modal-batmi-body"></div>
+    </div>
+  </div>
+
+  <!-- ===== Modal: Thẻ công thức dọc 4:5 tự dựng HTML/CSS ===== -->
+  <div class="modal-backdrop" id="modal-recipe" onclick="window.backdropClose(event, 'modal-recipe')">
+    <div class="modal-sheet" style="padding:14px; background:transparent; border:none; box-shadow:none; max-width:410px;">
+      <button class="modal-close" style="background:#FFFDF9; margin-bottom:8px;" onclick="window.closeModal('modal-recipe')" aria-label="Đóng">×</button>
+      <div style="clear:both;"></div>
+      <div id="modal-recipe-body"></div>
+    </div>
+  </div>
+
+  <!-- ===== Modal: Giỏ hàng ===== -->
+  <div class="modal-backdrop" id="modal-cart" onclick="window.backdropClose(event, 'modal-cart')">
+    <div class="modal-sheet">
+      <button class="modal-close" onclick="window.closeModal('modal-cart')" aria-label="Đóng">×</button>
+      <h3 class="section-title" style="font-size:25px; margin-bottom:6px;">Giỏ hàng của bạn</h3>
+      <p class="section-sub" style="margin-bottom:12px;">Chọn xong copy đơn gửi qua Zalo hoặc Messenger để Muối kiểm tra và chốt ship nhé.</p>
+      <div id="cart-items-slot"></div>
+      <div style="margin-top:12px;">
+        <label style="font-size:12px; font-weight:600; color:var(--ink-soft); display:block; margin-bottom:4px;">Ghi chú giao hàng (tuỳ chọn)</label>
+        <textarea id="cart-note" rows="2" placeholder="Ví dụ: Giao sáng 9h30 gần Bạch Mai, thêm túi giấy..." style="width:100%; border:1px solid var(--border-strong); border-radius:12px; padding:9px 11px; background:var(--bg); font-size:13px; resize:vertical;"></textarea>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin:14px 0; padding-top:10px; border-top:1px dashed var(--border-strong);">
+        <span style="font-weight:600; color:var(--ink-soft);">Tạm tính (chưa gồm ship):</span>
+        <strong id="cart-total-text" style="font-size:18px; color:var(--terracotta);">0đ</strong>
+      </div>
+      <div style="display:grid; gap:8px;">
+        <button class="btn-primary" style="width:100%; padding:12px;" onclick="window.copyOrderMessage()">Copy đơn hàng gửi Zalo / Messenger</button>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+          <a class="btn-secondary" href="https://zalo.me/0356924858" target="_blank" rel="noopener">Mở Zalo</a>
+          <button class="btn-secondary" onclick="window.clearCart()">Xoá giỏ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Modal: Hỏi nhanh (Mini Bot) ===== -->
+  <div class="modal-backdrop" id="modal-bot" onclick="window.backdropClose(event, 'modal-bot')">
+    <div class="modal-sheet">
+      <button class="modal-close" onclick="window.closeModal('modal-bot')" aria-label="Đóng">×</button>
+      <h3 class="section-title" style="font-size:25px; margin-bottom:6px;">Hỏi nhanh Tiệm Muối</h3>
+      <p class="section-sub" style="margin-bottom:12px;">Một vài câu hỏi khách thường nhắn trước khi đặt.</p>
+      <div class="bot-qa"><b>Cách đặt hàng nhanh nhất?</b>Bạn bấm “+” thêm món vào giỏ hàng, mở Giỏ hàng bấm “Copy đơn hàng” rồi dán gửi qua Zalo hoặc Instagram/Facebook của Muối.</div>
+      <div class="bot-qa"><b>Lịch giao hàng &amp; phí ship?</b>Muối tiện đường giao buổi sáng 9h–10h hướng Chương Mỹ → Bạch Mai. Các khu vực khác ở Hà Nội và đơn gốm Bát Tràng tính ship theo cước thực tế.</div>
+      <div class="bot-qa"><b>Bánh kẹo pre-order khi nào trả?</b>Tiệm chốt đơn bánh thủ công ít ngọt vào thứ 4 hàng tuần và trả hàng vào thứ 6 để bánh luôn mới.</div>
+      <div class="bot-qa"><b>Lưu ý khi đặt rượu ngâm?</b>Tất cả dòng rượu ngâm tại Muối (mơ, táo mèo, nếp cái hoa vàng) chỉ phục vụ khách từ 18 tuổi trở lên.</div>
+      <div class="bot-qa"><b>Món ăn &amp; công thức Trang 2–3 dùng thế nào?</b>Bạn chỉ cần kéo thanh Khẩu phần (1–2, 3–4, hoặc 4–5 người) — hệ thống tự nhân định lượng nguyên liệu, chi phí và giữ nguyên danh sách 36 món cơm nhà.</div>
+      <a class="btn-primary" style="width:100%; margin-top:6px;" href="https://zalo.me/0356924858" target="_blank" rel="noopener">Nhắn trực tiếp qua Zalo</a>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    /* =====================================================================
+     * CẤU HÌNH DỮ LIỆU TIỆM MUỐI (CHỈ CẦN SỬA TẠI ĐÂY KHI ĐỔI GIÁ / ẢNH)
+     * - Đường dẫn ảnh: đặt ảnh vào thư mục `images/` cạnh file `index.html`.
+     *   Khi chưa upload ảnh, web tự hiện khung nền gốm kem sạch đẹp.
+     * - Một số giá đánh dấu "// Kiểm tra lại giá" là giá mẫu tạm để bạn
+     *   cập nhật chuẩn xác trước khi chốt bán công khai.
+     * ===================================================================== */
+
+    const STORAGE_KEYS = {
+      cart: 'muoi_cart_v7',
+      menu: 'muoi_menu_v7',
+      quoteIdx: 'muoi_quote_idx_v7'
+    };
+
+    const PORTION_SCALES = [
+      { label: '1–2 người', short: '1–2 người', mult: 1, timeAdd: 0 },
+      { label: '3–4 người', short: '3–4 người', mult: 2, timeAdd: 5 },
+      { label: '4–5 người', short: '4–5 người', mult: 2.5, timeAdd: 10 }
+    ];
+
+    /* 16 Thông điệp sâu lắng — chỉ hiển thị bằng font Cormorant Garamond nghiêng */
+    const QUOTES = [
+      '“Một bữa cơm nóng hổi nấu vừa đủ ăn, thêm chút rau xanh, chút vị đậm đà quê nhà — thế là đủ dịu lại sau một ngày dài.”',
+      '“Có những mệt mỏi chẳng cần lời khuyên lớn lao, chỉ cần một chén canh nóng và người hỏi: hôm nay em ăn gì chưa?”',
+      '“Đi xa bao nhiêu rồi cũng nhớ nhất mùi hành phi trong căn bếp nhỏ lúc chiều buông.”',
+      '“Hạnh phúc đôi khi không phải điều rực rỡ, mà là mâm cơm đúng giờ và lòng mình bình yên.”',
+      '“Sống chậm lại một nhịp, gắp chậm hơn một đũa, rồi bạn sẽ thấy vị ngon vẫn ở ngay trong những điều bình dị.”',
+      '“Bếp còn ấm thì nhà còn tình; chảo còn reo tiếng xào thì ngày còn đáng mong chờ.”',
+      '“Có những vị ngon chẳng sách vở nào dạy, chỉ nằm trong cái nêm tay quen thuộc của mẹ.”',
+      '“Mỗi món quà gửi từ quê lên phố đều mang theo nắng gió cũ và một chút thương không nói thành lời.”',
+      '“Một ngày có thể rối ren, nhưng ít nhất hãy tử tế với chiếc bụng đói của mình.”',
+      '“Người lớn hay quên chăm bản thân, nhưng lại nhớ rất rõ hương vị bữa cơm cũ năm nào.”',
+      '“Không cần bàn tiệc cầu kỳ; một bát cơm trắng, đĩa mắm tép nóng và chút im lặng dễ chịu cũng đủ chữa lành.”',
+      '“Đồ thủ công luôn cần thời gian để chín, cũng như lòng người cần khoảng lặng để dịu.”',
+      '“Đôi khi bạn không buồn vì chuyện lớn, chỉ là đã lâu rồi chưa ngồi ăn một bữa tử tế không vội vàng.”',
+      '“Gieo chút kiên nhẫn vào nồi kho, thêm chút ân cần vào chén nước chấm — thứ nhận lại luôn ấm áp hơn mình nghĩ.”',
+      '“Giữa phố thị ồn ào, có một góc bếp mang vị quê để quay về đã là một dạng may mắn.”',
+      '“Hôm nay dẫu chưa hoàn hảo, mong bạn vẫn có một bữa ngon và một giấc ngủ sâu.”'
+    ];
+
+    /* Thứ tự 6 tab mục "Tiệm Muối có gì?" — Rượu đứng đầu tiên */
+    const SHOP_CATEGORIES = [
+      { id: 'ruou', label: 'Rượu' },
+      { id: 'tuoi', label: 'Đồ tươi' },
+      { id: 'chin', label: 'Đồ chín' },
+      { id: 'kho', label: 'Đồ khô' },
+      { id: 'dong', label: 'Đồ đông' },
+      { id: 'gom', label: 'Đồ gốm' }
+    ];
+
+    /* Danh sách sản phẩm Tiệm Muối */
+    const PRODUCTS = [
+      /* --- RƯỢU (18+) --- */
+      {
+        id: 'ruou-mo',
+        name: 'Rượu mơ',
+        cat: 'ruou',
+        unit: '1 Lít',
+        price: 100000,
+        is18: true,
+        bestseller: true,
+        short: 'Ngâm thủ công thơm dịu mùi mơ chín, vị chua ngọt dễ uống.',
+        desc: 'Mơ chín vàng rửa sạch, ngâm ủ kỹ theo cách truyền thống cho nước vàng trong, thơm tự nhiên và êm hậu.',
+        enjoy: 'Uống ngon hơn khi ướp lạnh nhẹ hoặc thêm 1–2 viên đá. Hợp dùng kèm đồ nướng, nem rán.',
+        storage: 'Đậy kín nắp, để nơi thoáng mát, tránh ánh nắng trực tiếp.',
+        images: ['images/ruou-mo-1.jpg', 'images/ruou-mo-2.jpg', 'images/ruou-mo-3.jpg'],
+        variants: [
+          { label: '1 Lít', price: 100000 },
+          { label: '5 Lít', price: 480000 } // Kiểm tra lại giá sỉ 5L nếu có
+        ]
+      },
+      {
+        id: 'ruou-nep-cai',
+        name: 'Rượu nếp cái hoa vàng',
+        cat: 'ruou',
+        unit: '1 Lít',
+        price: 60000,
+        is18: true,
+        bestseller: true,
+        short: 'Rượu nếp men ta thơm nồng, êm dịu, ít gắt.',
+        desc: 'Nếp cái hoa vàng nấu chín ủ men lá tự nhiên, giữ hậu ngọt nhẹ đặc trưng của nếp quê.',
+        enjoy: 'Dùng trong bữa sum họp gia đình, chấm nhẹ cùng các món đồ chín, giò thủ, nem rán.',
+        storage: 'Đậy chặt nút, bảo quản nơi râm mát; càng để lâu càng đằm vị.',
+        images: ['images/ruou-nep-1.jpg', 'images/ruou-nep-2.jpg', 'images/ruou-nep-3.jpg'],
+        variants: [
+          { label: '1 Lít', price: 60000 },
+          { label: '5 Lít', price: 290000 }, // Kiểm tra lại giá 5L
+          { label: '10 Lít', price: 560000 } // Kiểm tra lại giá 10L
+        ]
+      },
+      {
+        id: 'ruou-tao-meo',
+        name: 'Rượu táo mèo',
+        cat: 'ruou',
+        unit: '1 Lít',
+        price: 100000,
+        is18: true,
+        bestseller: false,
+        short: 'Chát dịu, thơm mùi núi rừng, hậu ngọt thanh.',
+        desc: 'Táo mèo vùng cao thái lát ủ đường và rượu nếp chuẩn độ, cho sắc hổ phách ấm mắt.',
+        enjoy: 'Nhâm nhi cùng đồ nướng, thịt quay hoặc món xào sả ớt.',
+        storage: 'Bảo quản nơi khô ráo, tránh nhiệt cao.',
+        images: ['images/ruou-tao-meo-1.jpg', 'images/ruou-tao-meo-2.jpg', 'images/ruou-tao-meo-3.jpg'],
+        variants: [
+          { label: '1 Lít', price: 100000 },
+          { label: '5 Lít', price: 480000 } // Kiểm tra lại giá 5L
+        ]
+      },
+
+      /* --- ĐỒ ĐÔNG --- */
+      {
+        id: 'nem-tom-pho-mai',
+        name: 'Nem tôm phô mai',
+        cat: 'dong',
+        unit: 'Hộp 10–12 cái', // Kiểm tra lại quy cách
+        price: 110000, // Kiểm tra lại giá bán thực tế
+        bestseller: true,
+        short: 'Vỏ giòn rụm, nhân tôm tươi quyện phô mai kéo sợi béo ngậy.',
+        desc: 'Tôm thịt tươi băm tay cùng phô mai béo vừa phải, cuộn gọn cấp đông nhanh giữ trọn độ tươi ngọt.',
+        enjoy: 'Không cần rã đông lâu, chiên ngập dầu lửa vừa hoặc nồi chiên không dầu 180°C khoảng 12–15 phút.',
+        storage: 'Ngăn đông tủ lạnh, dùng ngon nhất trong 3–4 tuần.',
+        images: ['images/nem-tom-pho-mai-1.jpg', 'images/nem-tom-pho-mai-2.jpg', 'images/nem-tom-pho-mai-3.jpg']
+      },
+      {
+        id: 'cha-ram-tom-dat',
+        name: 'Chả ram tôm đất',
+        cat: 'dong',
+        unit: 'Hộp 500g', // Kiểm tra lại quy cách
+        price: 120000, // Kiểm tra lại giá bán thực tế
+        bestseller: true,
+        short: 'Cuốn nhỏ giòn lâu, nhân tôm đất ngọt thơm đúng vị.',
+        desc: 'Bánh tráng phơi sương mỏng cuốn tôm đất nguyên con cùng thịt ba chỉ thái hạt lựu và hành tím.',
+        enjoy: 'Chiên lửa nhỏ đến khi vàng ruộm, cuốn rau sống chấm nước mắm tỏi ớt hoặc tương ớt xay nhà Muối.',
+        storage: 'Ngăn đông tủ lạnh khoảng 1–2 tháng.',
+        images: ['images/cha-ram-1.jpg', 'images/cha-ram-2.jpg', 'images/cha-ram-3.jpg']
+      },
+
+      /* --- ĐỒ KHÔ --- */
+      {
+        id: 'tuong-ot-xay',
+        name: 'Tương ớt xay nhà Muối',
+        cat: 'kho',
+        unit: 'Hũ 250g',
+        price: 45000,
+        bestseller: true,
+        short: 'Ớt tươi xay thô cay nồng tự nhiên, thơm tỏi, không chất bảo quản.',
+        desc: 'Làm thủ công từng mẻ nhỏ từ ớt đỏ tươi, tỏi ta, muối hạt và gia vị tự nhiên — hợp chấm đồ nướng, xào sả ớt và pha sốt bánh mì.',
+        enjoy: 'Chấm trực tiếp đồ chiên nướng, bún phở, hoặc trộn sốt chấm bánh mì nướng kiểu Lạng Sơn.',
+        storage: 'Bảo quản ngăn mát tủ lạnh sau khi mở nắp, luôn dùng thìa sạch khô.',
+        images: ['images/tuong-ot-xay-1.jpg', 'images/tuong-ot-xay-2.jpg', 'images/tuong-ot-xay-3.jpg']
+      },
+
+      /* --- ĐỒ CHÍN --- */
+      {
+        id: 'mam-tep-chung-thit',
+        name: 'Mắm tép chưng thịt',
+        cat: 'chin',
+        unit: 'Hộp 300g',
+        price: 130000,
+        bestseller: false,
+        short: 'Đậm đà chuẩn vị, thơm mùi riềng sả, ăn cùng cơm nóng.',
+        desc: 'Thịt nạc vai xay pha chút mỡ mềm chưng cùng mắm tép quê, riềng, sả và hành tỏi phi vàng ươm.',
+        enjoy: 'Ăn liền với cơm trắng, xôi nóng hoặc cháo.',
+        storage: 'Ngăn mát 2–3 tuần, luôn dùng thìa sạch.',
+        images: ['images/mam-tep-1.jpg', 'images/mam-tep-2.jpg', 'images/mam-tep-3.jpg']
+      },
+      {
+        id: 'xoi-vo-do',
+        name: 'Xôi vò đỗ',
+        cat: 'chin',
+        unit: 'Hộp 500g', // Kiểm tra lại quy cách
+        price: 55000, // Kiểm tra lại giá bán thực tế
+        bestseller: false,
+        short: 'Hạt nếp tơi bóng áo đậu xanh bùi thơm, ít ngọt.',
+        desc: 'Nếp ngâm kỹ đồ chín hai lửa cùng đậu xanh đồ tơi mịn, thơm nhẹ mùi mỡ gà hoặc dầu thực vật.',
+        enjoy: 'Ăn sáng hoặc dùng kèm giò thủ, chả lụa, ruốc.',
+        storage: 'Ngon nhất trong ngày; để qua đêm hấp lại 5 phút sẽ mềm như mới.',
+        images: ['images/xoi-vo-1.jpg', 'images/xoi-vo-2.jpg', 'images/xoi-vo-3.jpg']
+      },
+
+      /* --- ĐỒ TƯƠI --- */
+      {
+        id: 'nem-truyen-thong',
+        name: 'Nem truyền thống',
+        cat: 'tuoi',
+        unit: 'Hộp 10 cái', // Kiểm tra lại quy cách
+        price: 90000, // Kiểm tra lại giá bán thực tế
+        bestseller: false,
+        short: 'Nhân thịt tươi, miến, mộc nhĩ, cà rốt, su hào gói tay đầy đặn.',
+        desc: 'Nem rán vị Bắc truyền thống chuẩn cơm nhà, thơm tiêu bắc và hành hoa, vừa miệng cả nhà.',
+        enjoy: 'Rán sơ 2 lửa để vỏ giòn lâu, ăn kèm bún rối, rau sống và nước chấm chua ngọt.',
+        storage: 'Ngăn mát 2 ngày hoặc cấp đông dùng dần trong 2–3 tuần.',
+        images: ['images/nem-truyen-thong-1.jpg', 'images/nem-truyen-thong-2.jpg', 'images/nem-truyen-thong-3.jpg']
+      },
+      {
+        id: 'gio-thu',
+        name: 'Giò thủ (giò xào)',
+        cat: 'tuoi',
+        unit: 'Cây 500g', // Kiểm tra lại quy cách
+        price: 115000, // Kiểm tra lại giá bán thực tế
+        bestseller: false,
+        short: 'Tai mũi giòn sần sật, thơm mộc nhĩ và tiêu bắc đập dập.',
+        desc: 'Xào săn tay đều lửa rồi ép khuôn chặt, cắt khoanh không bở nát, thơm dậy mùi nước mắm ngon.',
+        enjoy: 'Thái lát mỏng ăn kèm dưa hành muối, củ kiệu hoặc xôi nóng.',
+        storage: 'Ngăn mát 5–7 ngày, bọc kín màng thực phẩm.',
+        images: ['images/gio-thu-1.jpg', 'images/gio-thu-2.jpg', 'images/gio-thu-3.jpg']
+      },
+
+      /* --- ĐỒ GỐM (Bát Tràng) --- */
+      {
+        id: 'gom-bat-dia-moc',
+        name: 'Bát đĩa gốm mộc men kem',
+        cat: 'gom',
+        unit: 'Chiếc',
+        price: 85000, // Kiểm tra lại giá xưởng Bát Tràng
+        bestseller: false,
+        short: 'Gốm thủ công xưởng Bát Tràng, men lì màu kem ấm hợp bàn cơm Zen.',
+        desc: 'Lò nung nhiệt cao, men an toàn thực phẩm, lên màu tự nhiên hơi chấm đá nhẹ đặc trưng đồ làm tay.',
+        enjoy: 'Bày món kho, rau xào, hoặc chụp ảnh món ăn tại nhà rất lên tông.',
+        storage: 'Dùng được máy rửa bát; tránh thay đổi nhiệt đột ngột.',
+        images: ['images/gom-dia-1.jpg', 'images/gom-dia-2.jpg', 'images/gom-dia-3.jpg']
+      },
+      {
+        id: 'gom-chen-terracotta',
+        name: 'Chén chấm gốm đỏ gạch',
+        cat: 'gom',
+        unit: 'Chiếc',
+        price: 35000, // Kiểm tra lại giá xưởng Bát Tràng
+        bestseller: false,
+        short: 'Điểm nhấn đỏ gạch/terracotta tinh tế trên bàn ăn tối giản.',
+        desc: 'Chén nhỏ handmade đựng tương ớt xay, nước mắm chanh tỏi hoặc muối chanh, vừa tay dễ rửa.',
+        enjoy: 'Phối cùng khay tre và bát đĩa men kem tạo bàn ăn mộc mạc.',
+        storage: 'Tránh va đập mạnh cạnh miệng chén.',
+        images: ['images/gom-chen-1.jpg', 'images/gom-chen-2.jpg', 'images/gom-chen-3.jpg']
+      },
+      {
+        id: 'gom-am-chen',
+        name: 'Bộ ấm chén gốm Bát Tràng',
+        cat: 'gom',
+        unit: 'Bộ 1 ấm 6 chén',
+        price: 380000, // Kiểm tra lại giá xưởng Bát Tràng
+        bestseller: false,
+        short: 'Dáng mộc tối giản, giữ nhiệt tốt, hợp pha trà hoặc làm quà.',
+        desc: 'Sản xuất thủ công tại Bát Tràng, vòi rót gọn không nhỏ giọt, bề mặt lì sang nhã.',
+        enjoy: 'Pha trà xanh, trà sen hoặc bày góc tiếp khách ngày lễ Tết.',
+        storage: 'Tráng nước ấm sạch sau khi uống trà để giữ màu men.',
+        images: ['images/gom-am-1.jpg', 'images/gom-am-2.jpg', 'images/gom-am-3.jpg']
+      }
+    ];
+
+    /* 5 món Pre-order (3 thẻ Polaroid xòe quạt + vuốt ngang) */
+    const PREORDER_ITEMS = [
+      {
+        id: 'po-nougat',
+        name: 'Kẹo nougat ít ngọt',
+        short: 'Kẹo sữa hạnh nhân dẻo mềm, đầy hạt.',
+        price500: 200000,
+        price1000: 390000,
+        desc: 'Sên bơ sữa vừa lửa, ít ngọt, phối hạnh nhân, hạt điều, óc chó và chút hoa quả sấy cân vị.',
+        enjoy: 'Dùng cùng trà nóng buổi chiều hoặc làm quà biếu nhẹ nhàng.',
+        storage: 'Để nhiệt độ phòng kín gió 2–3 tuần, hoặc ngăn mát để kẹo cứng giòn hơn.',
+        images: ['images/nougat-1.jpg', 'images/nougat-2.jpg', 'images/nougat-3.jpg']
+      },
+      {
+        id: 'po-bong-tuyet',
+        name: 'Bánh bông tuyết hoàng kim',
+        short: 'Giòn xốp hòa quyện marshmallow sữa & chà bông trứng muối.',
+        price500: 200000,
+        price1000: 390000,
+        desc: 'Vị mặn ngọt hài hòa giữa bánh quy giòn, marshmallow sữa, chà bông và trứng muối thơm bùi.',
+        enjoy: 'Ăn vặt văn phòng hoặc nhâm nhi trà chiều rất hợp.',
+        storage: 'Bọc kín túi zip hoặc hộp kín nơi khô ráo 2–3 tuần.',
+        images: ['images/bong-tuyet-1.jpg', 'images/bong-tuyet-2.jpg', 'images/bong-tuyet-3.jpg']
+      },
+      {
+        id: 'po-banh-dua',
+        name: 'Bánh dứa Đài Loan',
+        short: 'Vỏ bơ thơm lừng, nhân dứa chua thanh tự nhiên.',
+        price500: 190000,
+        price1000: 370000, // Kiểm tra lại giá 1kg
+        desc: 'Nhân dứa sên sợi dẻo có vị chua dịu cân bằng lớp vỏ bơ tan mềm.',
+        enjoy: 'Ăn ngon khi uống cùng trà ô long hoặc trà nhài ấm.',
+        storage: 'Nơi thoáng mát khoảng 10–14 ngày, tránh ánh nắng trực tiếp.',
+        images: ['images/banh-dua-1.jpg', 'images/banh-dua-2.jpg', 'images/banh-dua-3.jpg']
+      },
+      {
+        id: 'po-banh-hanh',
+        name: 'Bánh hành kẹp phô mai',
+        short: 'Vỏ quy hành thơm giòn kẹp nhân phô mai sữa dẻo.',
+        price500: 185000, // Kiểm tra lại giá
+        price1000: 360000, // Kiểm tra lại giá
+        desc: 'Mùi hành lá sấy thơm lừng hòa cùng lớp nhân sữa phô mai mặn béo nhẹ, không ngán.',
+        enjoy: 'Làm nóng nhẹ 10 giây bằng lò vi sóng nếu thích nhân kéo sợi mềm.',
+        storage: 'Đậy kín hộp nơi thoáng mát 2 tuần.',
+        images: ['images/banh-hanh-1.jpg', 'images/banh-hanh-2.jpg', 'images/banh-hanh-3.jpg']
+      },
+      {
+        id: 'po-mix-4',
+        name: 'Set mix 4 vị nhà Muối',
+        short: 'Nougat, bông tuyết, bánh dứa & bánh hành kẹp phô mai.',
+        price500: 195000, // Kiểm tra lại giá set mix
+        price1000: 380000, // Kiểm tra lại giá set mix
+        desc: 'Đủ 4 vị bán chạy nhất trong một set gọn đẹp, tiện ăn thử hoặc biếu tặng.',
+        enjoy: 'Mở khay đãi khách ngày cuối tuần hoặc dịp lễ Tết.',
+        storage: 'Giữ kín miệng túi từng loại để bánh luôn giòn thơm.',
+        images: ['images/mix-4-1.jpg', 'images/mix-4-2.jpg', 'images/mix-4-3.jpg']
+      }
+    ];
+
+    /* Thứ tự 5 món Muối bán chạy đúng yêu cầu */
+    const BESTSELLER_IDS = [
+      'ruou-mo',
+      'ruou-nep-cai',
+      'nem-tom-pho-mai',
+      'cha-ram-tom-dat',
+      'tuong-ot-xay'
+    ];
+
+    /* 5 bài "Muối bật mí" ở đầu Trang 2 — quảng bá Tương ớt xay nhà Muối */
+    const BATMI_POSTS = [
+      {
+        id: 'bm-sot-lang-son',
+        title: 'Sốt chấm bánh mì nướng kiểu Lạng Sơn',
+        subtitle: 'Ghi tạm • Sẽ cập nhật công thức chi tiết sau',
+        tag: 'Công thức tạm',
+        productId: 'tuong-ot-xay',
+        note: 'Bản ghi tạm để chuẩn bị lên bài chính thức. Nguyên liệu chủ đạo sẽ dùng Tương ớt xay nhà Muối pha cùng mật ong/mạch nha, tỏi phi và gia vị dậy mùi cay ngọt.',
+        ingredients: ['Tương ớt xay nhà Muối (nguyên liệu chính)', 'Các nguyên liệu pha sốt (sẽ cập nhật tỷ lệ chuẩn sau)'],
+        images: ['images/batmi-langson-1.jpg', 'images/batmi-langson-2.jpg', 'images/batmi-langson-3.jpg']
+      },
+      {
+        id: 'bm-banh-mi-nuong',
+        title: 'Bánh mì nướng muối ớt',
+        subtitle: 'Ghi tạm • Sẽ cập nhật công thức chi tiết sau',
+        tag: 'Ăn vặt bất bại',
+        productId: 'tuong-ot-xay',
+        note: 'Bản ghi tạm — hướng dẫn quét bơ tỏi + Tương ớt xay nhà Muối lên bánh mì ép dẹt nướng giòn, rắc chà bông, hành lá và mỡ hành.',
+        ingredients: ['Tương ớt xay nhà Muối', 'Bánh mì đặc ruột, bơ lạt, chà bông, hành lá (công thức chi tiết đang bổ sung)'],
+        images: ['images/batmi-banhmi-1.jpg', 'images/batmi-banhmi-2.jpg', 'images/batmi-banhmi-3.jpg']
+      },
+      {
+        id: 'bm-thit-xien-nuong',
+        title: 'Thịt xiên nướng mềm thơm',
+        subtitle: 'Ghi tạm • Hợp chấm tương ớt xay',
+        tag: 'Món nướng',
+        productId: 'tuong-ot-xay',
+        note: 'Bản ghi tạm — công thức ướp thịt vai/ba chỉ mềm mọng nướng nồi chiên không dầu hoặc than hoa, chấm đẫm Tương ớt xay nhà Muối.',
+        ingredients: ['Tương ớt xay nhà Muối (làm nước chấm & phết cay nhẹ)', 'Thịt vai giòn, sả, hành tím, mật ong (đang hoàn thiện định lượng)'],
+        images: ['images/batmi-thitxien-1.jpg', 'images/batmi-thitxien-2.jpg', 'images/batmi-thitxien-3.jpg']
+      },
+      {
+        id: 'bm-muc-xao-cay',
+        title: 'Mực xào cay sả ớt',
+        subtitle: 'Ghi tạm • Đậm vị đưa cơm',
+        tag: 'Món xào',
+        productId: 'tuong-ot-xay',
+        note: 'Bản ghi tạm — cách xào mực lửa lớn để mực giòn không ra nước, áo đều lớp sốt Tương ớt xay nhà Muối cay tê thơm sả.',
+        ingredients: ['Tương ớt xay nhà Muối', 'Mực tươi, sả cây, hành tây, cần tỏi (sẽ thêm mẹo sơ chế sau)'],
+        images: ['images/batmi-mucxao-1.jpg', 'images/batmi-mucxao-2.jpg', 'images/batmi-mucxao-3.jpg']
+      },
+      {
+        id: 'bm-bo-xao-sa-ot',
+        title: 'Bò xào sả ớt cay nồng',
+        subtitle: 'Ghi tạm • Chuẩn vị nhâm nhi / ăn cơm',
+        tag: 'Món xào',
+        productId: 'tuong-ot-xay',
+        note: 'Bản ghi tạm — bí quyết đảo nhanh bò mềm ngọt hòa cùng sả băm vàng thơm và Tương ớt xay nhà Muối đỏ au đẹp mắt.',
+        ingredients: ['Tương ớt xay nhà Muối', 'Thịt bò bắp/thăn, sả băm, tỏi, dầu hào (cập nhật chi tiết sau)'],
+        images: ['images/batmi-boxao-1.jpg', 'images/batmi-boxao-2.jpg', 'images/batmi-boxao-3.jpg']
+      }
+    ];
+
+    /* 36 Món cơm nhà Việt Nam chuẩn định lượng gốc 1–2 người (tự động nhân ×1 / ×2 / ×2.5)
+     * Cấu trúc nguyên liệu: [tên, số_lượng_gốc, đơn_vị, có_nhân_không (true/false)]
+     */
+    const RECIPES = [
+      /* --- MÓN MẶN (14 món) --- */
+      {
+        id: 'r-thit-kho-tau', name: 'Thịt kho tàu trứng', cat: 'man', cost: 65, time: 45, kcal: 460,
+        ingredients: [['Thịt ba chỉ', 300, 'g', true], ['Trứng gà/vịt', 2, 'quả', true], ['Nước dừa tươi', 250, 'ml', true], ['Hành tím băm', 1, 'củ', false], ['Nước mắm, đường thắng màu', 1, 'vừa đủ', false]],
+        steps: ['Thái thịt miếng vuông, ướp nước mắm, tiêu, hành băm 20 phút.', 'Thắng đường lên màu cánh gián, đảo thịt cho săn.', 'Đổ nước dừa xâm xấp, kho lửa nhỏ 30 phút rồi thả trứng luộc vào kho thêm 10 phút.']
+      },
+      {
+        id: 'r-mam-tep-com', name: 'Cơm nóng mắm tép chưng thịt', cat: 'man', cost: 45, time: 10, kcal: 410, muoiId: 'mam-tep-chung-thit',
+        ingredients: [['Mắm tép chưng thịt Muối', 80, 'g', true], ['Cơm gạo dẻo nấu nóng', 2, 'bát đầy', true], ['Dưa chuột ăn kèm', 1, 'quả', true]],
+        steps: ['Làm nóng nhẹ mắm tép chưng thịt (hoặc ăn trực tiếp từ hũ).', 'Xới cơm trắng nóng ra bát, rưới đều mắm tép.', 'Ăn kèm dưa chuột hoặc rau luộc cho cân vị.']
+      },
+      {
+        id: 'r-suon-xao-chua-ngot', name: 'Sườn xào chua ngọt', cat: 'man', cost: 75, time: 35, kcal: 440,
+        ingredients: [['Sườn non', 350, 'g', true], ['Cà chua/sốt cà', 1, 'quả', true], ['Giấm gạo', 1.5, 'thìa', true], ['Đường, nước mắm', 1, 'vừa đủ', false], ['Tỏi băm', 3, 'tép', false]],
+        steps: ['Chần sườn qua nước sôi, rán sơ cho xém vàng.', 'Pha sốt chua ngọt: nước mắm + đường + giấm + chút tương cà.', 'Phi tỏi, đổ sườn và sốt vào rim lửa nhỏ đến khi sệt bóng.']
+      },
+      {
+        id: 'r-dau-sot-ca-chua', name: 'Đậu phụ sốt cà chua', cat: 'man', cost: 25, time: 18, kcal: 280,
+        ingredients: [['Đậu phụ mơ', 2, 'bìa', true], ['Cà chua chín', 2, 'quả', true], ['Hành lá, hành tím', 2, 'nhánh', true], ['Nước mắm, dầu ăn', 1, 'vừa đủ', false]],
+        steps: ['Cắt miếng đậu phụ, rán vàng đều hai mặt.', 'Xào cà chua băm nhuyễn với chút muối cho mềm ra nước.', 'Cho đậu vào om 5 phút, nêm mắm vừa ăn, rắc hành lá.']
+      },
+      {
+        id: 'r-thit-rang-chay-canh', name: 'Thịt ba chỉ rang cháy cạnh', cat: 'man', cost: 55, time: 20, kcal: 480,
+        ingredients: [['Thịt ba chỉ', 300, 'g', true], ['Hành tím', 2, 'củ', true], ['Hành lá', 2, 'nhánh', false], ['Nước mắm ngon', 1.5, 'thìa', true], ['Đường, tiêu', 1, 'chút ít', false]],
+        steps: ['Thái thịt mỏng vừa, đảo trên chảo nóng không dầu cho ra mỡ và xém cạnh.', 'Gạn bớt mỡ thừa, cho hành tím phi thơm.', 'Nêm nước mắm, chút đường và tiêu đảo đều 2 phút rồi rắc hành lá.']
+      },
+      {
+        id: 'r-ga-rang-gung', name: 'Gà rang gừng', cat: 'man', cost: 65, time: 25, kcal: 390,
+        ingredients: [['Thịt gà ta chặt miếng', 350, 'g', true], ['Gừng tươi thái sợi', 1, 'nhánh', true], ['Hành tím băm', 1, 'củ', false], ['Nước mắm, hạt nêm', 1, 'vừa đủ', false]],
+        steps: ['Ướp gà với nước mắm, chút hạt nêm và nửa số gừng sợi.', 'Xào săn gà trên lửa vừa cho ráo nước.', 'Cho phần gừng còn lại vào đảo đều đến khi gà bóng vàng thơm lừng.']
+      },
+      {
+        id: 'r-ca-kho-to', name: 'Cá basa kho tộ', cat: 'man', cost: 60, time: 30, kcal: 350,
+        ingredients: [['Cá basa cắt khúc', 300, 'g', true], ['Thịt ba chỉ (tùy chọn)', 50, 'g', true], ['Hành tím, ớt tươi', 2, 'củ/quả', false], ['Nước hàng, nước mắm, tiêu', 1, 'vừa đủ', false]],
+        steps: ['Ướp cá với nước hàng, mắm, hành băm 15 phút.', 'Xếp thịt dưới đáy nồi, đặt cá lên, thêm chút nước sôi.', 'Kho liu riu 20–25 phút tới khi nước keo lại, rắc tiêu xanh/tiêu đen.']
+      },
+      {
+        id: 'r-trung-chien-hanh', name: 'Trứng rán hành thịt băm', cat: 'man', cost: 30, time: 12, kcal: 320,
+        ingredients: [['Trứng gà', 3, 'quả', true], ['Thịt nạc băm', 60, 'g', true], ['Hành lá thái nhỏ', 2, 'nhánh', false], ['Nước mắm, tiêu', 1, 'vừa đủ', false]],
+        steps: ['Đánh đều trứng cùng thịt băm, hành lá, chút nước mắm và tiêu.', 'Đun nóng dầu ăn, đổ hỗn hợp trứng dàn mỏng đều chảo.', 'Hạ lửa nhỏ đậy vung cho thịt chín, lật mặt chiên vàng nhẹ.']
+      },
+      {
+        id: 'r-nem-tom-pho-mai-mon', name: 'Nem tôm phô mai chiên giòn', cat: 'man', cost: 110, time: 15, kcal: 420, muoiId: 'nem-tom-pho-mai',
+        ingredients: [['Nem tôm phô mai Muối', 1, 'hộp', true], ['Tương ớt xay Muối chấm kèm', 2, 'thìa', true], ['Dưa chuột/rau sống', 100, 'g', true]],
+        steps: ['Không cần rã đông lâu, xếp nem vào nồi chiên không dầu 180°C trong 12–15 phút (hoặc chiên ngập dầu lửa vừa).', 'Lật mặt giữa chừng cho vàng đều.', 'Bày đĩa cùng rau sống và tương ớt xay nhà Muối.']
+      },
+      {
+        id: 'r-cha-ram-mon', name: 'Chả ram tôm đất giòn rụm', cat: 'man', cost: 120, time: 15, kcal: 400, muoiId: 'cha-ram-tom-dat',
+        ingredients: [['Chả ram tôm đất Muối', 1, 'hộp', true], ['Rau sống cuốn kèm', 150, 'g', true], ['Tương ớt xay hoặc mắm chấm', 2, 'thìa', true]],
+        steps: ['Đun dầu nóng vừa, thả từng cuốn chả ram chiên lửa nhỏ cho vàng giòn.', 'Vớt ra giấy thấm dầu cho ráo.', 'Cuốn rau sống chấm tương ớt xay hoặc nước mắm tỏi ớt.']
+      },
+      {
+        id: 'r-bo-xao-can-toi', name: 'Bò xào cần tỏi', cat: 'man', cost: 80, time: 15, kcal: 340,
+        ingredients: [['Thịt bò thái mỏng', 200, 'g', true], ['Cần tây & tỏi tây', 150, 'g', true], ['Tỏi băm', 3, 'tép', false], ['Dầu hào, tiêu xay', 1, 'vừa đủ', false]],
+        steps: ['Ướp bò với dầu hào, chút tỏi băm và 1 thìa dầu ăn cho mềm.', 'Đảo nhanh bò trên lửa lớn tái chín rồi trút riêng.', 'Xào chín tới cần tỏi, đổ bò trở lại đảo đều 30 giây, rắc tiêu.']
+      },
+      {
+        id: 'r-tom-rim-man-ngot', name: 'Tôm rim mặn ngọt', cat: 'man', cost: 75, time: 18, kcal: 290,
+        ingredients: [['Tôm tươi', 250, 'g', true], ['Hành tím băm', 1, 'củ', false], ['Nước mắm, đường', 1.5, 'thìa', true], ['Dầu ăn, tiêu', 1, 'vừa đủ', false]],
+        steps: ['Tôm cắt râu, rửa sạch để ráo.', 'Phi thơm hành tím, cho tôm vào đảo đến khi chuyển màu đỏ hồng.', 'Nêm mắm đường rim lửa nhỏ tới khi keo bóng mặt vỏ.']
+      },
+      {
+        id: 'r-cha-la-lot', name: 'Chả lá lốt áp chảo', cat: 'man', cost: 50, time: 25, kcal: 360,
+        ingredients: [['Thịt vai xay', 250, 'g', true], ['Lá lốt tươi', 15, 'lá', true], ['Hành tím, tiêu, mắm', 1, 'vừa đủ', false]],
+        steps: ['Trộn thịt xay cùng hành băm, chút lá lốt thái chỉ, tiêu và nước mắm.', 'Cuộn gọn nhân vào mặt trong lá lốt.', 'Áp chảo lửa nhỏ cho chín đều, thơm dậy mùi.']
+      },
+      {
+        id: 'r-nem-truyen-thong-mon', name: 'Nem rán truyền thống', cat: 'man', cost: 90, time: 20, kcal: 410, muoiId: 'nem-truyen-thong',
+        ingredients: [['Nem truyền thống Muối', 1, 'hộp', true], ['Nước mắm chua ngọt', 1, 'bát nhỏ', true], ['Rau thơm, xà lách', 150, 'g', true]],
+        steps: ['Chiên sơ lửa nhỏ cho nem chín đều nhân bên trong.', 'Chiên lại lửa vừa trước khi ăn để vỏ vàng giòn lâu.', 'Dùng kèm bún rối, rau sống và nước chấm chua ngọt.']
+      },
+
+      /* --- MÓN CANH (9 món) --- */
+      {
+        id: 'r-canh-ca-chua-trung', name: 'Canh cà chua trứng', cat: 'canh', cost: 20, time: 10, kcal: 130,
+        ingredients: [['Trứng gà', 2, 'quả', true], ['Cà chua chín', 2, 'quả', true], ['Nước lọc', 500, 'ml', true], ['Hành lá, hành tím', 2, 'nhánh', true], ['Nước mắm, dầu ăn, tiêu', 1, 'vừa đủ', false]],
+        steps: ['Phi thơm hành tím, xào cà chua cắt múi cau cho mềm tạo màu đẹp.', 'Đổ nước đun sôi, nêm muối/hạt nêm vừa vị.', 'Đổ trứng đã đánh tan theo vòng tròn khuấy nhẹ thành vân mây, tắt bếp thả hành lá.']
+      },
+      {
+        id: 'r-canh-bi-do-thit', name: 'Canh bí đỏ thịt băm', cat: 'canh', cost: 30, time: 20, kcal: 165,
+        ingredients: [['Bí đỏ gọt vỏ', 300, 'g', true], ['Thịt nạc băm', 80, 'g', true], ['Nước lọc', 600, 'ml', true], ['Hành ngò, gia vị', 1, 'vừa đủ', false]],
+        steps: ['Xào thơm thịt băm với chút hành tím và nước mắm.', 'Thêm nước đun sôi, thả bí đỏ cắt miếng vào nấu mềm 12 phút.', 'Nêm lại vừa miệng, rắc hành lá/ngò gai trước khi tắt bếp.']
+      },
+      {
+        id: 'r-canh-rau-ngot-thit', name: 'Canh rau ngót thịt băm', cat: 'canh', cost: 28, time: 15, kcal: 140,
+        ingredients: [['Rau ngót tuốt lá', 200, 'g', true], ['Thịt nạc băm', 70, 'g', true], ['Nước lọc', 600, 'ml', true], ['Hành tím, gia vị', 1, 'vừa đủ', false]],
+        steps: ['Vò nhẹ lá rau ngót cho mềm và ngọt nước khi nấu.', 'Xào sơ thịt băm, thêm nước đun sôi.', 'Thả rau ngót nấu sôi lại khoảng 3–4 phút, nêm mắm vừa ăn.']
+      },
+      {
+        id: 'r-canh-cai-nau-gung', name: 'Canh cải xanh thịt băm gừng', cat: 'canh', cost: 25, time: 15, kcal: 120,
+        ingredients: [['Rau cải xanh', 250, 'g', true], ['Thịt nạc băm', 60, 'g', true], ['Gừng đập dập', 0.5, 'nhánh', false], ['Nước lọc', 600, 'ml', true]],
+        steps: ['Xào thơm thịt băm cùng gừng đập dập.', 'Đổ nước đun sôi, thả rau cải thái khúc vào nấu chín tới.', 'Nêm vừa miệng, dùng nóng rất dịu bụng ngày mát trời.']
+      },
+      {
+        id: 'r-canh-bau-nau-tom', name: 'Canh bầu nấu tôm khô / tươi', cat: 'canh', cost: 35, time: 15, kcal: 115,
+        ingredients: [['Bầu non', 300, 'g', true], ['Tôm tươi băm/khô', 80, 'g', true], ['Nước lọc', 600, 'ml', true], ['Hành lá, tiêu', 1, 'vừa đủ', false]],
+        steps: ['Xào thơm tôm với chút hành tím và nước mắm.', 'Đổ nước đun sôi, cho bầu thái sợi/miếng vừa vào nấu 4 phút.', 'Nêm vừa vị, tắt bếp rắc hành lá và chút tiêu.']
+      },
+      {
+        id: 'r-canh-chua-nga', name: 'Canh ngao nấu chua dứa', cat: 'canh', cost: 40, time: 20, kcal: 135,
+        ingredients: [['Ngao tươi', 400, 'g', true], ['Cà chua', 1.5, 'quả', true], ['Dứa chín', 0.25, 'quả', true], ['Nước lọc', 650, 'ml', true], ['Rau răm, hành lá', 1, 'ít vừa đủ', false]],
+        steps: ['Luộc ngao mở miệng, lọc nước trong và tách thịt.', 'Xào cà chua, dứa thơm rồi đổ nước ngao vào đun sôi.', 'Thả thịt ngao nấu sôi lại, nêm vừa ăn, tắt bếp thêm hành răm.']
+      },
+      {
+        id: 'r-canh-muong-luoc-sau', name: 'Nước rau muống luộc dầm sấu', cat: 'canh', cost: 15, time: 12, kcal: 40,
+        ingredients: [['Rau muống', 300, 'g', true], ['Sấu xanh', 3, 'quả', true], ['Nước lọc', 700, 'ml', true], ['Chút muối hạt', 1, 'vừa đủ', false]],
+        steps: ['Đun sôi nước với chút muối, thả rau muống và sấu vào luộc.', 'Vớt rau ra đĩa để xanh giòn.', 'Dầm sấu vào nước luộc, nêm nhạt thanh mát làm canh.']
+      },
+      {
+        id: 'r-canh-suon-bi-xanh', name: 'Canh bí xanh nấu sườn', cat: 'canh', cost: 50, time: 35, kcal: 210,
+        ingredients: [['Sườn thăn', 200, 'g', true], ['Bí xanh', 300, 'g', true], ['Nước lọc', 700, 'ml', true], ['Hành lá, hạt nêm', 1, 'vừa đủ', false]],
+        steps: ['Chần sạch sườn rồi ninh lửa nhỏ 20 phút lấy nước ngọt.', 'Thả bí xanh cắt miếng nấu thêm 7–8 phút.', 'Nêm vừa ăn và rắc hành lá.']
+      },
+      {
+        id: 'r-canh-mong-toi-muop', name: 'Canh mồng tơi mướp cua/tôm', cat: 'canh', cost: 35, time: 18, kcal: 125,
+        ingredients: [['Rau mồng tơi', 1, 'mớ nhỏ', true], ['Mướp hương', 1, 'quả', true], ['Tôm khô hoặc thịt băm', 60, 'g', true], ['Nước lọc', 600, 'ml', true]],
+        steps: ['Nấu nước dùng tôm/thịt băm thật thơm.', 'Thả mồng tơi và mướp thái vát vào nấu sôi bùng.', 'Nêm vừa miệng, tắt bếp ngay để rau giữ màu xanh.']
+      },
+
+      /* --- RAU / XÀO / ĂN KÈM (8 món) --- */
+      {
+        id: 'r-rau-muong-xao-toi', name: 'Rau muống xào tỏi', cat: 'rau', cost: 18, time: 12, kcal: 110,
+        ingredients: [['Rau muống non', 300, 'g', true], ['Tỏi đập dập', 4, 'tép', false], ['Dầu ăn, dầu hào/muối', 1, 'vừa đủ', false]],
+        steps: ['Chần sơ rau muống qua nước sôi pha muối 1 phút rồi xả nước lạnh.', 'Phi thơm nửa chỗ tỏi trên lửa lớn, đảo nhanh tay rau muống.', 'Nêm vừa vị, tắt bếp đảo nốt chỗ tỏi sống cho thơm giòn.']
+      },
+      {
+        id: 'r-su-su-xao-toi', name: 'Su su xào tỏi', cat: 'rau', cost: 20, time: 15, kcal: 95,
+        ingredients: [['Su su', 2, 'quả', true], ['Cà rốt (tạo màu)', 0.3, 'quả', true], ['Tỏi băm', 3, 'tép', false], ['Gia vị, dầu ăn', 1, 'vừa đủ', false]],
+        steps: ['Gọt su su, thái con chì mỏng.', 'Phi thơm tỏi, cho cà rốt và su su xào lửa vừa tới giòn.', 'Nêm hạt nêm/mắm vừa miệng.']
+      },
+      {
+        id: 'r-bap-cai-luoc-cham', name: 'Bắp cải luộc chấm trứng/mắm', cat: 'rau', cost: 18, time: 12, kcal: 85,
+        ingredients: [['Bắp cải trắng', 350, 'g', true], ['Gừng đập dập', 0.3, 'nhánh', false], ['Nước mắm/trứng luộc dầm', 1, 'chén chấm', false]],
+        steps: ['Luộc bắp cải trong nước sôi có chút muối và lát gừng.', 'Vớt ra để ráo nước giữ độ ngọt.', 'Chấm nước mắm trứng luộc dầm hoặc xì dầu tỏi ớt.']
+      },
+      {
+        id: 'r-dau-cove-xao-thit', name: 'Đậu cove xào thịt nạc', cat: 'rau', cost: 35, time: 18, kcal: 190,
+        ingredients: [['Đậu cove', 250, 'g', true], ['Thịt thăn thái mỏng', 100, 'g', true], ['Tỏi băm, dầu hào', 1, 'vừa đủ', false]],
+        steps: ['Chần nhẹ đậu cove cho xanh và nhanh chín.', 'Xào săn thịt trước rồi thêm đậu đảo đều 3 phút.', 'Nêm dầu hào vừa vị.']
+      },
+      {
+        id: 'r-dua-chuot-bop', name: 'Dưa chuột trộn chua ngọt', cat: 'rau', cost: 15, time: 8, kcal: 70,
+        ingredients: [['Dưa chuột', 2, 'quả', true], ['Tỏi, ớt tươi', 1, 'ít vừa đủ', false], ['Chanh/giấm, đường, muối', 1, 'vừa đủ', false]],
+        steps: ['Rửa sạch dưa chuột, bổ đôi bỏ ruột nếu thích, thái vát mỏng.', 'Trộn đều cùng muối, đường, nước cốt chanh/giấm và tỏi ớt băm.', 'Ướp mát 10 phút trước khi ăn kèm món kho/chiên.']
+      },
+      {
+        id: 'r-cai-thia-xao-nam', name: 'Cải thìa xào nấm đông cô', cat: 'rau', cost: 35, time: 15, kcal: 120,
+        ingredients: [['Cải thìa', 300, 'g', true], ['Nấm đông cô tươi', 120, 'g', true], ['Tỏi băm, dầu hào', 1, 'vừa đủ', false]],
+        steps: ['Chần sơ cải thìa giữ độ xanh.', 'Phi thơm tỏi, xào chín nấm cùng chút dầu hào.', 'Trút cải vào đảo nhanh 1 phút cho thấm sốt.']
+      },
+      {
+        id: 'r-gio-thu-dua-hanh', name: 'Giò thủ ăn kèm dưa chua', cat: 'rau', cost: 60, time: 5, kcal: 290, muoiId: 'gio-thu',
+        ingredients: [['Giò thủ Muối', 200, 'g', true], ['Dưa cải/củ kiệu muối', 100, 'g', true], ['Tương ớt xay Muối (nếu ăn cay)', 1, 'thìa', false]],
+        steps: ['Thái lát mỏng vừa ăn giò thủ giữ lạnh.', 'Bày xen cùng dưa cải chua hoặc củ kiệu giúp chống ngấy.', 'Dùng kèm cơm nóng hoặc mâm nhâm nhi cùng rượu quê.']
+      },
+      {
+        id: 'r-mang-xao-toi', name: 'Mướp đắng xào trứng', cat: 'rau', cost: 25, time: 15, kcal: 160,
+        ingredients: [['Mướp đắng', 2, 'quả', true], ['Trứng gà', 2, 'quả', true], ['Hành tím, nước mắm', 1, 'vừa đủ', false]],
+        steps: ['Bào mỏng mướp đắng, bóp nhẹ chút muối rồi xả bớt đắng.', 'Xào mướp đắng vừa chín tới với hành phi.', 'Đổ trứng đánh tan đảo đều cho tơi bám quanh lát mướp.']
+      },
+
+      /* --- BỮA SÁNG (5 món) --- */
+      {
+        id: 'r-xoi-vo-sang', name: 'Xôi vò đỗ ăn sáng', cat: 'sang', cost: 35, time: 5, kcal: 360, muoiId: 'xoi-vo-do',
+        ingredients: [['Xôi vò đỗ Muối', 250, 'g', true], ['Giò thủ hoặc ruốc', 50, 'g', true]],
+        steps: ['Hấp lại xôi 3–5 phút nếu để ngăn mát qua đêm.', 'Xới tơi ra bát, ăn kèm giò thủ cắt lát hoặc ruốc.']
+      },
+      {
+        id: 'r-banh-mi-chao', name: 'Bánh mì ốp la pate', cat: 'sang', cost: 35, time: 10, kcal: 420,
+        ingredients: [['Bánh mì', 2, 'ổ', true], ['Trứng gà', 2, 'quả', true], ['Pate gan', 60, 'g', true], ['Dưa chuột, tương ớt xay Muối', 1, 'vừa đủ', false]],
+        steps: ['Nướng giòn lại bánh mì.', 'Chiên ốp la lòng đào trên chảo nhỏ, làm nóng pate.', 'Rưới chút tương ớt xay nhà Muối ăn kèm dưa chuột.']
+      },
+      {
+        id: 'r-chao-thit-bam', name: 'Cháo thịt băm hành tía tô', cat: 'sang', cost: 28, time: 25, kcal: 280,
+        ingredients: [['Gạo tẻ (pha ít nếp)', 80, 'g', true], ['Thịt nạc băm', 80, 'g', true], ['Nước lọc', 750, 'ml', true], ['Hành lá, tía tô, tiêu', 1, 'vừa đủ', false]],
+        steps: ['Ninh nhừ gạo khoảng 20 phút lửa nhỏ.', 'Cho thịt băm đã xào thơm vào khuấy đều.', 'Nêm nước mắm, rắc tía tô hành lá nóng hổi.']
+      },
+      {
+        id: 'r-mi-trung-rau', name: 'Mì nước trứng rau cải', cat: 'sang', cost: 22, time: 8, kcal: 370,
+        ingredients: [['Mì gói', 2, 'gói', true], ['Trứng gà', 2, 'quả', true], ['Rau cải ngọt/cà chua', 100, 'g', true], ['Tương ớt xay Muối', 1, 'chút', false]],
+        steps: ['Xào sơ cà chua lấy màu đẹp, đổ nước đun sôi.', 'Thả trứng chần, rau cải rồi cho mì nấu vừa chín tới.', 'Thêm chút tương ớt xay nhà Muối nếu thích cay ấm.']
+      },
+      {
+        id: 'r-com-rang-dua-bo', name: 'Cơm rang trứng hành đơn giản', cat: 'sang', cost: 25, time: 12, kcal: 390,
+        ingredients: [['Cơm nguội tơi', 2, 'bát', true], ['Trứng gà', 2, 'quả', true], ['Hành lá, tỏi băm', 2, 'nhánh', false], ['Xì dầu / nước mắm', 1, 'vừa đủ', false]],
+        steps: ['Trộn cơm nguội với 1 lòng đỏ trứng cho hạt vàng tơi.', 'Phi thơm tỏi, đảo cơm lửa vừa tới khi săn hạt.', 'Thêm trứng còn lại, nêm gia vị và rắc hành lá.']
+      }
+    ];
+
+    /* 6 Mẹo vặt bếp & nhà cửa */
+    const TIPS = [
+      { id: 't1', tag: 'Thơm nhà tự nhiên', title: 'Túi thơm vỏ cam & lá nếp', body: 'Xếp vỏ cam tươi và lá nếp cắt khúc lên khay, sấy lò/nồi chiên không dầu ở 160°C trong 15 phút để khô ráo dậy mùi thơm dịu, bỏ túi vải đặt góc nhà hoặc ô tô.' },
+      { id: 't2', tag: 'Bảo quản đồ chín', title: 'Giữ mắm tép chưng thịt thơm lâu', body: 'Luôn dùng thìa sạch và khô ráo mỗi lần lấy mắm tép, đậy kín nắp cất ngăn mát ngay sau bữa ăn để giữ vị 2–3 tuần không bị chua.' },
+      { id: 't3', tag: 'Đồ đông lạnh', title: 'Chiên nem đông lạnh giòn không bung', body: 'Không nên rã đông mềm nhũn trước khi chiên. Xếp nem vào chảo dầu ấm vừa (hoặc nồi chiên 180°C) giúp vỏ ráo dầu và giòn đều từ ngoài vào trong.' },
+      { id: 't4', tag: 'Đồ uống thủ công', title: 'Bảo quản rượu ngâm êm hậu', body: 'Rượu mơ, táo mèo hay nếp cái hoa vàng nên đựng chai thủy tinh/chum sành đậy kín, đặt nơi thoáng mát tránh nắng chiếu trực tiếp để giữ màu và hương.' },
+      { id: 't5', tag: 'Sơ chế rau củ', title: 'Mẹo luộc rau xanh mướt', body: 'Chờ nước sôi bùng hẳn, thêm chút muối hạt rồi mới thả rau và mở vung khi luộc. Vớt ra dàn đều đĩa giúp rau không bị hấp hơi xỉn màu.' },
+      { id: 't6', tag: 'Khử mùi bếp', title: 'Làm sạch mùi hành tỏi trên tay & thớt', body: 'Xoa nhẹ lát chanh tươi hoặc bã cà phê ẩm rồi rửa lại bằng nước sạch — mùi tanh cá hay hăng tỏi dịu đi rõ rệt.' }
+    ];
+
+    /* ===== STATE ===== */
+    const state = {
+      quoteIdx: 0,
+      preorderIdx: 0,
+      shopCat: 'ruou', // Rượu mở mặc định đầu tiên
+      modalProdIdx: 0,
+      modalProdImages: [],
+      modalBatmiImages: [],
+      modalBatmiIdx: 0,
+      guideTab: 'recipes',
+      guideCat: 'all',
+      guidePortion: 0,
+      guideCost: 250,
+      guideTime: 90,
+      randomCombo: [],
+      recipeModalId: null,
+      recipeModalPortion: 0,
+      menuPortion: 0,
+      menuBudget: 400,
+      menuTime: 60,
+      cart: [],
+      weeklyMenu: []
+    };
+
+    const CAT_LABELS = {
+      all: 'Tất cả',
+      man: 'Món mặn',
+      canh: 'Món canh',
+      rau: 'Rau / Xào',
+      sang: 'Bữa sáng',
+      muoi: 'Món nhà Muối'
+    };
+
+    const DAY_NAMES = ['Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7', 'Chủ nhật'];
+
+    /* ===== HELPERS ===== */
+    function formatVND(num) {
+      return Math.round(num).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.') + 'đ';
+    }
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, function(s) {
+        return ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[s];
+      });
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(function() { el.classList.remove('show'); }, 2200);
+    }
+
+    function loadStorage(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function saveStorage(key, val) {
+      try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+    }
+
+    function getProductById(id) {
+      return PRODUCTS.find(function(p) { return p.id === id; });
+    }
+
+    function getRecipeById(id) {
+      return RECIPES.find(function(r) { return r.id === id; });
+    }
+
+    function formatScaledQty(val) {
+      const rounded = Math.round(val * 10) / 10;
+      return Number.isInteger(rounded) ? String(rounded) : rounded.toFixed(1).replace('.', ',');
+    }
+
+    function getScaledRecipe(r, portionIdx) {
+      const p = PORTION_SCALES[portionIdx] || PORTION_SCALES[0];
+      return {
+        costVnd: Math.round(r.cost * p.mult) * 1000,
+        costK: Math.round(r.cost * p.mult),
+        time: r.time + (r.time <= 10 ? Math.min(3, p.timeAdd) : p.timeAdd),
+        kcal: r.kcal,
+        label: p.label,
+        mult: p.mult,
+        ingredients: r.ingredients.map(function(ing) {
+          const name = ing[0], qty = ing[1], unit = ing[2], scalable = ing[3];
+          if (!scalable) return name + ' (' + (qty === 1 && unit.length > 3 ? unit : formatScaledQty(qty) + ' ' + unit) + ')';
+          return name + ': ' + formatScaledQty(qty * p.mult) + ' ' + unit;
+        })
+      };
+    }
+
+    function renderMediaBox(src, title, tag, badgesHtml) {
+      const safeSrc = escapeHtml(src || '');
+      const safeTitle = escapeHtml(title || 'Muối');
+      const safeTag = escapeHtml(tag || 'TIỆM MUỐI');
+      return (
+        '<div class="media-1x1">' +
+          '<div class="media-fallback">' +
+            '<div class="media-fallback-tag">' + safeTag + '</div>' +
+            '<div class="media-fallback-title">' + safeTitle + '</div>' +
+            '<div class="media-fallback-sub">Ảnh 1:1</div>' +
+          '</div>' +
+          (safeSrc ? '<img src="' + safeSrc + '" alt="' + safeTitle + '" loading="lazy" onerror="this.style.display=\'none\'" />' : '') +
+          (badgesHtml ? '<div class="media-corner-badges">' + badgesHtml + '</div>' : '') +
+        '</div>'
+      );
+    }
+
+    /* ===== NAVIGATION ===== */
+    window.switchPage = function(pageId) {
+      ['shop', 'guide', 'menu'].forEach(function(id) {
+        const sec = document.getElementById('page-' + id);
+        if (sec) sec.classList.toggle('active', id === pageId);
+      });
+      document.querySelectorAll('.nav-tab').forEach(function(btn) {
+        btn.classList.toggle('active', btn.getAttribute('data-page') === pageId);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (pageId === 'guide') window.renderGuide();
+      if (pageId === 'menu') window.renderWeeklyMenu();
+    };
+
+    window.scrollRow = function(rowId, delta) {
+      const row = document.getElementById(rowId);
+      if (row) row.scrollBy({ left: delta, behavior: 'smooth' });
+    };
+
+    /* ===== MODALS ===== */
+    window.openModal = function(id) {
+      const m = document.getElementById(id);
+      if (m) m.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    };
+
+    window.closeModal = function(id) {
+      const m = document.getElementById(id);
+      if (m) m.classList.remove('open');
+      const anyOpen = document.querySelector('.modal-backdrop.open');
+      if (!anyOpen) document.body.style.overflow = '';
+    };
+
+    window.backdropClose = function(e, id) {
+      if (e.target && e.target.id === id) window.closeModal(id);
+    };
+
+    /* ===== PAGE 1: QUOTES ===== */
+    function renderQuote() {
+      const el = document.getElementById('quote-text');
+      if (el) el.textContent = QUOTES[state.quoteIdx % QUOTES.length];
+    }
+
+    window.nextQuote = function() {
+      state.quoteIdx = (state.quoteIdx + 1) % QUOTES.length;
+      saveStorage(STORAGE_KEYS.quoteIdx, state.quoteIdx);
+      renderQuote();
+    };
+
+    /* ===== PAGE 1: BESTSELLERS ===== */
+    function renderBestsellers() {
+      const box = document.getElementById('bestseller-row');
+      if (!box) return;
+      box.innerHTML = BESTSELLER_IDS.map(function(id) {
+        const p = getProductById(id);
+        if (!p) return '';
+        const badges = (p.is18 ? '<span class="badge badge-18">18+</span>' : '<span class="badge badge-hot">Bán chạy</span>');
+        return (
+          '<article class="prod-card-sm">' +
+            '<div style="cursor:pointer;" onclick="window.openProductModal(\'' + p.id + '\')">' +
+              renderMediaBox(p.images[0], p.name, p.is18 ? '18+' : 'BÁN CHẠY', badges) +
+              '<div class="prod-name">' + escapeHtml(p.name) + '</div>' +
+              '<div class="prod-unit">' + escapeHtml(p.unit) + '</div>' +
+            '</div>' +
+            '<div class="prod-footer">' +
+              '<span class="prod-price">' + formatVND(p.price) + '</span>' +
+              '<button class="btn-add-mini" onclick="window.addToCart(\'' + p.id + '\')" aria-label="Thêm ' + escapeHtml(p.name) + '">+</button>' +
+            '</div>' +
+          '</article>'
+        );
+      }).join('');
+    }
+
+    /* ===== PAGE 1: PRE-ORDER 3-CARD FANNED POLAROID CAROUSEL ===== */
+    function getFanPosClass(idx, activeIdx, total) {
+      let diff = (idx - activeIdx + total) % total;
+      if (diff === 0) return 'pos-center';
+      if (diff === 1) return 'pos-right';
+      if (diff === total - 1) return 'pos-left';
+      return diff <= total / 2 ? 'pos-hidden-right' : 'pos-hidden-left';
+    }
+
+    function renderPreorderFan() {
+      const stage = document.getElementById('preorder-fan-stage');
+      const dots = document.getElementById('preorder-dots');
+      const counter = document.getElementById('preorder-counter');
+      if (!stage) return;
+
+      const total = PREORDER_ITEMS.length;
+      stage.innerHTML = PREORDER_ITEMS.map(function(item, i) {
+        const cls = getFanPosClass(i, state.preorderIdx, total);
+        return (
+          '<article class="polaroid-card ' + cls + '" onclick="window.onPolaroidClick(' + i + ')">' +
+            renderMediaBox(item.images[0], item.name, 'PRE-ORDER', '') +
+            '<p class="polaroid-desc">' + escapeHtml(item.short) + '</p>' +
+            '<div class="polaroid-prices">' +
+              '<span>500g: ' + formatVND(item.price500) + '</span>' +
+              '<span>1kg: ' + formatVND(item.price1000) + '</span>' +
+            '</div>' +
+            '<div class="polaroid-btns" onclick="event.stopPropagation()">' +
+              '<button class="btn-secondary" style="padding:7px 8px; font-size:12px;" onclick="window.addPreorderToCart(\'' + item.id + '\', \'500g\')">+ 500g</button>' +
+              '<button class="btn-primary" style="padding:7px 8px; font-size:12px;" onclick="window.addPreorderToCart(\'' + item.id + '\', \'1kg\')">+ 1kg</button>' +
+            '</div>' +
+          '</article>'
+        );
+      }).join('');
+
+      if (dots) {
+        dots.innerHTML = PREORDER_ITEMS.map(function(_, i) {
+          return '<button class="dot ' + (i === state.preorderIdx ? 'active' : '') + '" onclick="window.setPreorderIdx(' + i + ')" aria-label="Xem món ' + (i + 1) + '"></button>';
+        }).join('');
+      }
+      if (counter) counter.textContent = (state.preorderIdx + 1) + ' / ' + total;
+    }
+
+    window.movePreorder = function(delta) {
+      const total = PREORDER_ITEMS.length;
+      state.preorderIdx = (state.preorderIdx + delta + total) % total;
+      renderPreorderFan();
+    };
+
+    window.setPreorderIdx = function(i) {
+      state.preorderIdx = i;
+      renderPreorderFan();
+    };
+
+    window.onPolaroidClick = function(idx) {
+      if (idx === state.preorderIdx) {
+        window.openPreorderModal(PREORDER_ITEMS[idx].id);
+      } else {
+        state.preorderIdx = idx;
+        renderPreorderFan();
+      }
+    };
+
+    /* ===== PAGE 1: CATEGORY TABS & GRID ===== */
+    function renderShopCatalog() {
+      const tabsEl = document.getElementById('shop-cat-tabs');
+      const noticeEl = document.getElementById('alcohol-notice-slot');
+      const gridEl = document.getElementById('shop-product-grid');
+      if (!tabsEl || !gridEl) return;
+
+      tabsEl.innerHTML = SHOP_CATEGORIES.map(function(c) {
+        return '<button class="cat-pill ' + (c.id === state.shopCat ? 'active' : '') + '" onclick="window.setShopCat(\'' + c.id + '\')">' + escapeHtml(c.label) + '</button>';
+      }).join('');
+
+      if (noticeEl) {
+        noticeEl.innerHTML = state.shopCat === 'ruou'
+          ? '<div class="alcohol-note"><strong>Lưu ý 18+:</strong> Các dòng rượu ngâm thủ công tại Muối chỉ dành cho khách từ 18 tuổi trở lên. Thưởng thức có trách nhiệm và không lái xe sau khi uống.</div>'
+          : '';
+      }
+
+      const items = PRODUCTS.filter(function(p) { return p.cat === state.shopCat; });
+      gridEl.innerHTML = items.map(function(p) {
+        const badge = p.is18 ? '<span class="badge badge-18">18+</span>' : (p.bestseller ? '<span class="badge badge-hot">Bán chạy</span>' : '');
+        return (
+          '<article class="prod-card">' +
+            '<div style="cursor:pointer;" onclick="window.openProductModal(\'' + p.id + '\')">' +
+              renderMediaBox(p.images[0], p.name, p.is18 ? '18+' : 'TIỆM MUỐI', badge) +
+              '<div class="prod-name">' + escapeHtml(p.name) + '</div>' +
+              '<div class="prod-unit">' + escapeHtml(p.unit) + '</div>' +
+              '<div class="prod-short">' + escapeHtml(p.short) + '</div>' +
+            '</div>' +
+            '<div class="prod-footer">' +
+              '<span class="prod-price">' + formatVND(p.price) + '</span>' +
+              '<button class="btn-add-mini" onclick="window.addToCart(\'' + p.id + '\')" aria-label="Thêm ' + escapeHtml(p.name) + '">+</button>' +
+            '</div>' +
+          '</article>'
+        );
+      }).join('');
+    }
+
+    window.setShopCat = function(catId) {
+      state.shopCat = catId;
+      renderShopCatalog();
+    };
+
+    /* ===== PRODUCT / PRE-ORDER MODAL (1 LARGE 1:1 IMAGE + SWIPE/ARROWS) ===== */
+    function buildProductModalHTML(item, isPreorder) {
+      const imgs = item.images || [];
+      state.modalProdImages = imgs;
+      state.modalProdIdx = 0;
+
+      let variantsHtml = '';
+      let defaultPrice = isPreorder ? item.price500 : item.price;
+      let defaultUnit = isPreorder ? '500g' : item.unit;
+
+      if (isPreorder) {
+        variantsHtml =
+          '<div class="variant-row" id="modal-variant-row">' +
+            '<button class="variant-chip active" data-label="500g" data-price="' + item.price500 + '" onclick="window.selectModalVariant(this)">500g • ' + formatVND(item.price500) + '</button>' +
+            '<button class="variant-chip" data-label="1kg" data-price="' + item.price1000 + '" onclick="window.selectModalVariant(this)">1kg • ' + formatVND(item.price1000) + '</button>' +
+          '</div>';
+      } else if (item.variants && item.variants.length > 1) {
+        variantsHtml =
+          '<div class="variant-row" id="modal-variant-row">' +
+          item.variants.map(function(v, i) {
+            return '<button class="variant-chip ' + (i === 0 ? 'active' : '') + '" data-label="' + escapeHtml(v.label) + '" data-price="' + v.price + '" onclick="window.selectModalVariant(this)">' + escapeHtml(v.label) + ' • ' + formatVND(v.price) + '</button>';
+          }).join('') +
+          '</div>';
+      }
+
+      const eye = isPreorder ? 'PRE-ORDER • THỨ 4 CHỐT / THỨ 6 TRẢ' : (item.is18 ? '18+ • ĐẶC SẢN THỦ CÔNG' : (item.bestseller ? 'BÁN CHẠY' : 'TIỆM MUỐI'));
+
+      return (
+        '<div style="font-size:10.5px; font-weight:700; letter-spacing:0.12em; color:var(--terracotta); margin-bottom:4px;">' + eye + '</div>' +
+        '<h3 class="section-title" style="font-size:28px;">' + escapeHtml(item.name) + '</h3>' +
+        '<div class="gallery-stage" id="modal-prod-swipe">' +
+          '<div id="modal-prod-img-slot"></div>' +
+          (imgs.length > 1 ? '<button class="gallery-nav prev" onclick="window.stepProdImage(-1)" aria-label="Ảnh trước">‹</button>' : '') +
+          (imgs.length > 1 ? '<button class="gallery-nav next" onclick="window.stepProdImage(1)" aria-label="Ảnh tiếp">›</button>' : '') +
+          '<span class="gallery-counter" id="modal-prod-counter">1 / ' + imgs.length + '</span>' +
+        '</div>' +
+        (imgs.length > 1 ? '<div class="dots" style="justify-content:center; margin-bottom:10px;" id="modal-prod-dots"></div>' : '') +
+        variantsHtml +
+        '<div style="display:flex; justify-content:space-between; align-items:center; padding:8px 0 10px; border-bottom:1px solid var(--border); margin-bottom:10px;">' +
+          '<strong id="modal-prod-price" style="font-size:20px; color:var(--terracotta);">' + formatVND(defaultPrice) + '</strong>' +
+          '<span id="modal-prod-unit" style="font-size:12.5px; color:var(--ink-soft);">' + escapeHtml(defaultUnit) + '</span>' +
+        '</div>' +
+        '<div style="font-size:13px; color:var(--ink-soft); display:grid; gap:7px; margin-bottom:14px;">' +
+          '<div><strong style="color:var(--ink);">Mô tả:</strong> ' + escapeHtml(item.desc || item.short) + '</div>' +
+          '<div><strong style="color:var(--ink);">Cách thưởng thức:</strong> ' + escapeHtml(item.enjoy) + '</div>' +
+          '<div><strong style="color:var(--ink);">Bảo quản:</strong> ' + escapeHtml(item.storage) + '</div>' +
+          (item.is18 ? '<div style="color:var(--terracotta); font-size:12px;"><strong>Lưu ý:</strong> Sản phẩm dành cho người từ 18 tuổi trở lên.</div>' : '') +
+        '</div>' +
+        '<button class="btn-primary" style="width:100%; padding:13px; font-size:14px;" id="modal-prod-add-btn" onclick="window.addSelectedModalProduct(\'' + item.id + '\', ' + (isPreorder ? 'true' : 'false') + ')">Thêm vào giỏ hàng</button>'
+      );
+    }
+
+    function updateModalProdImage(title) {
+      const slot = document.getElementById('modal-prod-img-slot');
+      const counter = document.getElementById('modal-prod-counter');
+      const dots = document.getElementById('modal-prod-dots');
+      const imgs = state.modalProdImages;
+      if (!slot || !imgs.length) return;
+      const idx = state.modalProdIdx;
+      slot.innerHTML = renderMediaBox(imgs[idx], title, 'ẢNH ' + (idx + 1) + ' / ' + imgs.length, '');
+      if (counter) counter.textContent = (idx + 1) + ' / ' + imgs.length;
+      if (dots) {
+        dots.innerHTML = imgs.map(function(_, i) {
+          return '<button class="dot ' + (i === idx ? 'active' : '') + '" onclick="window.setProdImage(' + i + ')" aria-label="Ảnh ' + (i + 1) + '"></button>';
+        }).join('');
+      }
+    }
+
+    window.stepProdImage = function(delta) {
+      const len = state.modalProdImages.length;
+      if (!len) return;
+      state.modalProdIdx = (state.modalProdIdx + delta + len) % len;
+      updateModalProdImage(window._activeModalProdTitle || 'Tiệm Muối');
+    };
+
+    window.setProdImage = function(idx) {
+      state.modalProdIdx = idx;
+      updateModalProdImage(window._activeModalProdTitle || 'Tiệm Muối');
+    };
+
+    window.selectModalVariant = function(btn) {
+      const row = document.getElementById('modal-variant-row');
+      if (row) row.querySelectorAll('.variant-chip').forEach(function(c) { c.classList.remove('active'); });
+      btn.classList.add('active');
+      const priceEl = document.getElementById('modal-prod-price');
+      const unitEl = document.getElementById('modal-prod-unit');
+      if (priceEl) priceEl.textContent = formatVND(Number(btn.getAttribute('data-price')));
+      if (unitEl) unitEl.textContent = btn.getAttribute('data-label');
+    };
+
+    window.openProductModal = function(id) {
+      const item = getProductById(id);
+      if (!item) return;
+      window._activeModalProdTitle = item.name;
+      document.getElementById('modal-product-body').innerHTML = buildProductModalHTML(item, false);
+      updateModalProdImage(item.name);
+      attachSwipe('modal-prod-swipe', function() { window.stepProdImage(1); }, function() { window.stepProdImage(-1); });
+      window.openModal('modal-product');
+    };
+
+    window.openPreorderModal = function(id) {
+      const item = PREORDER_ITEMS.find(function(x) { return x.id === id; });
+      if (!item) return;
+      window._activeModalProdTitle = item.name;
+      document.getElementById('modal-product-body').innerHTML = buildProductModalHTML(item, true);
+      updateModalProdImage(item.name);
+      attachSwipe('modal-prod-swipe', function() { window.stepProdImage(1); }, function() { window.stepProdImage(-1); });
+      window.openModal('modal-product');
+    };
+
+    window.addSelectedModalProduct = function(id, isPreorder) {
+      const activeChip = document.querySelector('#modal-variant-row .variant-chip.active');
+      if (isPreorder) {
+        const size = activeChip ? activeChip.getAttribute('data-label') : '500g';
+        window.addPreorderToCart(id, size);
+      } else {
+        const p = getProductById(id);
+        if (!p) return;
+        const label = activeChip ? activeChip.getAttribute('data-label') : p.unit;
+        const price = activeChip ? Number(activeChip.getAttribute('data-price')) : p.price;
+        addRawCartItem(p.id + '|' + label, p.name + (label !== p.unit || (p.variants && p.variants.length > 1) ? ' (' + label + ')' : ''), price);
+      }
+    };
+
+    /* ===== CART ===== */
+    function addRawCartItem(key, name, price) {
+      const existing = state.cart.find(function(c) { return c.key === key; });
+      if (existing) existing.qty += 1;
+      else state.cart.push({ key: key, name: name, price: price, qty: 1 });
+      saveStorage(STORAGE_KEYS.cart, state.cart);
+      updateCartBadge();
+      showToast('Đã thêm "' + name + '" vào giỏ');
+    }
+
+    window.addToCart = function(productId) {
+      const p = getProductById(productId);
+      if (!p) return;
+      addRawCartItem(p.id + '|' + p.unit, p.name + ' (' + p.unit + ')', p.price);
+    };
+
+    window.addPreorderToCart = function(poId, size) {
+      const item = PREORDER_ITEMS.find(function(x) { return x.id === poId; });
+      if (!item) return;
+      const price = size === '1kg' ? item.price1000 : item.price500;
+      addRawCartItem(item.id + '|' + size, item.name + ' — ' + size + ' (Pre-order)', price);
+    };
+
+    function updateCartBadge() {
+      const totalQty = state.cart.reduce(function(sum, c) { return sum + c.qty; }, 0);
+      const badge = document.getElementById('header-cart-count');
+      if (badge) badge.textContent = String(totalQty);
+    }
+
+    window.openCartModal = function() {
+      renderCart();
+      window.openModal('modal-cart');
+    };
+
+    function renderCart() {
+      const slot = document.getElementById('cart-items-slot');
+      const totalEl = document.getElementById('cart-total-text');
+      if (!slot) return;
+      if (!state.cart.length) {
+        slot.innerHTML = '<div style="text-align:center; padding:22px 10px; color:var(--ink-muted); font-size:13px;">Giỏ hàng đang trống. Chạm dấu “+” ở các món để thêm nhé.</div>';
+        if (totalEl) totalEl.textContent = '0đ';
+        return;
+      }
+      let total = 0;
+      slot.innerHTML = state.cart.map(function(c, i) {
+        total += c.price * c.qty;
+        return (
+          '<div class="cart-item">' +
+            '<div style="min-width:0; flex:1;">' +
+              '<div style="font-weight:700; font-size:13.5px;">' + escapeHtml(c.name) + '</div>' +
+              '<div style="font-size:12px; color:var(--terracotta);">' + formatVND(c.price) + '</div>' +
+            '</div>' +
+            '<div class="qty-control">' +
+              '<button class="qty-btn" onclick="window.changeCartQty(' + i + ', -1)">−</button>' +
+              '<span style="min-width:20px; text-align:center; font-weight:700;">' + c.qty + '</span>' +
+              '<button class="qty-btn" onclick="window.changeCartQty(' + i + ', 1)">+</button>' +
+            '</div>' +
+          '</div>'
+        );
+      }).join('');
+      if (totalEl) totalEl.textContent = formatVND(total);
+    }
+
+    window.changeCartQty = function(idx, delta) {
+      if (!state.cart[idx]) return;
+      state.cart[idx].qty += delta;
+      if (state.cart[idx].qty <= 0) state.cart.splice(idx, 1);
+      saveStorage(STORAGE_KEYS.cart, state.cart);
+      updateCartBadge();
+      renderCart();
+    };
+
+    window.clearCart = function() {
+      state.cart = [];
+      saveStorage(STORAGE_KEYS.cart, state.cart);
+      updateCartBadge();
+      renderCart();
+      showToast('Đã xoá giỏ hàng');
+    };
+
+    window.copyOrderMessage = function() {
+      if (!state.cart.length) {
+        showToast('Giỏ hàng chưa có món nào');
+        return;
+      }
+      const note = (document.getElementById('cart-note').value || '').trim();
+      let total = 0;
+      const lines = ['Chào Tiệm Muối, mình muốn đặt các món sau:'];
+      state.cart.forEach(function(c, i) {
+        const sub = c.price * c.qty;
+        total += sub;
+        lines.push((i + 1) + '. ' + c.name + ' x' + c.qty + ' = ' + formatVND(sub));
+      });
+      lines.push('Tạm tính (chưa gồm ship): ' + formatVND(total));
+      if (note) lines.push('Ghi chú: ' + note);
+      const text = lines.join('\n');
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function() {
+          showToast('Đã copy đơn hàng! Dán gửi Zalo nhé');
+        }).catch(function() { fallbackCopy(text); });
+      } else {
+        fallbackCopy(text);
+      }
+    };
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('Đã copy đơn hàng!'); }
+      catch (e) { showToast('Không thể copy tự động, bạn thử lại nhé'); }
+      document.body.removeChild(ta);
+    }
+
+    window.openBotModal = function() { window.openModal('modal-bot'); };
+
+    /* ===== PAGE 2: MUỐI BẬT MÍ ===== */
+    function renderBatmiRow() {
+      const row = document.getElementById('batmi-row');
+      if (!row) return;
+      row.innerHTML = BATMI_POSTS.map(function(post) {
+        return (
+          '<article class="batmi-card" onclick="window.openBatmiModal(\'' + post.id + '\')">' +
+            renderMediaBox(post.images[0], post.title, post.tag, '<span class="badge badge-hot">' + escapeHtml(post.tag) + '</span>') +
+            '<div class="batmi-title">' + escapeHtml(post.title) + '</div>' +
+            '<div class="batmi-sub">' + escapeHtml(post.subtitle) + '</div>' +
+            '<div style="margin-top:auto; font-size:11.5px; font-weight:700; color:var(--terracotta);">Xem bài &amp; 2 ảnh phụ ›</div>' +
+          '</article>'
+        );
+      }).join('');
+    }
+
+    window.openBatmiModal = function(postId) {
+      const post = BATMI_POSTS.find(function(b) { return b.id === postId; });
+      if (!post) return;
+      const prod = getProductById(post.productId);
+      state.modalBatmiImages = post.images;
+      state.modalBatmiIdx = 0;
+      window._activeBatmiTitle = post.title;
+
+      const body = document.getElementById('modal-batmi-body');
+      body.innerHTML =
+        '<div style="font-size:10.5px; font-weight:700; letter-spacing:0.12em; color:var(--terracotta); margin-bottom:4px;">MUỐI BẬT MÍ • ' + escapeHtml(post.tag.toUpperCase()) + '</div>' +
+        '<h3 class="section-title" style="font-size:26px; margin-bottom:8px;">' + escapeHtml(post.title) + '</h3>' +
+        '<div id="batmi-main-img"></div>' +
+        '<div style="font-size:11.5px; color:var(--ink-muted); margin-top:8px;">2 ảnh phụ khổ 1:1 (chạm để phóng lớn):</div>' +
+        '<div class="batmi-sub-grid" id="batmi-sub-imgs"></div>' +
+        '<div class="info-note" style="margin-bottom:10px;">' + escapeHtml(post.note) + '</div>' +
+        '<div style="font-size:13px; margin-bottom:12px;">' +
+          '<strong style="display:block; margin-bottom:4px;">Nguyên liệu chính:</strong>' +
+          '<ul style="margin:0; padding-left:18px; color:var(--ink-soft);">' +
+          post.ingredients.map(function(i) { return '<li>' + escapeHtml(i) + '</li>'; }).join('') +
+          '</ul>' +
+        '</div>' +
+        (prod ? (
+          '<button class="btn-primary" style="width:100%; padding:12px;" onclick="window.addToCart(\'' + prod.id + '\')">' +
+            '+ Mua ' + escapeHtml(prod.name) + ' (' + formatVND(prod.price) + ')' +
+          '</button>'
+        ) : '');
+
+      renderBatmiGallery();
+      window.openModal('modal-batmi');
+    };
+
+    function renderBatmiGallery() {
+      const main = document.getElementById('batmi-main-img');
+      const subs = document.getElementById('batmi-sub-imgs');
+      const imgs = state.modalBatmiImages;
+      const title = window._activeBatmiTitle || 'Muối bật mí';
+      if (main) {
+        main.innerHTML = renderMediaBox(imgs[state.modalBatmiIdx], title, 'ẢNH ' + (state.modalBatmiIdx + 1) + ' / ' + imgs.length, '');
+      }
+      if (subs) {
+        // Luôn hiện 2 ảnh còn lại khổ 1:1 để bấm đổi sang ảnh lớn
+        const others = [0, 1, 2].filter(function(i) { return i !== state.modalBatmiIdx; }).slice(0, 2);
+        subs.innerHTML = others.map(function(i) {
+          return '<div class="batmi-thumb" onclick="window.setBatmiIdx(' + i + ')">' + renderMediaBox(imgs[i], title, 'ẢNH PHỤ ' + (i + 1), '') + '</div>';
+        }).join('');
+      }
+    }
+
+    window.setBatmiIdx = function(i) {
+      state.modalBatmiIdx = i;
+      renderBatmiGallery();
+    };
+
+    /* ===== PAGE 2: GUIDE (RECIPES & TIPS) ===== */
+    window.setGuideTab = function(tab) {
+      state.guideTab = tab;
+      document.getElementById('seg-recipes').classList.toggle('active', tab === 'recipes');
+      document.getElementById('seg-tips').classList.toggle('active', tab === 'tips');
+      document.getElementById('guide-recipes-wrap').style.display = tab === 'recipes' ? 'block' : 'none';
+      document.getElementById('guide-tips-wrap').style.display = tab === 'tips' ? 'block' : 'none';
+      window.renderGuide();
+    };
+
+    window.onGuideFilterChange = function() {
+      state.guidePortion = Number(document.getElementById('g-portion').value);
+      state.guideCost = Number(document.getElementById('g-cost').value);
+      state.guideTime = Number(document.getElementById('g-time').value);
+      updateGuideSliderLabels();
+      window.renderGuide();
+    };
+
+    function updateGuideSliderLabels() {
+      const p = PORTION_SCALES[state.guidePortion];
+      document.getElementById('g-portion-val').textContent = p.label + ' (×' + p.mult + ')';
+      document.getElementById('g-cost-val').textContent = formatVND(state.guideCost * 1000);
+      document.getElementById('g-time-val').textContent = state.guideTime + ' phút';
+    }
+
+    window.resetGuideFilters = function() {
+      state.guidePortion = 0;
+      state.guideCost = 250;
+      state.guideTime = 90;
+      state.guideCat = 'all';
+      document.getElementById('g-portion').value = 0;
+      document.getElementById('g-cost').value = 250;
+      document.getElementById('g-time').value = 90;
+      document.getElementById('guide-search').value = '';
+      updateGuideSliderLabels();
+      window.renderGuide();
+    };
+
+    window.setGuideCat = function(cat) {
+      state.guideCat = cat;
+      window.renderGuide();
+    };
+
+    function getFilteredRecipes() {
+      const q = (document.getElementById('guide-search').value || '').trim().toLowerCase();
+      return RECIPES.filter(function(r) {
+        const s = getScaledRecipe(r, state.guidePortion);
+        if (state.guideCat === 'muoi' && !r.muoiId) return false;
+        if (state.guideCat !== 'all' && state.guideCat !== 'muoi' && r.cat !== state.guideCat) return false;
+        if (s.costK > state.guideCost) return false;
+        if (s.time > state.guideTime) return false;
+        if (q) {
+          const hay = (r.name + ' ' + r.ingredients.map(function(i) { return i[0]; }).join(' ')).toLowerCase();
+          if (hay.indexOf(q) === -1) return false;
+        }
+        return true;
+      });
+    }
+
+    window.generateRandomCombo = function() {
+      const filtered = getFilteredRecipes();
+      const pick = function(cat) {
+        let pool = filtered.filter(function(r) { return r.cat === cat; });
+        if (!pool.length) pool = RECIPES.filter(function(r) { return r.cat === cat; });
+        return pool[Math.floor(Math.random() * pool.length)];
+      };
+      state.randomCombo = [pick('man'), pick('canh'), pick('rau')].filter(Boolean);
+      renderRandomCombo();
+    };
+
+    function renderRandomCombo() {
+      const box = document.getElementById('random-combo-list');
+      if (!box) return;
+      if (!state.randomCombo.length) {
+        box.innerHTML = '';
+        return;
+      }
+      box.innerHTML = state.randomCombo.map(function(r) {
+        const s = getScaledRecipe(r, state.guidePortion);
+        const catTag = CAT_LABELS[r.cat] || '';
+        return (
+          '<div class="random-item" onclick="window.openRecipeModal(\'' + r.id + '\', ' + state.guidePortion + ')">' +
+            '<div style="font-size:10.5px; font-weight:700; color:var(--terracotta); text-transform:uppercase;">' + escapeHtml(catTag) + '</div>' +
+            '<div style="font-weight:700; font-size:13.5px; margin:2px 0;">' + escapeHtml(r.name) + '</div>' +
+            '<div style="font-size:11.5px; color:var(--ink-soft);">~' + formatVND(s.costVnd) + ' • ' + s.time + ' phút</div>' +
+          '</div>'
+        );
+      }).join('');
+    }
+
+    window.renderGuide = function() {
+      const pills = document.getElementById('guide-cat-pills');
+      if (pills) {
+        pills.innerHTML = Object.keys(CAT_LABELS).map(function(k) {
+          return '<button class="cat-pill ' + (k === state.guideCat ? 'active' : '') + '" style="padding:6px 12px; font-size:12px;" onclick="window.setGuideCat(\'' + k + '\')">' + escapeHtml(CAT_LABELS[k]) + '</button>';
+        }).join('');
+      }
+
+      if (state.guideTab === 'tips') {
+        const q = (document.getElementById('guide-search').value || '').trim().toLowerCase();
+        const tipsFiltered = TIPS.filter(function(t) {
+          return !q || (t.title + ' ' + t.body + ' ' + t.tag).toLowerCase().indexOf(q) !== -1;
+        });
+        document.getElementById('guide-tips-grid').innerHTML = tipsFiltered.map(function(t) {
+          return (
+            '<article class="tip-card">' +
+              '<span class="badge badge-sage">' + escapeHtml(t.tag) + '</span>' +
+              '<h4>' + escapeHtml(t.title) + '</h4>' +
+              '<p>' + escapeHtml(t.body) + '</p>' +
+            '</article>'
+          );
+        }).join('') || '<div class="info-note">Không tìm thấy mẹo phù hợp từ khóa.</div>';
+        return;
+      }
+
+      const list = getFilteredRecipes();
+      document.getElementById('guide-result-count').textContent = 'Đang hiển thị ' + list.length + ' / ' + RECIPES.length + ' món • Quy đổi theo khẩu phần ' + PORTION_SCALES[state.guidePortion].label;
+      renderRandomCombo();
+
+      document.getElementById('guide-recipe-grid').innerHTML = list.map(function(r) {
+        const s = getScaledRecipe(r, state.guidePortion);
+        const prod = r.muoiId ? getProductById(r.muoiId) : null;
+        return (
+          '<article class="recipe-card ' + (prod ? 'is-muoi' : '') + '" onclick="window.openRecipeModal(\'' + r.id + '\', ' + state.guidePortion + ')">' +
+            '<div class="recipe-card-top">' +
+              '<div>' +
+                '<div style="display:flex; gap:5px; flex-wrap:wrap; margin-bottom:4px;">' +
+                  '<span class="badge badge-soft">' + escapeHtml(CAT_LABELS[r.cat]) + '</span>' +
+                  (prod ? '<span class="badge badge-hot">Món nhà Muối</span>' : '') +
+                '</div>' +
+                '<h3 class="recipe-card-name">' + escapeHtml(r.name) + '</h3>' +
+              '</div>' +
+              (prod ? '<button class="btn-add-mini" onclick="event.stopPropagation(); window.addToCart(\'' + prod.id + '\')" aria-label="Thêm ' + escapeHtml(prod.name) + '">+</button>' : '') +
+            '</div>' +
+            '<div class="recipe-meta">' +
+              '<span>Chi phí ~<b>' + formatVND(s.costVnd) + '</b></span>' +
+              '<span>' + s.time + ' phút</span>' +
+              '<span>~' + s.kcal + ' kcal/người</span>' +
+            '</div>' +
+            '<div style="font-size:12px; color:var(--ink-muted); margin-top:auto;">Chạm để mở thẻ công thức 4:5 ›</div>' +
+          '</article>'
+        );
+      }).join('') || '<div class="info-note">Không có món nào nằm trong mức lọc này. Thử kéo tăng chi phí tối đa hoặc bấm “Đặt lại” nhé.</div>';
+    };
+
+    /* ===== SELF-RENDERED 4:5 EDITORIAL RECIPE CARD MODAL ===== */
+    window.openRecipeModal = function(recipeId, portionIdx) {
+      state.recipeModalId = recipeId;
+      state.recipeModalPortion = typeof portionIdx === 'number' ? portionIdx : state.guidePortion;
+      renderRecipePoster();
+      window.openModal('modal-recipe');
+    };
+
+    window.setRecipeModalPortion = function(pIdx) {
+      state.recipeModalPortion = pIdx;
+      renderRecipePoster();
+    };
+
+    function renderRecipePoster() {
+      const r = getRecipeById(state.recipeModalId);
+      if (!r) return;
+      const s = getScaledRecipe(r, state.recipeModalPortion);
+      const prod = r.muoiId ? getProductById(r.muoiId) : null;
+      const body = document.getElementById('modal-recipe-body');
+
+      body.innerHTML =
+        '<div class="recipe-poster">' +
+          '<div class="poster-eyebrow">Thẻ công thức • Tiệm Muối</div>' +
+          '<h3 class="poster-title">' + escapeHtml(r.name) + '</h3>' +
+          '<div class="poster-stats">' +
+            '<span>' + escapeHtml(CAT_LABELS[r.cat]) + '</span>' +
+            '<span>~<strong>' + formatVND(s.costVnd) + '</strong></span>' +
+            '<span>' + s.time + ' phút</span>' +
+            '<span>~' + s.kcal + ' kcal/người</span>' +
+          '</div>' +
+
+          '<div class="poster-scale-bar">' +
+            PORTION_SCALES.map(function(ps, i) {
+              return '<button class="poster-scale-btn ' + (i === state.recipeModalPortion ? 'active' : '') + '" onclick="window.setRecipeModalPortion(' + i + ')">' + ps.label + '</button>';
+            }).join('') +
+          '</div>' +
+
+          '<div class="poster-sec-title">Nguyên liệu (' + s.label + ' • ×' + s.mult + ')</div>' +
+          '<ul class="poster-list">' +
+            s.ingredients.map(function(item) { return '<li>' + escapeHtml(item) + '</li>'; }).join('') +
+          '</ul>' +
+
+          '<div class="poster-sec-title">Cách làm</div>' +
+          '<ol class="poster-list">' +
+            r.steps.map(function(st) { return '<li>' + escapeHtml(st) + '</li>'; }).join('') +
+          '</ol>' +
+
+          (prod ? (
+            '<button class="btn-primary" style="width:100%; margin:8px 0 4px;" onclick="window.addToCart(\'' + prod.id + '\')">' +
+              '+ Thêm ' + escapeHtml(prod.name) + ' (' + formatVND(prod.price) + ')' +
+            '</button>'
+          ) : '') +
+
+          '<div class="poster-footer">Muối — Quê gửi vị, phố nhận ngon</div>' +
+        '</div>';
+    }
+
+    /* ===== PAGE 3: 7-DAY MEAL PLANNER WITH UNDO (↶) ===== */
+    function getMenuPool(type) {
+      const cats = type === 'main' ? ['man'] : ['canh', 'rau'];
+      let pool = RECIPES.filter(function(r) {
+        if (cats.indexOf(r.cat) === -1) return false;
+        const s = getScaledRecipe(r, state.menuPortion);
+        return s.time <= state.menuTime;
+      });
+      if (!pool.length) {
+        pool = RECIPES.filter(function(r) { return cats.indexOf(r.cat) !== -1; });
+      }
+      return pool;
+    }
+
+    function pickRandomFrom(pool, excludeId) {
+      const candidates = pool.filter(function(r) { return r.id !== excludeId; });
+      const list = candidates.length ? candidates : pool;
+      return list[Math.floor(Math.random() * list.length)].id;
+    }
+
+    function createEmptySlot(id) {
+      return { id: id, history: [] };
+    }
+
+    window.generateWeeklyMenu = function(notify) {
+      const mainPool = getMenuPool('main');
+      const sidePool = getMenuPool('side');
+      const week = [];
+      let prevMain = null;
+      let prevSide = null;
+
+      for (let d = 0; d < 7; d++) {
+        const lMain = pickRandomFrom(mainPool, prevMain);
+        const lSide = pickRandomFrom(sidePool, prevSide);
+        const dMain = pickRandomFrom(mainPool, lMain);
+        const dSide = pickRandomFrom(sidePool, lSide);
+        prevMain = dMain;
+        prevSide = dSide;
+
+        week.push({
+          day: DAY_NAMES[d],
+          lunchMain: createEmptySlot(lMain),
+          lunchSide: createEmptySlot(lSide),
+          dinnerMain: createEmptySlot(dMain),
+          dinnerSide: createEmptySlot(dSide)
+        });
+      }
+      state.weeklyMenu = week;
+      saveStorage(STORAGE_KEYS.menu, state.weeklyMenu);
+      window.renderWeeklyMenu();
+      if (notify) showToast('Đã lên thực đơn mới cho cả tuần!');
+    };
+
+    window.onMenuFilterChange = function() {
+      state.menuPortion = Number(document.getElementById('m-portion').value);
+      state.menuBudget = Number(document.getElementById('m-budget').value);
+      state.menuTime = Number(document.getElementById('m-time').value);
+      updateMenuSliderLabels();
+      window.renderWeeklyMenu();
+    };
+
+    function updateMenuSliderLabels() {
+      const p = PORTION_SCALES[state.menuPortion];
+      document.getElementById('m-portion-val').textContent = p.label + ' (×' + p.mult + ')';
+      document.getElementById('m-budget-val').textContent = formatVND(state.menuBudget * 1000);
+      document.getElementById('m-time-val').textContent = state.menuTime + ' phút';
+    }
+
+    window.swapMealSlot = function(dayIdx, slotKey) {
+      const day = state.weeklyMenu[dayIdx];
+      if (!day || !day[slotKey]) return;
+      const slot = day[slotKey];
+      const pool = getMenuPool(slotKey.indexOf('Main') !== -1 ? 'main' : 'side');
+      const nextId = pickRandomFrom(pool, slot.id);
+      if (!Array.isArray(slot.history)) slot.history = [];
+      slot.history.push(slot.id);
+      if (slot.history.length > 15) slot.history.shift();
+      slot.id = nextId;
+      saveStorage(STORAGE_KEYS.menu, state.weeklyMenu);
+      window.renderWeeklyMenu();
+    };
+
+    window.undoMealSlot = function(dayIdx, slotKey) {
+      const day = state.weeklyMenu[dayIdx];
+      if (!day || !day[slotKey] || !Array.isArray(day[slotKey].history) || !day[slotKey].history.length) return;
+      day[slotKey].id = day[slotKey].history.pop();
+      saveStorage(STORAGE_KEYS.menu, state.weeklyMenu);
+      window.renderWeeklyMenu();
+    };
+
+    window.openRecipeFromMenu = function(recipeId) {
+      state.guidePortion = state.menuPortion;
+      const gp = document.getElementById('g-portion');
+      if (gp) gp.value = state.menuPortion;
+      updateGuideSliderLabels();
+      window.switchPage('guide');
+      window.openRecipeModal(recipeId, state.menuPortion);
+    };
+
+    function renderSlotHtml(dayIdx, slotKey, slotObj) {
+      const r = getRecipeById(slotObj.id) || RECIPES[0];
+      const s = getScaledRecipe(r, state.menuPortion);
+      const prod = r.muoiId ? getProductById(r.muoiId) : null;
+      const canUndo = Array.isArray(slotObj.history) && slotObj.history.length > 0;
+      return (
+        '<div class="meal-slot">' +
+          '<div class="slot-info">' +
+            '<div class="slot-name">' +
+              escapeHtml(r.name) +
+              (prod ? '<span class="badge badge-hot" style="font-size:9.5px; padding:2px 6px;">Món nhà Muối</span>' : '') +
+            '</div>' +
+            '<div class="slot-sub">' +
+              '<span>~' + formatVND(s.costVnd) + '</span>' +
+              '<span>' + s.time + ' phút</span>' +
+              '<span class="slot-link" onclick="window.openRecipeFromMenu(\'' + r.id + '\')">Xem công thức ›</span>' +
+            '</div>' +
+          '</div>' +
+          '<div class="slot-actions">' +
+            (prod ? '<button class="slot-btn muoi-add" onclick="window.addToCart(\'' + prod.id + '\')" title="Thêm ' + escapeHtml(prod.name) + '">+</button>' : '') +
+            '<button class="slot-btn" onclick="window.undoMealSlot(' + dayIdx + ', \'' + slotKey + '\')" ' + (canUndo ? '' : 'disabled') + ' title="Quay lại món trước" aria-label="Quay lại món trước">↶</button>' +
+            '<button class="slot-btn" onclick="window.swapMealSlot(' + dayIdx + ', \'' + slotKey + '\')" title="Đổi món khác" aria-label="Đổi món khác">↻</button>' +
+          '</div>' +
+        '</div>'
+      );
+    }
+
+    window.renderWeeklyMenu = function() {
+      const container = document.getElementById('weekly-menu-list');
+      const sumBox = document.getElementById('menu-week-summary');
+      if (!container) return;
+
+      if (!Array.isArray(state.weeklyMenu) || state.weeklyMenu.length !== 7) {
+        window.generateWeeklyMenu(false);
+        return;
+      }
+
+      let weekTotal = 0;
+      let overDays = 0;
+
+      container.innerHTML = state.weeklyMenu.map(function(day, i) {
+        const keys = ['lunchMain', 'lunchSide', 'dinnerMain', 'dinnerSide'];
+        let dayCost = 0;
+        keys.forEach(function(k) {
+          const r = getRecipeById(day[k].id) || RECIPES[0];
+          dayCost += getScaledRecipe(r, state.menuPortion).costVnd;
+        });
+        weekTotal += dayCost;
+        const isOver = dayCost > state.menuBudget * 1000;
+        if (isOver) overDays += 1;
+
+        return (
+          '<article class="day-card">' +
+            '<div class="day-header">' +
+              '<h3 class="day-title">' + escapeHtml(day.day) + '</h3>' +
+              '<span class="badge ' + (isOver ? 'badge-hot' : 'badge-sage') + '">~' + formatVND(dayCost) + '/ngày</span>' +
+            '</div>' +
+            '<div class="meal-block">' +
+              '<div class="meal-label">Bữa trưa</div>' +
+              renderSlotHtml(i, 'lunchMain', day.lunchMain) +
+              renderSlotHtml(i, 'lunchSide', day.lunchSide) +
+            '</div>' +
+            '<div class="meal-block">' +
+              '<div class="meal-label">Bữa tối</div>' +
+              renderSlotHtml(i, 'dinnerMain', day.dinnerMain) +
+              renderSlotHtml(i, 'dinnerSide', day.dinnerSide) +
+            '</div>' +
+          '</article>'
+        );
+      }).join('');
+
+      if (sumBox) {
+        sumBox.innerHTML =
+          '<span>Dự kiến cả tuần (' + PORTION_SCALES[state.menuPortion].label + '): <strong style="color:var(--terracotta);">~' + formatVND(weekTotal) + '</strong></span>' +
+          '<span style="font-size:12px; color:var(--ink-soft);">' + (overDays ? overDays + ' ngày vượt ngân sách mục tiêu' : 'Cả 7 ngày nằm trong ngân sách') + '</span>';
+      }
+    };
+
+    /* ===== TOUCH SWIPE HELPER ===== */
+    function attachSwipe(elId, onLeft, onRight) {
+      const el = document.getElementById(elId);
+      if (!el || el.dataset.swipeBound === '1') return;
+      el.dataset.swipeBound = '1';
+      let startX = 0;
+      let startY = 0;
+      el.addEventListener('touchstart', function(e) {
+        if (!e.touches.length) return;
+        startX = e.touches[0].clientX;
+        startY = e.touches[0].clientY;
+      }, { passive: true });
+      el.addEventListener('touchend', function(e) {
+        if (!e.changedTouches.length) return;
+        const dx = e.changedTouches[0].clientX - startX;
+        const dy = e.changedTouches[0].clientY - startY;
+        if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy)) {
+          if (dx < 0) onLeft();
+          else onRight();
+        }
+      }, { passive: true });
+    }
+
+    /* ===== INIT ===== */
+    function init() {
+      const savedQuote = loadStorage(STORAGE_KEYS.quoteIdx, 0);
+      state.quoteIdx = typeof savedQuote === 'number' ? savedQuote : 0;
+
+      const savedCart = loadStorage(STORAGE_KEYS.cart, []);
+      state.cart = Array.isArray(savedCart) ? savedCart : [];
+
+      const savedMenu = loadStorage(STORAGE_KEYS.menu, []);
+      const validMenu = Array.isArray(savedMenu) && savedMenu.length === 7 && savedMenu.every(function(d) {
+        return d && d.lunchMain && d.lunchSide && d.dinnerMain && d.dinnerSide;
+      });
+      if (validMenu) state.weeklyMenu = savedMenu;
+
+      renderQuote();
+      renderBestsellers();
+      renderPreorderFan();
+      renderShopCatalog();
+      renderBatmiRow();
+      updateGuideSliderLabels();
+      updateMenuSliderLabels();
+      window.generateRandomCombo();
+      window.renderGuide();
+      if (!validMenu) window.generateWeeklyMenu(false);
+      else window.renderWeeklyMenu();
+      updateCartBadge();
+
+      attachSwipe('preorder-swipe-area', function() { window.movePreorder(1); }, function() { window.movePreorder(-1); });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  </script>
+</body>
+</html>
+
