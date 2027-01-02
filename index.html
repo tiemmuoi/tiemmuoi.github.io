@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Muối — Quê gửi vị, phố nhận ngon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cream: #F7E8C8;
+      --cream-soft: #FCF6E8;
+      --terracotta: #8E3B2B;
+      --terracotta-dark: #742E20;
+      --green-deep: #1B3B2B;
+      --ink: #241914;
+      --muted: #6E5445;
+      --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      --font-display: 'Montserrat', var(--font-sans);
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--cream);
+      color: var(--ink);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, h5, h6,
+    .brand-text h1,
+    .mo-display-title,
+    .mo-item-name,
+    .mbc-title,
+    .mbc-item-name,
+    .tm-menu-title,
+    .tm-card-title,
+    .section-title,
+    .poster-title,
+    .poster-sec-title,
+    .recipe-card-name,
+    .tip-card h4,
+    .day-title,
+    #moModalTitle,
+    #mbcModalTitle,
+    #tmModalTitle {
+      font-family: 'Montserrat', var(--font-sans);
+    }
+
+    /* ========== HEADER / TOP MENU ========== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--terracotta);
+      color: var(--cream);
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 14px rgba(36, 25, 20, 0.14);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: var(--cream);
+    }
+
+    .brand-text h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      line-height: 1;
+      color: var(--cream);
+    }
+
+    .brand-text span {
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      opacity: 0.86;
+      margin-top: 3px;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .header-nav a {
+      color: var(--cream);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      opacity: 0.92;
+      transition: opacity 0.2s ease;
+    }
+
+    .header-nav a:hover {
+      opacity: 1;
+    }
+
+    /* ========== GOM ĐƠN TẾT ========== */
+    .muoi-order-showcase {
+      --mo-bg: var(--terracotta);
+      --mo-fg: var(--cream);
+      --mo-muted: rgba(247, 232, 200, 0.78);
+      --btn-bg: rgba(247, 232, 200, 0.18);
+      --dot-bg: rgba(247, 232, 200, 0.35);
+      --dot-active: var(--cream);
+      --nav-bg: rgba(247, 232, 200, 0.16);
+      --nav-border: rgba(247, 232, 200, 0.35);
+
+      background: var(--mo-bg);
+      color: var(--mo-fg);
+      padding: 28px 18px 42px;
+      transition: background 0.45s ease, color 0.35s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .muoi-order-showcase[data-theme="2"] {
+      --mo-bg: var(--green-deep);
+      --mo-fg: var(--cream);
+      --mo-muted: rgba(247, 232, 200, 0.78);
+      --btn-bg: rgba(247, 232, 200, 0.16);
+      --dot-bg: rgba(247, 232, 200, 0.35);
+      --dot-active: var(--cream);
+      --nav-bg: rgba(247, 232, 200, 0.14);
+      --nav-border: rgba(247, 232, 200, 0.35);
+    }
+
+    .mo-header {
+      max-width: 980px;
+      margin: 0 auto 20px;
+    }
+
+    .mo-display-title {
+      margin: 0;
+      font-family: 'Montserrat', var(--font-sans);
+      font-size: clamp(46px, 13vw, 96px);
+      font-weight: 900;
+      line-height: 1.02;
+      letter-spacing: -0.025em;
+      text-transform: uppercase;
+      color: var(--mo-fg);
+      text-align: left;
+    }
+
+    .mo-sub {
+      margin: 10px 0 0;
+      font-size: 13px;
+      color: var(--mo-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .mo-card-wrap {
+      max-width: 480px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .mo-stage {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      border-radius: 22px;
+      overflow: hidden;
+      background: rgba(0, 0, 0, 0.15);
+      cursor: pointer;
+    }
+
+    .mo-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .mo-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: var(--terracotta);
+      color: var(--cream);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .mo-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      border: 1px solid var(--nav-border);
+      background: var(--nav-bg);
+      color: var(--mo-fg);
+      font-size: 22px;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+      z-index: 5;
+    }
+
+    .mo-prev { left: 10px; }
+    .mo-next { right: 10px; }
+
+    .mo-meta {
+      margin-top: 16px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .mo-item-name {
+      margin: 0;
+      font-family: 'Montserrat', var(--font-sans);
+      font-size: clamp(22px, 5.5vw, 30px);
+      font-weight: 800;
+      color: var(--mo-fg);
+      line-height: 1.15;
+    }
+
+    .mo-item-price {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--mo-fg);
+      white-space: nowrap;
+    }
+
+    .mo-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .mo-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--dot-bg);
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .mo-dot.is-active {
+      width: 24px;
+      background: var(--dot-active);
+    }
+
+    /* ========== THÔNG ĐIỆP TỪ MUỐI ========== */
+    .muoi-message-section {
+      position: relative;
+      width: 100%;
+      background: var(--terracotta);
+      color: var(--cream);
+      padding: 64px 22px 58px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .muoi-sparkle {
+      color: rgba(247, 232, 200, 0.55);
+      font-size: 14px;
+      letter-spacing: 0.28em;
+      margin-bottom: 18px;
+    }
+
+    .muoi-quote {
+      max-width: 780px;
+      margin: 0 auto 28px;
+      font-family: 'Montserrat', var(--font-sans);
+      font-size: clamp(22px, 5.6vw, 36px);
+      font-weight: 800;
+      line-height: 1.38;
+      letter-spacing: -0.02em;
+      color: var(--cream);
+    }
+
+    .muoi-word {
+      color: rgba(247, 232, 200, 0.35);
+      transition: color 0.35s ease;
+    }
+
+    .muoi-word.is-lit {
+      color: var(--cream);
+    }
+
+    .muoi-change-btn {
+      background: rgba(247, 232, 200, 0.14);
+      color: var(--cream);
+      border: 1px solid rgba(247, 232, 200, 0.42);
+      border-radius: 999px;
+      padding: 11px 22px;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .muoi-change-btn:active {
+      transform: scale(0.97);
+    }
+
+    /* ========== MUỐI BÁN CHẠY (3D CAROUSEL) ========== */
+    .mbc-section {
+      position: relative;
+      width: 100%;
+      max-width: 100vw;
+      overflow: hidden;
+      padding: 40px 0 36px;
+      background: var(--cream);
+      color: var(--ink);
+    }
+
+    .mbc-header {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 20px 18px;
+    }
+
+    .mbc-title {
+      margin: 0;
+      font-family: 'Montserrat', var(--font-sans);
+      font-size: clamp(46px, 13vw, 96px);
+      font-weight: 900;
+      line-height: 1.02;
+      letter-spacing: -0.025em;
+      color: var(--terracotta);
+      text-align: left;
+    }
+
+    .mbc-title span {
+      display: block;
+    }
+
+    .mbc-subtitle {
+      margin: 10px 0 0;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #7D5E4C;
+    }
+
+    .mbc-stage-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 300px;
+      touch-action: pan-y;
+      user-select: none;
+    }
+
+    .mbc-scene {
+      width: 100%;
+      height: 100%;
+      perspective: 980px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: grab;
+    }
+
+    .mbc-scene:active {
+      cursor: grabbing;
+    }
+
+    .mbc-ring {
+      position: relative;
+      width: 230px;
+      height: 230px;
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+
+    .mbc-card {
+      position: absolute;
+      inset: 0;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #EFE3CA;
+      box-shadow: 0 18px 36px rgba(42, 30, 23, 0.16);
+      backface-visibility: hidden;
+      transform-style: preserve-3d;
+      will-change: opacity, filter;
+    }
+
+    .mbc-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      pointer-events: none;
+    }
+
+    .mbc-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 20;
+      width: 38px;
+      height: 38px;
+      border: 1px solid rgba(142, 59, 43, 0.25);
+      border-radius: 999px;
+      background: rgba(247, 232, 200, 0.92);
+      color: var(--terracotta);
+      font-size: 22px;
+      line-height: 1;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+    }
+
+    .mbc-prev { left: 10px; }
+    .mbc-next { right: 10px; }
+
+    .mbc-caption {
+      max-width: 980px;
+      margin: 22px auto 0;
+      padding: 0 20px;
+    }
+
+    .mbc-item-name {
+      margin: 0;
+      font-family: 'Montserrat', var(--font-sans);
+      font-size: clamp(24px, 6.8vw, 32px);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--terracotta);
+      min-height: 2.24em;
+    }
+
+    /* ========== MUỐI CÓ GÌ? ========== */
+    .tm-menu-section {
+      background: var(--cream);
+      padding: 28px 20px 56px;
+      color: var(--ink);
+    }
+
+    .tm-menu-inner {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .tm-menu-title {
+      margin: 0 0 22px;
+      font-family: 'Montserrat', var(--font-sans);
+      font-size: clamp(46px, 13vw, 96px);
+      font-weight: 900;
+      line-height: 1.02;
+      letter-spacing: -0.025em;
+      color: var(--terracotta);
+      text-align: left;
+    }
+
+    .tm-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    @media (min-width: 720px) {
+      .tm-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+    }
+
+    .tm-card {
+      background: transparent;
+      border: 0;
+      padding: 0;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .tm-img-wrap {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #EFE3CA;
+    }
+
+    .tm-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .tm-card:hover .tm-img-wrap img {
+      transform: scale(1.04);
+    }
+
+    .tm-card-title {
+      margin: 10px 0 2px;
+      font-family: 'Montserrat', var(--font-sans);
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--terracotta);
+    }
+
+    .tm-card-price {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    /* ========== ĐẶT HÀNG VÀ GIAO NHẬN ========== */
+    #footerContact {
+      background: var(--cream);
+      padding: 20px 20px 56px;
+      text-align: left;
+    }
+
+    #footerContact .fc-inner {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    #footerContact h2 {
+      margin: 0 0 20px;
+      font-family: 'Montserrat', var(--font-sans);
+      font-size: clamp(26px, 6.5vw, 40px);
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      color: var(--terracotta);
+    }
+
+    .fc-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .fc-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 18px;
+      border-radius: 999px;
+      border: 1.5px solid var(--terracotta);
+      color: var(--terracotta);
+      background: transparent;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .fc-btn:hover {
+      background: var(--terracotta);
+      color: var(--cream);
+    }
+
+    /* ========== SITE FOOTER ========== */
+    .site-footer {
+      width: 100%;
+      background: var(--terracotta);
+      color: var(--cream);
+      text-align: center;
+      padding: 24px 18px;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .site-footer a {
+      color: var(--cream);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    /* ========== SHARED MODALS ========== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      background: rgba(24, 16, 12, 0.58);
+      backdrop-filter: blur(4px);
+    }
+
+    .modal-backdrop.is-open {
+      display: flex;
+    }
+
+    .modal-sheet {
+      position: relative;
+      width: 100%;
+      max-width: 520px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: var(--cream-soft);
+      border-radius: 24px 24px 0 0;
+      padding: 20px 20px 28px;
+      color: var(--ink);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 14px;
+      z-index: 10;
+      width: 34px;
+      height: 34px;
+      border: 0;
+      border-radius: 999px;
+      background: rgba(42, 30, 23, 0.1);
+      color: var(--ink);
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .gal-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #EFE3CA;
+      margin-bottom: 14px;
+      touch-action: pan-y;
+    }
+
+    .gal-track {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.32s ease;
+    }
+
+    .gal-track img {
+      flex: 0 0 100%;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gal-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      border: 0;
+      background: rgba(252, 246, 232, 0.88);
+      color: var(--terracotta);
+      font-size: 22px;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      z-index: 4;
+    }
+
+    .gal-prev { left: 10px; }
+    .gal-next { right: 10px; }
+
+    .gal-counter {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(36, 25, 20, 0.65);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .gal-dots {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 6px;
+    }
+
+    .gal-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.45);
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    .gal-dot.is-active {
+      background: #fff;
+      width: 18px;
+    }
+
+    .modal-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin-bottom: 4px;
+    }
+
+    .modal-title {
+      margin: 0 0 6px;
+      font-family: 'Montserrat', var(--font-sans);
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--terracotta);
+    }
+
+    .modal-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .modal-price {
+      font-weight: 800;
+      color: var(--terracotta);
+    }
+
+    .modal-desc {
+      margin: 0 0 18px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: #544136;
+    }
+
+    .modal-cta {
+      width: 100%;
+      padding: 14px 18px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--terracotta);
+      color: var(--cream);
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <a class="brand-text" href="#top">
+      <h1>Muối</h1>
+      <span>Quê gửi vị, phố nhận ngon</span>
+    </a>
+    <nav class="header-nav">
+      <a href="#muoiOrderShowcase">Gom đơn</a>
+      <a href="#muoi-ban-chay">Bán chạy</a>
+      <a href="#muoi-co-gi">Muối có gì?</a>
+      <a href="#footerContact">Liên hệ</a>
+    </nav>
+  </header>
+
+  <!-- ========== GOM ĐƠN TẾT ========== -->
+  <section id="muoiOrderShowcase" class="muoi-order-showcase" data-theme="1">
+    <div class="mo-header">
+      <h2 class="mo-display-title">GOM ĐƠN TẾT</h2>
+      <p class="mo-sub">Bánh kẹo thủ công ít ngọt — gom đơn theo đợt, giữ vị tươi mới</p>
+    </div>
+
+    <div class="mo-card-wrap">
+      <button type="button" class="mo-nav-btn mo-prev" id="moPrevBtn" aria-label="Món trước">&lsaquo;</button>
+      <div class="mo-stage" id="moStage">
+        <span class="mo-badge" id="moBadge">Gom đơn</span>
+        <img id="moMainImg" src="" alt="" />
+      </div>
+      <button type="button" class="mo-nav-btn mo-next" id="moNextBtn" aria-label="Món tiếp theo">&rsaquo;</button>
+
+      <div class="mo-meta">
+        <h3 class="mo-item-name" id="moItemName">Set mix ăn thử</h3>
+        <div class="mo-item-price" id="moItemPrice">200.000đ</div>
+      </div>
+
+      <div class="mo-dots" id="moDots"></div>
+    </div>
+  </section>
+
+  <!-- Modal Gom đơn -->
+  <div class="modal-backdrop" id="moModal" aria-hidden="true">
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="moModalTitle">
+      <button type="button" class="modal-close" id="moModalClose" aria-label="Đóng">&times;</button>
+      <div class="gal-wrap" id="moGalleryWrap">
+        <div class="gal-track" id="moGalleryTrack"></div>
+        <button type="button" class="gal-arrow gal-prev" id="moGalPrev" aria-label="Ảnh trước">&lsaquo;</button>
+        <button type="button" class="gal-arrow gal-next" id="moGalNext" aria-label="Ảnh sau">&rsaquo;</button>
+        <div class="gal-counter" id="moGalCounter">1 / 3</div>
+        <div class="gal-dots" id="moGalDots"></div>
+      </div>
+      <div class="modal-eyebrow" id="moModalEyebrow">Gom đơn</div>
+      <h4 class="modal-title" id="moModalTitle"></h4>
+      <div class="modal-meta">
+        <span id="moModalUnit"></span>
+        <span class="modal-price" id="moModalPrice"></span>
+      </div>
+      <p class="modal-desc" id="moModalDesc"></p>
+      <button type="button" class="modal-cta" id="moAddBtn">Thêm vào giỏ</button>
+    </div>
+  </div>
+
+  <!-- ========== THÔNG ĐIỆP TỪ MUỐI ========== -->
+  <section class="muoi-message-section" id="muoiMessageSection" aria-label="Thông điệp từ Muối">
+    <div class="muoi-sparkle">✦ &nbsp; ✦ &nbsp; ✦</div>
+    <p class="muoi-quote" id="muoiQuote"></p>
+    <button type="button" class="muoi-change-btn" id="muoiChangeBtn">+ Đổi thông điệp</button>
+  </section>
+
+  <!-- ========== MUỐI BÁN CHẠY (3D CAROUSEL) ========== -->
+  <section id="muoi-ban-chay" class="mbc-section" aria-label="Muối bán chạy">
+    <div class="mbc-header">
+      <h2 class="mbc-title">
+        <span>Muối</span>
+        <span>bán chạy</span>
+      </h2>
+      <p class="mbc-subtitle">Những món khách ghé tiệm tìm nhiều nhất</p>
+    </div>
+
+    <div class="mbc-stage-wrap">
+      <button type="button" class="mbc-nav mbc-prev" aria-label="Món trước">&lsaquo;</button>
+      <div class="mbc-scene" id="mbcScene">
+        <div class="mbc-ring" id="mbcRing"></div>
+      </div>
+      <button type="button" class="mbc-nav mbc-next" aria-label="Món tiếp theo">&rsaquo;</button>
+    </div>
+
+    <div class="mbc-caption">
+      <h3 class="mbc-item-name" id="mbcItemName">Rượu mơ<br>Tây Bắc</h3>
+    </div>
+  </section>
+
+  <!-- Modal Muối bán chạy -->
+  <div class="modal-backdrop" id="mbcModal" aria-hidden="true">
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="mbcModalTitle">
+      <button type="button" class="modal-close" id="mbcModalClose" aria-label="Đóng">&times;</button>
+      <div class="gal-wrap">
+        <img id="mbcModalImg" src="" alt="" style="width:100%;height:100%;object-fit:cover;display:block;" />
+      </div>
+      <div class="modal-meta">
+        <span id="mbcModalUnit"></span>
+        <span class="modal-price" id="mbcModalPrice"></span>
+      </div>
+      <h4 class="modal-title" id="mbcModalTitle"></h4>
+      <p class="modal-desc" id="mbcModalDesc"></p>
+      <button type="button" class="modal-cta" id="mbcAddBtn">Thêm vào giỏ</button>
+    </div>
+  </div>
+
+  <!-- ========== MUỐI CÓ GÌ? ========== -->
+  <section id="muoi-co-gi" class="tm-menu-section" aria-label="Muối có gì?">
+    <div class="tm-menu-inner">
+      <h2 class="tm-menu-title">Muối có gì?</h2>
+      <div class="tm-grid" id="tmGrid"></div>
+    </div>
+  </section>
+
+  <!-- Modal Muối có gì? -->
+  <div class="modal-backdrop" id="tmModal" aria-hidden="true">
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="tmModalTitle">
+      <button type="button" class="modal-close" id="tmModalClose" aria-label="Đóng">&times;</button>
+      <div class="gal-wrap" id="tmModalGalleryWrap">
+        <div class="gal-track" id="tmModalTrack"></div>
+        <button type="button" class="gal-arrow gal-prev" id="tmGalPrev" aria-label="Ảnh trước">&lsaquo;</button>
+        <button type="button" class="gal-arrow gal-next" id="tmGalNext" aria-label="Ảnh sau">&rsaquo;</button>
+        <div class="gal-counter" id="tmGalCounter">1 / 3</div>
+        <div class="gal-dots" id="tmGalDots"></div>
+      </div>
+      <h4 class="modal-title" id="tmModalTitle"></h4>
+      <div class="modal-meta">
+        <span id="tmModalUnit"></span>
+        <span class="modal-price" id="tmModalPrice"></span>
+      </div>
+      <p class="modal-desc" id="tmModalDesc"></p>
+      <button type="button" class="modal-cta" id="tmAddBtn">Thêm vào giỏ</button>
+    </div>
+  </div>
+
+  <!-- ========== ĐẶT HÀNG VÀ GIAO NHẬN ========== -->
+  <section id="footerContact" aria-label="Đặt hàng và giao nhận">
+    <div class="fc-inner">
+      <h2>Đặt hàng và giao nhận</h2>
+      <div class="fc-buttons">
+        <a class="fc-btn" href="https://zalo.me/" target="_blank" rel="noopener">Nhắn Zalo</a>
+        <a class="fc-btn" href="https://www.instagram.com/muoi.queguivi.phonhanngon" target="_blank" rel="noopener">Instagram</a>
+        <a class="fc-btn" href="https://www.threads.net/@muoi.queguivi.phonhanngon" target="_blank" rel="noopener">Threads</a>
+        <a class="fc-btn" href="https://www.facebook.com/Anna.tranquynhanh" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div><strong>Muối</strong> — Quê gửi vị, phố nhận ngon</div>
+    <div>© 2027 Tiệm Muối · <a href="https://tiemmuoi.github.io/">tiemmuoi.github.io</a></div>
+  </footer>
+
+  <script>
+    /* ========== 1. GOM ĐƠN TẾT ========== */
+    (() => {
+      const PREVIEW_CATALOG = [
+        {
+          id: 'set-mix-an-thu',
+          name: 'Set mix ăn thử',
+          unit: '500g',
+          price: 200000,
+          priceText: '200.000đ',
+          theme: '1',
+          desc: 'Tổng hợp 4 món bán chạy: kẹo nougat, bánh bông tuyết, bánh dứa Đài Loan và bánh hành kẹp phô mai. Phù hợp ăn thử hoặc biếu nhẹ nhàng.',
+          images: [
+            'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80'
+          ]
+        },
+        {
+          id: 'keo-nougat',
+          name: 'Kẹo Nougat',
+          unit: '1kg',
+          price: 400000,
+          priceText: '400.000đ',
+          theme: '2',
+          desc: 'Công thức ít ngọt, nhiều hạt rang bùi thơm và trái cây sấy dẻo.',
+          images: [
+            'https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80'
+          ]
+        },
+        {
+          id: 'banh-bong-tuyet',
+          name: 'Bánh bông tuyết',
+          unit: '1kg',
+          price: 400000,
+          priceText: '400.000đ',
+          theme: '1',
+          desc: 'Mềm dẻo hòa cùng lớp chà bông mặn ngọt vừa miệng, không ngấy.',
+          images: [
+            'https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?auto=format&fit=crop&w=900&q=80'
+          ]
+        },
+        {
+          id: 'banh-dua-dai-loan',
+          name: 'Bánh dứa Đài Loan',
+          unit: '1kg',
+          price: 380000,
+          priceText: '380.000đ',
+          theme: '2',
+          desc: 'Vỏ bơ thơm xốp ôm trọn nhân dứa sên chua dịu tự nhiên.',
+          images: [
+            'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=900&q=80'
+          ]
+        }
+      ];
+
+      const section = document.getElementById('muoiOrderShowcase');
+      const mainImg = document.getElementById('moMainImg');
+      const itemName = document.getElementById('moItemName');
+      const itemPrice = document.getElementById('moItemPrice');
+      const dotsEl = document.getElementById('moDots');
+      const prevBtn = document.getElementById('moPrevBtn');
+      const nextBtn = document.getElementById('moNextBtn');
+      const stage = document.getElementById('moStage');
+
+      const modal = document.getElementById('moModal');
+      const modalClose = document.getElementById('moModalClose');
+      const galWrap = document.getElementById('moGalleryWrap');
+      const galTrack = document.getElementById('moGalleryTrack');
+      const galPrev = document.getElementById('moGalPrev');
+      const galNext = document.getElementById('moGalNext');
+      const galCounter = document.getElementById('moGalCounter');
+      const galDots = document.getElementById('moGalDots');
+      const modalTitle = document.getElementById('moModalTitle');
+      const modalUnit = document.getElementById('moModalUnit');
+      const modalPrice = document.getElementById('moModalPrice');
+      const modalDesc = document.getElementById('moModalDesc');
+      const addBtn = document.getElementById('moAddBtn');
+
+      let cur = 0;
+      let galIdx = 0;
+      let galImgs = [];
+
+      function renderDots() {
+        dotsEl.innerHTML = PREVIEW_CATALOG.map((_, i) =>
+          `<button type="button" class="mo-dot ${i === cur ? 'is-active' : ''}" aria-label="Xem món ${i + 1}"></button>`
+        ).join('');
+        dotsEl.querySelectorAll('.mo-dot').forEach((d, i) => {
+          d.addEventListener('click', () => { cur = i; render(); });
+        });
+      }
+
+      function render() {
+        const item = PREVIEW_CATALOG[cur];
+        section.setAttribute('data-theme', item.theme);
+        mainImg.src = item.images[0];
+        mainImg.alt = item.name;
+        itemName.textContent = item.name;
+        itemPrice.textContent = item.priceText;
+        renderDots();
+      }
+
+      function updateGal() {
+        galTrack.style.transform = `translateX(-${galIdx * 100}%)`;
+        galCounter.textContent = `${galIdx + 1} / ${galImgs.length}`;
+        galDots.querySelectorAll('.gal-dot').forEach((d, i) => d.classList.toggle('is-active', i === galIdx));
+      }
+
+      function openModal() {
+        const item = PREVIEW_CATALOG[cur];
+        galImgs = item.images.slice(0, 3);
+        galIdx = 0;
+        galTrack.innerHTML = galImgs.map(s => `<img src="${s}" alt="${item.name}">`).join('');
+        galDots.innerHTML = galImgs.map((_, i) => `<button type="button" class="gal-dot ${i === 0 ? 'is-active' : ''}"></button>`).join('');
+        galDots.querySelectorAll('.gal-dot').forEach((d, i) => {
+          d.addEventListener('click', () => { galIdx = i; updateGal(); });
+        });
+        modalTitle.textContent = item.name;
+        modalUnit.textContent = item.unit;
+        modalPrice.textContent = item.priceText;
+        modalDesc.textContent = item.desc;
+        updateGal();
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+      }
+
+      function closeModal() {
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+
+      prevBtn.addEventListener('click', () => { cur = (cur - 1 + PREVIEW_CATALOG.length) % PREVIEW_CATALOG.length; render(); });
+      nextBtn.addEventListener('click', () => { cur = (cur + 1) % PREVIEW_CATALOG.length; render(); });
+      stage.addEventListener('click', openModal);
+      modalClose.addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+      galPrev.addEventListener('click', () => { galIdx = (galIdx - 1 + galImgs.length) % galImgs.length; updateGal(); });
+      galNext.addEventListener('click', () => { galIdx = (galIdx + 1) % galImgs.length; updateGal(); });
+
+      let touchStartX = 0;
+      galWrap.addEventListener('touchstart', (e) => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+      galWrap.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].screenX - touchStartX;
+        if (Math.abs(dx) > 40) {
+          galIdx = dx < 0 ? (galIdx + 1) % galImgs.length : (galIdx - 1 + galImgs.length) % galImgs.length;
+          updateGal();
+        }
+      }, { passive: true });
+
+      addBtn.addEventListener('click', () => {
+        addBtn.textContent = 'Đã thêm vào giỏ';
+        setTimeout(() => { addBtn.textContent = 'Thêm vào giỏ'; closeModal(); }, 650);
+      });
+
+      render();
+    })();
+
+    /* ========== 2. THÔNG ĐIỆP TỪ MUỐI ========== */
+    (() => {
+      const MESSAGES = [
+        'Dành cho những bạn trẻ nơi phố thị đôi khi thèm lắm một hương vị quen thuộc của quê nhà.',
+        'Đừng bao giờ ăn cơm một mình.',
+        'Một chút mặn mà của Muối, một chén canh nóng hổi – đủ để ngày dài bớt mỏi.',
+        'Có những ngày chẳng cần gì cao sang, chỉ cần mâm cơm có chút vị quê là thấy lòng dịu lại.',
+        'Đi xa đến đâu, vị ngon từ gian bếp nhỏ vẫn luôn đợi bạn quay về.',
+        'Muối giữ lại hương quê mộc mạc, gửi đến bạn giữa nhịp phố vội vàng.',
+        'Ăn một miếng ngon, thở một hơi sâu – mọi chuyện rồi cũng sẽ nhẹ nhàng hơn thôi.',
+        'Hạnh phúc đôi khi chỉ gói gọn trong một hũ gia vị thơm lành đặt trên bàn ăn.',
+        'Dù hôm nay thế nào, nhớ tự thưởng cho mình một bữa ăn thật trọn vị cùng Muối nhé.',
+        'Phố thị càng rộng lớn, ta càng trân quý những món nhỏ mang hơi ấm gia đình.'
+      ];
+
+      const quoteEl = document.getElementById('muoiQuote');
+      const changeBtn = document.getElementById('muoiChangeBtn');
+      const section = document.getElementById('muoiMessageSection');
+      let mIdx = 0;
+      let hasFirstClicked = false;
+
+      function renderMessage(idx) {
+        const words = MESSAGES[idx].split(' ');
+        quoteEl.innerHTML = words.map(w => `<span class="muoi-word is-lit">${w}</span>`).join(' ');
+      }
+
+      changeBtn.addEventListener('click', () => {
+        if (!hasFirstClicked) {
+          hasFirstClicked = true;
+          mIdx = 1;
+        } else {
+          let nextIdx = mIdx;
+          while (nextIdx === mIdx) {
+            nextIdx = Math.floor(Math.random() * MESSAGES.length);
+          }
+          mIdx = nextIdx;
+        }
+        renderMessage(mIdx);
+      });
+
+      window.addEventListener('scroll', () => {
+        const rect = section.getBoundingClientRect();
+        const vh = window.innerHeight || 800;
+        const progress = Math.max(0, Math.min(1, (vh - rect.top) / (vh * 0.85)));
+        const spans = quoteEl.querySelectorAll('.muoi-word');
+        const litCount = Math.round(progress * spans.length);
+        spans.forEach((s, i) => s.classList.toggle('is-lit', i <= litCount || progress > 0.72));
+      }, { passive: true });
+
+      renderMessage(0);
+    })();
+
+    /* ========== 3. MUỐI BÁN CHẠY (3D CYLINDRICAL CAROUSEL) ========== */
+    (() => {
+      const BEST_SELLERS = [
+        {
+          id: 'ruou-mo',
+          lines: ['Rượu mơ', 'Tây Bắc'],
+          unit: '1L',
+          price: '100.000đ',
+          desc: 'Mơ rừng ngâm ủ truyền thống, vị chua dịu êm hậu.',
+          img: 'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80'
+        },
+        {
+          id: 'ruou-tao-meo',
+          lines: ['Rượu táo', 'mèo'],
+          unit: '1L',
+          price: '110.000đ',
+          desc: 'Táo mèo vùng cao ngâm lâu ngày, thơm nồng dễ uống.',
+          img: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80'
+        },
+        {
+          id: 'mam-tep',
+          lines: ['Mắm tép', 'chưng thịt'],
+          unit: 'Hũ',
+          price: 'Liên hệ',
+          desc: 'Chưng chậm lửa, đậm đà ăn kèm cơm nóng hoặc xôi trắng.',
+          img: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80'
+        },
+        {
+          id: 'nem-tom',
+          lines: ['Nem tôm', 'phô mai'],
+          unit: 'Hộp',
+          price: 'Liên hệ',
+          desc: 'Vỏ giòn rụm, nhân tôm đậm vị quyện phô mai béo nhẹ.',
+          img: 'https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?auto=format&fit=crop&w=800&q=80'
+        },
+        {
+          id: 'cha-ram',
+          lines: ['Chả ram', 'tôm đất'],
+          unit: 'Hộp',
+          price: 'Liên hệ',
+          desc: 'Đặc sản Bình Định giòn tan, nhân tôm đất ngọt thịt.',
+          img: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=80'
+        }
+      ];
+
+      const ring = document.getElementById('mbcRing');
+      const scene = document.getElementById('mbcScene');
+      const itemNameEl = document.getElementById('mbcItemName');
+      const prevBtn = document.querySelector('.mbc-prev');
+      const nextBtn = document.querySelector('.mbc-next');
+      const modal = document.getElementById('mbcModal');
+      const modalClose = document.getElementById('mbcModalClose');
+      const modalImg = document.getElementById('mbcModalImg');
+      const modalUnit = document.getElementById('mbcModalUnit');
+      const modalPrice = document.getElementById('mbcModalPrice');
+      const modalTitle = document.getElementById('mbcModalTitle');
+      const modalDesc = document.getElementById('mbcModalDesc');
+      const addBtn = document.getElementById('mbcAddBtn');
+
+      const count = BEST_SELLERS.length;
+      const stepDeg = 360 / count;
+      const radius = Math.round((230 / 2) / Math.tan(Math.PI / count)) + 48;
+
+      const cards = BEST_SELLERS.map((item, idx) => {
+        const card = document.createElement('div');
+        card.className = 'mbc-card';
+        card.style.transform = `rotateY(${idx * stepDeg}deg) translateZ(${radius}px)`;
+        const img = document.createElement('img');
+        img.src = item.img;
+        img.alt = item.lines.join(' ');
+        card.appendChild(img);
+        ring.appendChild(card);
+        return card;
+      });
+
+      const BASE_SPEED = -0.06;
+      let curAngle = 0;
+      let velocity = BASE_SPEED;
+      let isDragging = false;
+      let startX = 0;
+      let lastX = 0;
+      let movedDist = 0;
+      let activeIndex = 0;
+      let lastScrollY = window.scrollY;
+
+      function updateDepth(angle) {
+        cards.forEach((card, idx) => {
+          const deg = (idx * stepDeg + angle) * Math.PI / 180;
+          const depth = Math.cos(deg);
+          card.style.opacity = (0.35 + (depth + 1) * 0.325).toFixed(2);
+          card.style.filter = `brightness(${(0.72 + (depth + 1) * 0.14).toFixed(2)})`;
+        });
+      }
+
+      function updateCaption(angle) {
+        const norm = ((-angle % 360) + 360) % 360;
+        const idx = Math.round(norm / stepDeg) % count;
+        if (idx !== activeIndex) {
+          activeIndex = idx;
+          itemNameEl.innerHTML = BEST_SELLERS[idx].lines.join('<br>');
+        }
+      }
+
+      function loop() {
+        if (!isDragging) {
+          curAngle += velocity;
+          velocity += (BASE_SPEED - velocity) * 0.04;
+        }
+        ring.style.transform = `rotateX(0deg) rotateZ(0deg) rotateY(${curAngle}deg)`;
+        updateDepth(curAngle);
+        updateCaption(curAngle);
+        requestAnimationFrame(loop);
+      }
+
+      prevBtn.addEventListener('click', () => { velocity += 4.2; });
+      nextBtn.addEventListener('click', () => { velocity -= 4.2; });
+
+      scene.addEventListener('pointerdown', (e) => {
+        isDragging = true;
+        startX = e.clientX;
+        lastX = e.clientX;
+        movedDist = 0;
+        velocity = 0;
+        scene.setPointerCapture(e.pointerId);
+      });
+
+      scene.addEventListener('pointermove', (e) => {
+        if (!isDragging) return;
+        const dx = e.clientX - lastX;
+        lastX = e.clientX;
+        movedDist = Math.max(movedDist, Math.abs(e.clientX - startX));
+        curAngle += dx * 0.36;
+        velocity = dx * 0.24;
+      });
+
+      function endDrag() {
+        if (!isDragging) return;
+        isDragging = false;
+        if (movedDist < 8) openModal(activeIndex);
+      }
+
+      scene.addEventListener('pointerup', endDrag);
+      scene.addEventListener('pointercancel', endDrag);
+
+      window.addEventListener('scroll', () => {
+        const dy = window.scrollY - lastScrollY;
+        lastScrollY = window.scrollY;
+        if (!isDragging) {
+          const impulse = Math.max(-2.2, Math.min(2.2, dy * -0.14));
+          velocity += impulse * 0.16;
+        }
+      }, { passive: true });
+
+      window.addEventListener('wheel', (e) => {
+        if (!isDragging) {
+          const impulse = Math.max(-2.2, Math.min(2.2, e.deltaY * -0.002));
+          velocity += impulse;
+        }
+      }, { passive: true });
+
+      function openModal(idx) {
+        const item = BEST_SELLERS[idx];
+        modalImg.src = item.img;
+        modalImg.alt = item.lines.join(' ');
+        modalUnit.textContent = item.unit;
+        modalPrice.textContent = item.price;
+        modalTitle.textContent = item.lines.join(' ');
+        modalDesc.textContent = item.desc;
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+      }
+
+      function closeModal() {
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+
+      modalClose.addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+      addBtn.addEventListener('click', () => {
+        addBtn.textContent = 'Đã thêm vào giỏ';
+        setTimeout(() => { addBtn.textContent = 'Thêm vào giỏ'; closeModal(); }, 650);
+      });
+
+      itemNameEl.innerHTML = BEST_SELLERS[0].lines.join('<br>');
+      loop();
+    })();
+
+    /* ========== 4. MUỐI CÓ GÌ? (SQUARE GRID + 3-IMAGE SWIPE MODAL) ========== */
+    (() => {
+      const MENU_ITEMS = [
+        {
+          name: 'Rượu mơ',
+          unit: '1L',
+          price: '100.000đ',
+          desc: 'Mơ rừng ngâm ủ truyền thống, chua dịu thơm êm.',
+          images: [
+            'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80',
+            'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80',
+            'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80'
+          ]
+        },
+        {
+          name: 'Kẹo Nougat',
+          unit: '1kg',
+          price: '400.000đ',
+          desc: 'Ít ngọt, nhiều hạt rang bùi thơm.',
+          images: [
+            'https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?auto=format&fit=crop&w=800&q=80',
+            'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=800&q=80',
+            'https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=800&q=80'
+          ]
+        },
+        {
+          name: 'Bánh bông tuyết',
+          unit: '1kg',
+          price: '400.000đ',
+          desc: 'Mềm dẻo vị chà bông mặn ngọt vừa miệng.',
+          images: [
+            'https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=800&q=80',
+            'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80',
+            'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=800&q=80'
+          ]
+        },
+        {
+          name: 'Mắm tép chưng thịt',
+          unit: 'Hũ',
+          price: 'Liên hệ',
+          desc: 'Đậm đà đưa cơm, làm mới theo đợt.',
+          images: [
+            'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80',
+            'https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?auto=format&fit=crop&w=800&q=80',
+            'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=80'
+          ]
+        },
+        {
+          name: 'Lạp xưởng Lạng Sơn',
+          unit: '500g',
+          price: 'Liên hệ',
+          desc: 'Thơm mùi gừng núi và mắc mật đặc trưng.',
+          images: [
+            'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80',
+            'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80',
+            'https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?auto=format&fit=crop&w=800&q=80'
+          ]
+        },
+        {
+          name: 'Gốm Bát Tràng',
+          unit: 'Chiếc',
+          price: 'Liên hệ',
+          desc: 'Gốm thủ công chọn lọc từ xưởng Bát Tràng.',
+          images: [
+            'https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=800&q=80',
+            'https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=80',
+            'https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=800&q=80'
+          ]
+        }
+      ];
+
+      const grid = document.getElementById('tmGrid');
+      const modal = document.getElementById('tmModal');
+      const modalClose = document.getElementById('tmModalClose');
+      const galWrap = document.getElementById('tmModalGalleryWrap');
+      const track = document.getElementById('tmModalTrack');
+      const prevBtn = document.getElementById('tmGalPrev');
+      const nextBtn = document.getElementById('tmGalNext');
+      const counter = document.getElementById('tmGalCounter');
+      const dotsEl = document.getElementById('tmGalDots');
+      const titleEl = document.getElementById('tmModalTitle');
+      const unitEl = document.getElementById('tmModalUnit');
+      const priceEl = document.getElementById('tmModalPrice');
+      const descEl = document.getElementById('tmModalDesc');
+      const addBtn = document.getElementById('tmAddBtn');
+
+      let curImgs = [];
+      let curIdx = 0;
+
+      grid.innerHTML = MENU_ITEMS.map((item, i) => `
+        <button type="button" class="tm-card" data-idx="${i}">
+          <div class="tm-img-wrap">
+            <img src="${item.images[0]}" alt="${item.name}" loading="lazy" />
+          </div>
+          <h3 class="tm-card-title">${item.name}</h3>
+          <p class="tm-card-price">${item.price}</p>
+        </button>
+      `).join('');
+
+      function updateGal() {
+        track.style.transform = `translateX(-${curIdx * 100}%)`;
+        counter.textContent = `${curIdx + 1} / ${curImgs.length}`;
+        dotsEl.querySelectorAll('.gal-dot').forEach((d, i) => d.classList.toggle('is-active', i === curIdx));
+      }
+
+      function openModal(item) {
+        curImgs = item.images.slice(0, 3);
+        while (curImgs.length < 3) curImgs.push(curImgs[0]);
+        curIdx = 0;
+        track.innerHTML = curImgs.map(s => `<img src="${s}" alt="${item.name}" />`).join('');
+        dotsEl.innerHTML = curImgs.map((_, i) => `<button type="button" class="gal-dot ${i === 0 ? 'is-active' : ''}"></button>`).join('');
+        dotsEl.querySelectorAll('.gal-dot').forEach((d, i) => {
+          d.addEventListener('click', () => { curIdx = i; updateGal(); });
+        });
+        titleEl.textContent = item.name;
+        unitEl.textContent = item.unit;
+        priceEl.textContent = item.price;
+        descEl.textContent = item.desc;
+        updateGal();
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+      }
+
+      function closeModal() {
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+
+      grid.querySelectorAll('.tm-card').forEach(btn => {
+        btn.addEventListener('click', () => openModal(MENU_ITEMS[Number(btn.dataset.idx)]));
+      });
+
+      prevBtn.addEventListener('click', () => { curIdx = (curIdx - 1 + curImgs.length) % curImgs.length; updateGal(); });
+      nextBtn.addEventListener('click', () => { curIdx = (curIdx + 1) % curImgs.length; updateGal(); });
+      modalClose.addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+
+      window.addEventListener('keydown', (e) => {
+        if (!modal.classList.contains('is-open')) return;
+        if (e.key === 'ArrowLeft') { curIdx = (curIdx - 1 + curImgs.length) % curImgs.length; updateGal(); }
+        if (e.key === 'ArrowRight') { curIdx = (curIdx + 1) % curImgs.length; updateGal(); }
+        if (e.key === 'Escape') closeModal();
+      });
+
+      let startX = 0;
+      galWrap.addEventListener('touchstart', (e) => { startX = e.changedTouches[0].screenX; }, { passive: true });
+      galWrap.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].screenX - startX;
+        if (Math.abs(dx) > 40) {
+          curIdx = dx < 0 ? (curIdx + 1) % curImgs.length : (curIdx - 1 + curImgs.length) % curImgs.length;
+          updateGal();
+        }
+      }, { passive: true });
+
+      addBtn.addEventListener('click', () => {
+        addBtn.textContent = 'Đã thêm vào giỏ';
+        setTimeout(() => { addBtn.textContent = 'Thêm vào giỏ'; closeModal(); }, 650);
+      });
+    })();
+  </script>
+</body>
+</html>
